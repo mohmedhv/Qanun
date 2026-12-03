@@ -90,3 +90,46 @@ def test_ontology_rejects_reversed_amendment_and_unknown_action():
     assert validate_edge("Concept", "repeals", "Text")
     with pytest.raises(KeyError):
         relation_for_action("unidentified")
+
+
+def test_current_interval_with_future_end(rebuilt, tmp_path, monkeypatch):
+    from shutil import copyfile
+    target = tmp_path / "future.db"
+    copyfile(rebuilt, target)
+    monkeypatch.setattr(versions, "DEFAULT_DB_PATH", target)
+    with closing(sqlite3.connect(target)) as db:
+        db.execute("UPDATE versions SET valid_to='2099-12-31', status='replaced' WHERE version_id=2")
+        db.commit()
+    assert versions.get_version("loi-90-11", "73")["version_id"] == 2
+
+
+def test_rank_ties_and_unrecognized_types():
+    from src.versions.hierarchy import rank_conflict as by_rank
+    assert by_rank({"rank_level": 2}, {"rank_level": 2}) is None
+    assert versions.rank_conflict("loisir", "loi")["winner"] == "undetermined"
+
+
+def test_reconstruction_protects_completed_review(tmp_path, monkeypatch):
+    from src.versions import extend_week3_timelines as maintenance
+    path = tmp_path / "reviews.csv"
+    path.write_text("independent_review_status,reviewer_name\nreviewed,Reviewer\n")
+    monkeypatch.setattr(maintenance, "REVIEW", path)
+    with pytest.raises(ValueError, match="independent review"):
+        maintenance.run()
+
+
+def test_ledger_counts_only_independent_reviews_in_the_wording_queue():
+    from src.versions.week3_audit import read_csv, read_json
+
+    directory = ROOT / "data/week3"
+    queue = read_csv(directory / "full_wording_review.csv")
+    ledger = read_csv(directory / "reference_reconciliation.csv")
+    key = ("modifying_text_id", "target_article", "provision")
+    statuses = {tuple(row[k] for k in key): row["independent_review_status"] for row in queue}
+    assert len(statuses) == len(queue)
+    assert len(ledger) == 79
+    wanted = [statuses.get(tuple(row[k] for k in key), "not_in_wording_queue") for row in ledger]
+    assert [row["independent_review_status"] for row in ledger] == wanted
+    assert read_json(directory / "summary.json")["independent_review_pending"] == sum(
+        row["independent_review_status"] == "pending" for row in queue
+    )
