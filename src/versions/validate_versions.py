@@ -165,11 +165,24 @@ def validate_versions() -> int:
         "73": [("1990-04-27", "1991-12-26"), ("1991-12-27", None)],
         "72": [("1990-04-27", "1994-06-02")],
         "87": [("1990-04-27", "2015-01-01"), ("2015-01-02", None)],
-        "87 bis": [("1994-01-01", "2015-01-01")],
+        "87 bis": [("1994-04-15", "2015-01-01")],
         "12": [("1990-04-27", "1996-07-11"), ("1996-07-12", None)],
         "12 bis": [("1996-07-12", None)],
-        "73-4": [("1996-07-12", None)],
+        "73-4": [("1991-12-27", "1996-07-11"), ("1996-07-12", None)],
+        "13": [("1990-04-27", "1996-07-11"), ("1996-07-12", None)],
+        "31": [("1990-04-27", "1996-07-11"), ("1996-07-12", None)],
+        "54": [("1990-04-27", "1996-07-11"), ("1996-07-12", None)],
+        "97": [("1990-04-27", "1996-07-11"), ("1996-07-12", None)],
+        "143 bis": [("1996-07-12", "2017-12-29"), ("2017-12-30", None)],
+        "146 bis": [("1996-07-12", "2017-12-29"), ("2017-12-30", None)],
+        "22": [("1990-04-27", "1997-03-11")],
+        "23": [("1990-04-27", "1997-03-11")],
+        "24": [("1990-04-27", "1997-03-11")],
+        "25": [("1990-04-27", "1997-03-11")],
+        "26": [("1990-04-27", "1997-03-11")],
     }
+    for article in ("141", "142", "143", "144", "145", "146", "147", "148", "150", "151", "152", "154"):
+        expected_timeline[article] = [("1990-04-27", "2017-12-29"), ("2017-12-30", None)]
     for article, expected_rows in expected_timeline.items():
         actual_rows = cur.execute(
             "SELECT valid_from, valid_to FROM versions WHERE article_number = ? ORDER BY version_number",
@@ -207,9 +220,14 @@ def validate_versions() -> int:
             json_normalized.append(tuple(str(item.get(k) or "") for k in compare_fields))
         csv_normalized = [tuple(str(row.get(k) or "") for k in compare_fields) for row in csv_rows]
         synchronized = json_normalized == csv_normalized
-        if len(json_rows) == 79 and len(csv_rows) == 79 and not false_repeal and synchronized:
+        wording_review = PROJECT_ROOT / "data" / "week3" / "full_wording_review.csv"
+        with wording_review.open("r", encoding="utf-8-sig", newline="") as f:
+            wording_rows = list(csv.DictReader(f))
+        full_checked = sum(bool(a.get("official_full_wording_checked")) for a in json_rows)
+        if (len(json_rows) == 79 and len(csv_rows) == 79 and not false_repeal and synchronized
+                and full_checked == 19 and len(wording_rows) == 19):
             review_count = sum(bool(a.get("needs_review")) for a in json_rows)
-            print(f"OK      Inventaire amendments.json/amendments.csv synchronisé (79 entrées) ; abrogation 87 bis correctement attribuée ; {review_count} entrée(s) marquée(s) needs_review.")
+            print(f"OK      Inventaire JSON/CSV synchronisé (79 entrées) ; 19 consolidations documentées ; {review_count} entrée(s) needs_review ; revue humaine indépendante encore distincte.")
         else:
             problems.append("amendment_inventory_mismatch")
             print(f"ANOMALY Inventaire amendements : JSON={len(json_rows)}, CSV={len(csv_rows)}, fausse attribution={false_repeal}, synchronisé={synchronized}")
@@ -221,14 +239,28 @@ def validate_versions() -> int:
     try:
         expected_reviews = verification_rows()
         actual_reviews = [dict(row) for row in con.execute("SELECT * FROM amendment_verification ORDER BY csv_row")]
-        status_mismatch = con.execute("""
-            SELECT v.version_id FROM versions v
-            LEFT JOIN amendment_verification a ON a.modifying_text_id = v.modifying_text_id
-                AND a.target_article = v.article_number
-            WHERE v.verification_status IS NOT a.verification_status
-        """).fetchall()
+        source_status = {(r['modifying_text_id'], r['target_article']): r['verification_status']
+                         for r in expected_reviews}
+        seed_versions = {r['version_id']: r for r in read(SEED)['versions']}
+        evidence_path = PROJECT_ROOT / 'data/version_seed/p3_week3_evidence.json'
+        evidence = {r['version_id']: r for r in read(evidence_path)}
+        status_mismatch = []
+        for row in con.execute('SELECT * FROM versions'):
+            expected_status = source_status.get((row['modifying_text_id'], row['article_number']))
+            if expected_status is None and row['verification_status'] is not None:
+                proof = evidence.get(row['version_id'], {})
+                seed_version = seed_versions.get(row['version_id'], {})
+                if (proof.get('article_number') == row['article_number']
+                        and proof.get('content_source_url') == row['source_url']
+                        and proof.get('content_printed_page')
+                        and proof.get('repeal_source_url') and proof.get('repeal_printed_page')
+                        and seed_version.get('content') == row['content']):
+                    expected_status = seed_version.get('verification_status')
+            if row['verification_status'] != expected_status:
+                status_mismatch.append(row['version_id'])
         if status_mismatch:
             problems.append("version_source_status_mismatch")
+            print(f'ANOMALY Statuts de version sans preuve cohérente : {status_mismatch}')
         if actual_reviews != expected_reviews:
             problems.append("verification_csv_database_mismatch")
         else:

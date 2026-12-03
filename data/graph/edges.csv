@@ -157,6 +157,7 @@ article:loi-90-11-art-83,text:loi-90-11,belongs_to,structural,https://joradp.dz/
 article:loi-90-11-art-84,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-85,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-86,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+article:loi-90-11-art-87,concept:snmg,mentions,lexical_match_unreviewed,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
 article:loi-90-11-art-87,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-88,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-89,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -198,26 +199,26 @@ text:decret-executif-97-474,article:loi-90-11-art-4,applies,portal_listed_unveri
 text:decret-executif-97-48,article:loi-90-11-art-52,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf,,evolution_blocks.json
 text:decret-executif-98-212,article:loi-90-11-art-52,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1998/F1998045.pdf,,evolution_blocks.json
 text:decret-legislatif-94-03,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1994/F1994020.pdf,,evolution_blocks.json
-text:decret-legislatif-94-03,article:loi-90-11-art-87-bis,adds,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=3,Art. 1er,relations
+text:decret-legislatif-94-03,article:loi-90-11-art-87-bis,adds,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5,Art. 1er,relations
 text:decret-legislatif-94-03,text:loi-90-11,modifies,summary_link,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf,,relations
-text:decret-legislatif-94-09,article:loi-90-11-art-72,repeals,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994034.pdf#page=7,Art. 35,relations
+text:decret-legislatif-94-09,article:loi-90-11-art-72,repeals,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994034.pdf#page=6,Art. 35,relations
 text:decret-legislatif-94-09,text:loi-90-11,modifies,summary_link,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994034.pdf,,relations
 text:loi-14-10,article:loi-90-11-art-87,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2014/F2014078.pdf#page=32,Art. 89,relations
 text:loi-14-10,article:loi-90-11-art-87-bis,repeals,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2014/F2014078.pdf#page=32,Art. 90,relations
 text:loi-14-10,text:loi-90-11,modifies,summary_link,https://www.joradp.dz/FTP/jo-francais/2014/F2014078.pdf,,relations
 text:loi-17-11,article:loi-90-11-art-141,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=44,Art. 99,relations
-text:loi-17-11,article:loi-90-11-art-142,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=44,Art. 99,relations
-text:loi-17-11,article:loi-90-11-art-143,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=44,Art. 99,relations
-text:loi-17-11,article:loi-90-11-art-143-bis,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=44,Art. 99,relations
+text:loi-17-11,article:loi-90-11-art-142,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
+text:loi-17-11,article:loi-90-11-art-143,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
+text:loi-17-11,article:loi-90-11-art-143-bis,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-144,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-145,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-146,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-146-bis,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-147,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-148,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
-text:loi-17-11,article:loi-90-11-art-150,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
-text:loi-17-11,article:loi-90-11-art-151,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
-text:loi-17-11,article:loi-90-11-art-152,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,Art. 99,relations
+text:loi-17-11,article:loi-90-11-art-150,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,Art. 99,relations
+text:loi-17-11,article:loi-90-11-art-151,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,Art. 99,relations
+text:loi-17-11,article:loi-90-11-art-152,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,Art. 99,relations
 text:loi-17-11,article:loi-90-11-art-154,modifies,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,Art. 99,relations
 text:loi-17-11,text:loi-90-11,modifies,summary_link,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf,,relations
 text:loi-22-16,article:loi-90-11-art-56-bis,adds,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2022/F2022049.pdf#page=10,Art. 2,relations
