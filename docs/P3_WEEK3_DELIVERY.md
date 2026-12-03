@@ -1,5 +1,28 @@
 # P3 Week 3 — P3 delivery
 
+Integrated graph counts and the cross-version reconciliation are in [P3_GRAPH_REVIEW.md](P3_GRAPH_REVIEW.md#final-week-3-graph-counts). For each independently reread wording, record reviewer, actual date, version IDs and agree/disagree. Report agreements divided by reviewed cases, plus coverage out of 19. The existing six edge checks cover amendment operations. The reference ledger uses `not_in_wording_queue` for the 60 operations outside the 19-entry independent wording review. Each operation retains its source verification status.
+
+## Integrated delivery against main d842e52
+
+The 79-row ledger retains the source status of each amendment. The 59 parser
+records and eight parser flags describe the archived P2 run. The 19 historical
+P4 flags are reconstructed from the handoff. The separate 19-row wording
+queue lists the current independent rereads. The 28 source checks each
+record a JORADP link and printed page in `data/week3/official_review.csv`.
+The queue status correction changes no source finding or reviewer attribution.
+
+The Gold file retains all 51 records (36 official JO and 15 published JO copies).
+The parser matches the 43 records covered by its input. The remaining eight
+come from the 2022 text absent from that input. Six documented edge checks
+cover two examples each of adds, modifies and repeals. The integrated graph
+contains 52 versions across 30 articles.
+
+The 40 focused P3 and graph tests pass. The database, versions and article
+validators pass. The full suite has 82 passes and three failures. The same
+three tests fail on the unmodified base: the article 73-4 and 22 graph-answer
+expectations and the P4 search handoff. These results refer to the combined
+delivery; the runs below refer to earlier snapshots.
+
 ## Current follow-up — 27 November 2026
 
 This section supersedes the wording and version counts in the dated delivery

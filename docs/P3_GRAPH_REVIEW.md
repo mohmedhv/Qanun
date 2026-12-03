@@ -1,6 +1,52 @@
 # P3 review of Ikram's Week 3 graph
 
-## Follow-up on main — 27 November 2026
+## Final Week 3 graph counts
+
+The integrated export on `main` at `d842e52` contains **263 nodes and 345 relations**.
+The [node export](../data/graph/nodes.csv) contains 179 Articles, 31 Texts, 52 Versions and one Concept.
+The [database](../data/db/qanun.db) stores 52 versions for 30 articles. Its 89 rows in
+`relations` are one input to the graph. The table counts each row in the
+[edge export](../data/graph/edges.csv) once, grouped by its stored `relation` and `status`.
+All 345 edges have both endpoints in the node export.
+
+| Relation type | Verification status | Count |
+|---|---|---:|
+| adds | verifie_jo_officiel | 21 |
+| applies | portal_listed_unverified | 21 |
+| belongs_to | structural | 178 |
+| belongs_to | verifie_jo_officiel | 32 |
+| cites | regex_to_check | 20 |
+| mentions | lexical_match_unreviewed | 5 |
+| modifies | summary_link | 10 |
+| modifies | verifie_jo_officiel | 51 |
+| repeals | verifie_jo_officiel | 7 |
+| **Total** | **All statuses** | **345** |
+
+The four previously reported statuses cover **157 edges** (111 + 21 + 20 + 5).
+The 111 edges labelled `verifie_jo_officiel` comprise 79 amendment edges
+(21 additions, 51 modifications, seven repeals) and 32 version-to-article links.
+The remaining **188** comprise **178** `structural` ownership links (158 article-to-text
+and 20 version-to-article) and **10** `summary_link` modifications from one legal text to another.
+
+### Why the three reported totals differ
+
+- **Assia, 220/295.** The exports at her evaluation commit `0671841` and at Ikram's initial builder commit `a621355` each contain ten Version nodes.
+- **Ikram, 220/298.** Commit `0ad99ce` adds the missing ownership links for versions 6, 11 and 12. All three Version nodes already existed, so the node count stays at 220.
+- **Team report, 263/345.** Compared with `0ad99ce`, the final export at `d842e52` contains 42 additional Version nodes and one Concept. The 47 additional edges comprise 42 version-to-article links and five lexical mentions.
+
+The merged `p2/week3-graph-build` tip (`07ced91`, PR #11) records an intermediate 225 nodes and 301 edges. Use the integrated `main` snapshot above for the Week 3 report.
+
+PR #11 integrated the graph at `82a5da7`. PR #10 integrated the splitter at `6db8f78`.
+
+### Amendment chain for article 73-4
+
+For article 73-4 follow loi-91-29 → article (adds) and ordonnance-96-21 →
+the same article (modifies). Version 18 and version 12 each point to this
+article. Resolve the interval in SQLite: version 18 ends 1996-07-11 and
+version 12 starts 1996-07-12. These are successive wordings of one article.
+Rank comparison alone does not establish a conflict or temporal applicability.
+
+## Historical follow-up — 27 November 2026
 
 The findings below describe the first P3 export. The follow-up graph builder now
 adds exactly one `belongs_to` edge for every Version, checks that invariant, and
