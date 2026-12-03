@@ -123,7 +123,22 @@ La commande d'ensemble est `python -m src.common.build_all`. Elle sauvegarde d'a
 
 **Contrôles d'intégrité** (affichés à chaque exécution) : aucune arête ne pointe vers un nœud absent ; chaque arête `modifies`, `repeals` ou `adds` a une source et un statut ; décompte par type de nœud et d'arête.
 
-**Résultat au 27/11/2026 :** 220 nœuds (179 Article, 31 Text, 10 Version), 298 arêtes (168 belongs_to, 61 modifies, 21 adds, 7 repeals, 21 applies, 20 cites).
+**Résultat final au 02/12/2026 (après intégration des versions de P3) :** 263 nœuds (179 Article, 52 Version, 31 Text, 1 Concept) et 345 arêtes. `python -m src.graph.build_graph` redonne ces nombres ; le tableau ci-dessous est généré par `python -m src.graph.graph_table` (copie dans `docs/graph_table.md`).
+
+| Relation | Statut de vérification | Nombre |
+|---|---|---:|
+| adds | verifie_jo_officiel | 21 |
+| applies | portal_listed_unverified | 21 |
+| belongs_to | structural | 178 |
+| belongs_to | verifie_jo_officiel | 32 |
+| cites | regex_to_check | 20 |
+| mentions | lexical_match_unreviewed | 5 |
+| modifies | summary_link | 10 |
+| modifies | verifie_jo_officiel | 51 |
+| repeals | verifie_jo_officiel | 7 |
+| **Total** | | **345** |
+
+**Réconciliation des chiffres.** Ils remplacent 220 nœuds / 298 arêtes (10 versions) et 225 / 300 (15 versions, paragraphe P3 du 27/11 ci-dessous, désormais dépassé) ; 295 arêtes correspondait à une première version du script, avant la correction du lien entre chaque version et son article. De 220/298 à 263/345 : +42 nœuds Version (10 → 52), +1 nœud Concept, +42 arêtes `belongs_to` et +5 arêtes `mentions`. Les statuts « vérifiées dans le JO » (32 + 51 + 21 + 7 = 111), `applies` (21), `cites` (20) et `mentions` (5) totalisent 157 ; les 188 arêtes restantes n'ont pas de vérification juridique : 178 `belongs_to` structurelles et 10 liens `modifies` Text → Text de synthèse (`summary_link`).
 
 **Limites connues :**
 - 21 nœuds Article (par exemple 87 bis, 56 bis 1) n'existent pas dans les 158 articles de base : ils sont créés par des textes modificatifs, statut `created_by_amendment`.
