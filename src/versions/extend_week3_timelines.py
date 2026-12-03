@@ -120,6 +120,13 @@ def build_current_2017(number, baseline, inserted_1996=None, operation=None):
 
 
 def run():
+    # Regenerating wordings would invalidate any independent assessment.
+    if REVIEW.exists():
+        with REVIEW.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                if (row["independent_review_status"] != "pending"
+                        or any(row.get(field) for field in ("reviewer_name", "review_date", "agreement"))):
+                    raise ValueError("Archive the completed independent review before regenerating wordings.")
     seed = read_json(SEED)
     generated_ids = set(range(18, 55))
     # Keep this maintenance step repeatable after partial I/O failures.
@@ -285,7 +292,7 @@ def run():
             row["needs_review"] = False
             row["review_reasons"] = ""
             row["official_full_wording_checked"] = True
-            row["independent_check_status"] = "pending"
+            row.setdefault("independent_check_status", "pending")
     write_json(AMENDMENTS, amendments)
     with AMENDMENTS_CSV.open("r", encoding="utf-8-sig", newline="") as handle:
         csv_fields = next(csv.reader(handle))

@@ -153,7 +153,7 @@ def generate(root=ROOT):
                            needs_textual_review=bool(amendment["needs_review"]),
                            full_wording_checked=bool(wording_index.get(identity, {}).get("full_wording_status")),
                            consolidated_version_ids=wording_index.get(identity, {}).get("version_ids", ""),
-                           independent_review_status=wording_index.get(identity, {}).get("independent_review_status", "pending"),
+                           independent_review_status=wording_index[identity]["independent_review_status"] if identity in wording_index else "not_in_wording_queue",
                            in_gold_51=index in gold_indices))
         if index in gold_indices:
             recoverable = identity[0] in headers

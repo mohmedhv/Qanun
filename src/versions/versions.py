@@ -68,7 +68,7 @@ def get_version(
 
     Règles de validité temporelle :
     - Si date is None : recherche la version actuellement en vigueur (valid_from <= date('now'),
-      valid_to IS NULL, status != 'repealed').
+      valid_to inclusive, repeal_date exclusive).
     - Si date est fournie (format ISO YYYY-MM-DD) : recherche la version historique active à cette date
       (valid_from <= date AND (valid_to IS NULL OU valid_to >= date) AND non abrogée à cette date).
     - Si la date est antérieure au premier valid_from : retourne None.
@@ -98,8 +98,9 @@ def get_version(
             WHERE text_id = ?
               AND article_number = ?
               AND valid_from <= date('now')
-              AND valid_to IS NULL
-              AND status != 'repealed'
+              AND (valid_to IS NULL OR valid_to >= date('now'))
+              AND (repeal_date IS NULL OR repeal_date > date('now'))
+              AND (status != 'repealed' OR repeal_date IS NOT NULL)
             ORDER BY valid_from DESC
             LIMIT 1;
             """
@@ -120,6 +121,7 @@ def get_version(
               AND valid_from <= ?
               AND (valid_to IS NULL OR valid_to >= ?)
               AND (repeal_date IS NULL OR repeal_date > ?)
+              AND (status != 'repealed' OR repeal_date IS NOT NULL)
             ORDER BY valid_from DESC
             LIMIT 1;
             """
@@ -205,7 +207,7 @@ def _resolve_text_type(
 
     # Déduction par préfixe usuel
     for prefix in ["constitution", "loi", "ordonnance", "decret_legislatif", "decret_presidentiel", "decret_executif", "decret", "arrete", "circulaire", "instruction"]:
-        if norm.startswith(prefix):
+        if norm.startswith(prefix + "_") and norm[len(prefix) + 1:].split("_")[0].isdigit():
             return ref_str, prefix
 
     return ref_str, norm

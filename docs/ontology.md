@@ -12,7 +12,7 @@ Current graph construction and export are implemented in `src/graph/build_graph.
 | Text | Legal instrument, existing `texts.text_id` | `loi-91-29`, inventory row 1 |
 | Article | Stable legal provision, `<text_id>-art-<number>` | `loi-90-11-art-73`, row 1 |
 | Version | Wording and validity interval; existing integer `versions.version_id` | version 2 of article 73, database version_id 2, row 1 |
-| Concept | Descriptive legal topic; no existing SQLite Concept table | “salaire national minimum garanti (SNMG)”, article 87, row 54. Label observed in wording, not a pre-existing graph node or verified taxonomy. |
+| Concept | Descriptive legal topic; no existing SQLite Concept table | “salaire national minimum garanti (SNMG)”, article 87, row 54. The integrated export uses `concept:snmg` for this lexical candidate. |
 
 Graph prefixes (`text:`, `article:`, `version:`) belong to export identifiers;
 they must not replace database IDs. A Version node must retain `version_id`,
@@ -32,7 +32,7 @@ No missing historical wording should be created from a partial amendment.
 | repeals | Repealing Text → affected Article | `ordonnance-97-03` → article 22, row 49; art.8, JO 3/1997 p.7; effect delayed by art.9 |
 | applies | Application Text → implemented Article | Row 54 modifies article 87 and provides for a decree on the SNMG. Article 1 of décret exécutif 15-59 explicitly implements that provision. The decree is supplementary evidence for this existing graph edge. [JO 8/2015, p.11](https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf#page=11) |
 | cites | Citing Text/Article → cited Text/Article | The wording of 87 bis in insertion row 9 explicitly refers to article 87. The citation is historical and belongs to the inserted wording. [JO 20/1994, p.5](https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5) |
-| mentions | Article/Version → Concept | A literal vocabulary match links wording that names a candidate topic; this edge is lexical evidence, not a legal classification. |
+| mentions | Article/Version → Concept | Row 54 concerns article 87. The export links `article:loi-90-11-art-87` to `concept:snmg` with status `lexical_match_unreviewed`. |
 
 Existing SQLite relations also contain ten Text → Text `modifies` summaries.
 Do not count those ten as additional amendment rows. Keep the provision (`Art. 2`,
