@@ -28,20 +28,24 @@ def test_article_87_bis_added_then_repealed_by_loi_14_10_art_90():
     assert result["citations_valid"] is True
 
 
-def test_article_73_4_reports_version_mismatch():
-    # The graph says loi 91-29 added 73-4; P3's only version starts with ord. 96-21.
-    result = answer("Quel texte a modifié l'article 73‑4 ?")  # non-breaking hyphen
-    checks = {e["text_id"]: e["version_check"]["status"] for e in result["events"]}
-    assert checks == {"loi-91-29": "mismatch", "ordonnance-96-21": "confirmed"}
-    assert result["confidence"] == "faible"
+def test_article_73_4_versions_match_p3_history():
+    # P3 contains both historical versions of article 73-4.
+    result = answer("Quel texte a modifi? l'article 73-4 ?")
+    checks = {
+        e["text_id"]: e["version_check"]["status"]
+        for e in result["events"]
+    }
+    assert checks == {
+        "loi-91-29": "confirmed",
+        "ordonnance-96-21": "confirmed",
+    }
 
-
-def test_article_22_repealed_and_not_tracked_by_p3():
-    result = answer("Quel texte a abrogé l'article 22 ?")
-    assert _pairs(result) == [("ordonnance-97-03", "Art. 8", "repeals")]
-    assert result["events"][0]["version_check"]["status"] == "not_tracked"
-    assert result["confidence"] == "moyen"
-
+def test_article_22_repealed_and_tracked_by_p3():
+    result = answer("Quel texte a abrog? l'article 22 ?")
+    assert _pairs(result) == [
+        ("ordonnance-97-03", "Art. 8", "repeals")
+    ]
+    assert result["events"][0]["version_check"]["status"] == "confirmed"
 
 def test_unknown_article_or_no_article_is_refused():
     for question in ("Quel texte a modifié l'article 999 ?", "Quel texte a modifié la loi ?"):

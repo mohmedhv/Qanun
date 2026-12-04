@@ -1,0 +1,107 @@
+{
+  "dev": {
+    "hybrid": {
+      "n": 10,
+      "hit@1": 7,
+      "hit@3": 8,
+      "hit@5": 8,
+      "recall@1": 0.7,
+      "recall@3": 0.8,
+      "recall@5": 0.8,
+      "mrr@5": 0.7333333333333333,
+      "misses": 2
+    },
+    "hybrid_graph": {
+      "n": 10,
+      "hit@1": 7,
+      "hit@3": 8,
+      "hit@5": 8,
+      "recall@1": 0.7,
+      "recall@3": 0.8,
+      "recall@5": 0.8,
+      "mrr@5": 0.7333333333333333,
+      "misses": 2
+    },
+    "citation_first_graph": {
+      "n": 10,
+      "hit@1": 7,
+      "hit@3": 8,
+      "hit@5": 8,
+      "recall@1": 0.7,
+      "recall@3": 0.8,
+      "recall@5": 0.8,
+      "mrr@5": 0.7333333333333333,
+      "misses": 2
+    }
+  },
+  "test": {
+    "hybrid": {
+      "n": 10,
+      "hit@1": 8,
+      "hit@3": 8,
+      "hit@5": 8,
+      "recall@1": 0.8,
+      "recall@3": 0.8,
+      "recall@5": 0.8,
+      "mrr@5": 0.8,
+      "misses": 2
+    },
+    "hybrid_graph": {
+      "n": 10,
+      "hit@1": 8,
+      "hit@3": 8,
+      "hit@5": 8,
+      "recall@1": 0.8,
+      "recall@3": 0.8,
+      "recall@5": 0.8,
+      "mrr@5": 0.8,
+      "misses": 2
+    },
+    "citation_first_graph": {
+      "n": 10,
+      "hit@1": 8,
+      "hit@3": 8,
+      "hit@5": 8,
+      "recall@1": 0.8,
+      "recall@3": 0.8,
+      "recall@5": 0.8,
+      "mrr@5": 0.8,
+      "misses": 2
+    }
+  },
+  "graph_evidence": {
+    "hybrid_graph": {
+      "graph_only_results": 92,
+      "graph_evidence": 0,
+      "unverified_temporal": 92,
+      "relation_count": {
+        "cites": 42,
+        "applies": 12,
+        "modifies": 34,
+        "adds": 4
+      }
+    },
+    "citation_first_graph": {
+      "graph_only_results": 0,
+      "graph_evidence": 207,
+      "unverified_temporal": 207,
+      "relation_count": {
+        "cites": 64,
+        "applies": 34,
+        "modifies": 90,
+        "adds": 19
+      }
+    }
+  },
+  "protocol": {
+    "dataset": "eval/p4/questions.csv",
+    "total_questions": 20,
+    "dev_questions": 10,
+    "test_questions": 10,
+    "citation_metrics": "Legal articles only; graph-only nodes excluded",
+    "ranking_metric": "MRR@5",
+    "retrieval_configuration": "hybrid",
+    "abstention_evaluation": "NOT_EVALUABLE: no NONE questions in the dataset",
+    "legal_verification": "Graph evidence is not automatically legally verified"
+  }
+}
