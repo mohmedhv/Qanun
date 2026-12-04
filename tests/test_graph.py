@@ -9,9 +9,9 @@ def test_graph_integrity():
     g = bg.build_graph()
     assert bg.check(g) == []
     entities = {d["entity"] for _, d in g.nodes(data=True)}
-    assert entities == {"Text", "Article", "Version"}
+    assert entities == {"Text", "Article", "Version", "Concept"}
     relations = {d["relation"] for _, _, d in g.edges(data=True)}
-    assert relations <= {"belongs_to", "modifies", "repeals", "adds", "applies", "cites"}
+    assert relations <= {"belongs_to", "modifies", "repeals", "adds", "applies", "cites", "mentions"}
 
 
 def test_graph_is_reproducible(tmp_path):

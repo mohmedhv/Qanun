@@ -2,21 +2,21 @@ source,target,relation,status,source_url,provision,origin
 article:loi-90-11-art-1,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-10,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-100,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-101,article:loi-90-11-art-102,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-101,article:loi-90-11-art-102,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-101,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-102,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-103,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-104,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-105,article:loi-90-11-art-96,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-105,article:loi-90-11-art-96,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-105,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-106,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-107,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-108,article:loi-90-11-art-106,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-108,article:loi-90-11-art-106,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-108,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-109,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-11,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-110,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-111,article:loi-90-11-art-110,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-111,article:loi-90-11-art-110,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-111,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-112,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-113,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -30,7 +30,7 @@ article:loi-90-11-art-12,text:loi-90-11,belongs_to,structural,https://joradp.dz/
 article:loi-90-11-art-120,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-121,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-122,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-123,article:loi-90-11-art-114,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-123,article:loi-90-11-art-114,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-123,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-124,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-125,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -52,27 +52,28 @@ article:loi-90-11-art-139,text:loi-90-11,belongs_to,structural,https://joradp.dz
 article:loi-90-11-art-14,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-140,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-141,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-142,article:loi-90-11-art-17,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-142,article:loi-90-11-art-17,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-142,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-143,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-144,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-145,article:loi-90-11-art-38,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
-article:loi-90-11-art-145,article:loi-90-11-art-52,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-145,article:loi-90-11-art-38,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
+article:loi-90-11-art-145,article:loi-90-11-art-52,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-145,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-146,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-147,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-148,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+article:loi-90-11-art-149,concept:snmg,mentions,lexical_match_unreviewed,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
 article:loi-90-11-art-149,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-15,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-150,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-151,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-152,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-153,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-154,article:loi-90-11-art-156,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-154,article:loi-90-11-art-156,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-154,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-155,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-156,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-157,article:loi-90-11-art-3,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-157,article:loi-90-11-art-3,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-157,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-158,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-16,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -83,7 +84,7 @@ article:loi-90-11-art-2,text:loi-90-11,belongs_to,structural,https://joradp.dz/F
 article:loi-90-11-art-20,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-21,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-22,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-23,article:loi-90-11-art-22,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-23,article:loi-90-11-art-22,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-23,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-24,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-25,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -93,7 +94,7 @@ article:loi-90-11-art-28,text:loi-90-11,belongs_to,structural,https://joradp.dz/
 article:loi-90-11-art-29,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-3,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-30,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-31,article:loi-90-11-art-26,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-31,article:loi-90-11-art-26,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-31,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-32,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-33,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -131,7 +132,7 @@ article:loi-90-11-art-61,text:loi-90-11,belongs_to,structural,https://joradp.dz/
 article:loi-90-11-art-62,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-63,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-64,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-65,article:loi-90-11-art-64,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-65,article:loi-90-11-art-64,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-65,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-66,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-67,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -147,7 +148,7 @@ article:loi-90-11-art-75,text:loi-90-11,belongs_to,structural,https://joradp.dz/
 article:loi-90-11-art-76,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-77,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-78,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-79,article:loi-90-11-art-75,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-79,article:loi-90-11-art-75,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-79,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-8,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-80,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
@@ -165,40 +166,40 @@ article:loi-90-11-art-9,text:loi-90-11,belongs_to,structural,https://joradp.dz/F
 article:loi-90-11-art-90,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-91,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-92,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-93,article:loi-90-11-art-91,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
-article:loi-90-11-art-93,article:loi-90-11-art-92,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
-article:loi-90-11-art-93,article:loi-90-11-art-99,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-93,article:loi-90-11-art-91,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
+article:loi-90-11-art-93,article:loi-90-11-art-92,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
+article:loi-90-11-art-93,article:loi-90-11-art-99,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-93,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-94,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-95,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-96,article:loi-90-11-art-94,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-96,article:loi-90-11-art-94,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-96,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-article:loi-90-11-art-97,article:loi-90-11-art-91,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
-article:loi-90-11-art-97,article:loi-90-11-art-92,cites,regex_to_check,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,article content
+article:loi-90-11-art-97,article:loi-90-11-art-91,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
+article:loi-90-11-art-97,article:loi-90-11-art-92,cites,verifie_texte_loi,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,"sentence in `context` read in the source article: refers to this article of the same law [ikram, 2026-12-04]",article content
 article:loi-90-11-art-97,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-98,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 article:loi-90-11-art-99,text:loi-90-11,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
-text:decret-executif-05-102,article:loi-90-11-art-4,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2005/F2005022.pdf,,evolution_blocks.json
-text:decret-executif-08-140,article:loi-90-11-art-4,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2008/F2008024.pdf,,evolution_blocks.json
-text:decret-executif-15-107,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2015/F2015022.pdf,,evolution_blocks.json
-text:decret-executif-15-205,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2015/F2015041.pdf,,evolution_blocks.json
-text:decret-executif-15-213,article:loi-90-11-art-4,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2015/F2015045.pdf,,evolution_blocks.json
-text:decret-executif-15-319,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2015/F2015068.pdf,,evolution_blocks.json
-text:decret-executif-15-338,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2015/F2015070.pdf,,evolution_blocks.json
-text:decret-executif-15-59,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf,,evolution_blocks.json
-text:decret-executif-16-122,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2016/F2016022.pdf,,evolution_blocks.json
-text:decret-executif-16-162,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2016/F2016034.pdf,,evolution_blocks.json
-text:decret-executif-16-163,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2016/F2016034.pdf,,evolution_blocks.json
-text:decret-executif-17-107,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2017/F2017017.pdf,,evolution_blocks.json
-text:decret-executif-17-136,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/2017/F2017022.pdf,,evolution_blocks.json
-text:decret-executif-90-290,article:loi-90-11-art-4,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1990/F1990042.pdf,,evolution_blocks.json
-text:decret-executif-91-481,article:loi-90-11-art-4,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1991/F1991066.pdf,,evolution_blocks.json
-text:decret-executif-96-98,article:loi-90-11-art-156,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1996/F1996017.pdf,,evolution_blocks.json
-text:decret-executif-97-46,article:loi-90-11-art-52,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf,,evolution_blocks.json
-text:decret-executif-97-474,article:loi-90-11-art-4,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1997/F1997082.pdf,,evolution_blocks.json
-text:decret-executif-97-48,article:loi-90-11-art-52,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf,,evolution_blocks.json
-text:decret-executif-98-212,article:loi-90-11-art-52,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1998/F1998045.pdf,,evolution_blocks.json
-text:decret-legislatif-94-03,article:loi-90-11-art-87,applies,portal_listed_unverified,https://www.joradp.dz/FTP/jo-francais/1994/F1994020.pdf,,evolution_blocks.json
+text:decret-executif-05-102,article:loi-90-11-art-4,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2005/F2005022.pdf,"jo-ref-index.json: published (p) in JO 2005 n°22 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-08-140,article:loi-90-11-art-4,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2008/F2008024.pdf,"jo-ref-index.json: published (p) in JO 2008 n°24 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-15-107,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2015/F2015022.pdf,"jo-ref-index.json: published (p) in JO 2015 n°22 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-15-205,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2015/F2015041.pdf,"jo-ref-index.json: published (p) in JO 2015 n°41 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-15-213,article:loi-90-11-art-4,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2015/F2015045.pdf,"jo-ref-index.json: published (p) in JO 2015 n°45 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-15-319,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2015/F2015068.pdf,"jo-ref-index.json: published (p) in JO 2015 n°68 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-15-338,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2015/F2015070.pdf,"jo-ref-index.json: published (p) in JO 2015 n°70 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-15-59,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf,"jo-ref-index.json: published (p) in JO 2015 n°8 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-16-122,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2016/F2016022.pdf,"jo-ref-index.json: published (p) in JO 2016 n°22 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-16-162,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2016/F2016034.pdf,"jo-ref-index.json: published (p) in JO 2016 n°34 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-16-163,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2016/F2016034.pdf,"jo-ref-index.json: published (p) in JO 2016 n°34 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-17-107,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2017/F2017017.pdf,"jo-ref-index.json: published (p) in JO 2017 n°17 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-17-136,article:loi-90-11-art-87,applies,verifie_index_jo,https://www.joradp.dz/FTP/jo-francais/2017/F2017022.pdf,"jo-ref-index.json: published (p) in JO 2017 n°22 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-90-290,article:loi-90-11-art-4,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1990/F1990042.pdf,"portal copy: régime spécifique dirigeants d'entreprises, JO n°42 03/10/1990 p.1132 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-91-481,article:loi-90-11-art-4,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1991/F1991066.pdf,"portal copy: temps de travail athlètes d'élite, JO n°66 22/12/1991 p.2101 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-96-98,article:loi-90-11-art-156,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1996/F1996017.pdf,"portal copy: livres et registres spéciaux employeurs, JO n°17 13/03/1996 p.11 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-97-46,article:loi-90-11-art-52,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf,"portal copy: cotisations caisse congés payés BTP, JO n°8 05/02/1997 p.9 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-97-474,article:loi-90-11-art-4,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1997/F1997082.pdf,"portal copy: liste professions assujetties aux congés payés,JO n°8 05/02/1997 p.11 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-97-48,article:loi-90-11-art-52,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf,"portal copy: travailleurs à domicile, JO n°82 14/12/1997 p.16 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-executif-98-212,article:loi-90-11-art-52,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1998/F1998045.pdf,"portal copy: complète le décret 97-48, JO n°45 21/06/1998 p.16 [ikram, 2026-12-04]",evolution_blocks.json
+text:decret-legislatif-94-03,article:loi-90-11-art-87,applies,verifie_copie_publiee,https://www.joradp.dz/FTP/jo-francais/1994/F1994020.pdf,"portal copy + already verified by P3 in JO 1994 n°20 p.5 [ikram, 2026-12-04]",evolution_blocks.json
 text:decret-legislatif-94-03,article:loi-90-11-art-87-bis,adds,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5,Art. 1er,relations
 text:decret-legislatif-94-03,text:loi-90-11,modifies,summary_link,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf,,relations
 text:decret-legislatif-94-09,article:loi-90-11-art-72,repeals,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994034.pdf#page=6,Art. 35,relations
@@ -290,8 +291,56 @@ text:ordonnance-97-03,article:loi-90-11-art-26,repeals,verifie_jo_officiel,https
 text:ordonnance-97-03,text:loi-90-11,modifies,summary_link,https://www.joradp.dz/FTP/Jo-Francais/1997/F1997003.pdf,,relations
 version:1,article:loi-90-11-art-73,belongs_to,structural,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=7,,db
 version:10,article:loi-90-11-art-12,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=6,,db
+version:11,article:loi-90-11-art-12-bis,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=6,,db
+version:12,article:loi-90-11-art-73-4,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7,,db
+version:13,article:loi-90-11-art-22,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,,db
+version:14,article:loi-90-11-art-23,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,,db
+version:15,article:loi-90-11-art-24,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,,db
+version:16,article:loi-90-11-art-25,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,,db
+version:17,article:loi-90-11-art-26,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,,db
+version:18,article:loi-90-11-art-73-4,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=4,,db
+version:19,article:loi-90-11-art-13,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf#page=3,,db
 version:2,article:loi-90-11-art-73,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=3,,db
+version:20,article:loi-90-11-art-13,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7,,db
+version:21,article:loi-90-11-art-31,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf#page=5,,db
+version:22,article:loi-90-11-art-31,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7,,db
+version:23,article:loi-90-11-art-54,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf#page=6,,db
+version:24,article:loi-90-11-art-54,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7,,db
+version:25,article:loi-90-11-art-97,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf#page=9,,db
+version:26,article:loi-90-11-art-97,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=8,,db
+version:27,article:loi-90-11-art-141,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:28,article:loi-90-11-art-141,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=44,,db
+version:29,article:loi-90-11-art-142,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 version:3,article:loi-90-11-art-72,belongs_to,structural,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=7,,db
+version:30,article:loi-90-11-art-142,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:31,article:loi-90-11-art-143,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:32,article:loi-90-11-art-143,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:33,article:loi-90-11-art-143-bis,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=8,,db
+version:34,article:loi-90-11-art-143-bis,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:35,article:loi-90-11-art-144,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:36,article:loi-90-11-art-144,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:37,article:loi-90-11-art-145,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:38,article:loi-90-11-art-145,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:39,article:loi-90-11-art-146,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 version:4,article:loi-90-11-art-87,belongs_to,structural,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=8,,db
+version:4,concept:snmg,mentions,lexical_match_unreviewed,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=8,,version content
+version:40,article:loi-90-11-art-146,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:41,article:loi-90-11-art-146-bis,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=8,,db
+version:42,article:loi-90-11-art-146-bis,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:43,article:loi-90-11-art-147,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:44,article:loi-90-11-art-147,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:45,article:loi-90-11-art-148,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:46,article:loi-90-11-art-148,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=45,,db
+version:47,article:loi-90-11-art-150,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:48,article:loi-90-11-art-150,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,,db
+version:49,article:loi-90-11-art-151,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
 version:5,article:loi-90-11-art-87,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2014/F2014078.pdf#page=32,,db
+version:5,concept:snmg,mentions,lexical_match_unreviewed,https://www.joradp.dz/FTP/jo-francais/2014/F2014078.pdf#page=32,,version content
+version:50,article:loi-90-11-art-151,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,,db
+version:51,article:loi-90-11-art-152,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:52,article:loi-90-11-art-152,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,,db
+version:53,article:loi-90-11-art-154,belongs_to,structural,https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf,,db
+version:54,article:loi-90-11-art-154,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46,,db
+version:6,article:loi-90-11-art-87-bis,belongs_to,verifie_jo_officiel,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5,,db
+version:6,concept:snmg,mentions,lexical_match_unreviewed,https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5,,version content
 version:9,article:loi-90-11-art-12,belongs_to,structural,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,,db
