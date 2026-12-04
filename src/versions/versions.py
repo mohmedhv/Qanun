@@ -282,8 +282,7 @@ def rank_conflict(
             rule = "same_rank"
             explanation = (
                 f"Les textes '{id_a}' et '{id_b}' ont le même rang hiérarchique ({rank_a}). "
-                "En cas de contradiction, la règle chronologique (lex posterior derogat legi priori) "
-                "ou la spécialité (lex specialis derogat legi generali) s'applique."
+                "Le cahier des charges ne départage pas ces textes. Les deux références sont à examiner."
             )
 
         return {
