@@ -15,6 +15,7 @@ Exigence de l'enseignant (retour du 28/11/2026) : 10 questions écrites par un m
 2. Ne pas ouvrir `data/graph/`, `eval/p4/` ni les résultats de recherche avant d'avoir écrit les 10 lignes.
 3. Écrire comme une personne sans formation juridique ; **ne pas nommer le numéro d'article** dans la question (la recherche doit le retrouver) ; ne pas recopier la phrase du texte.
 4. `expected_answer` : une ou deux phrases tirées du texte officiel ; `source` : numéro du Journal officiel et page (ou article WIPO) ; `how_checked` (obligatoire pour `no_answer`) : ce que vous avez cherché pour être sûr que rien ne répond.
+   `expected_cite_id` peut viser un article hors du graphe si la réponse s'appuie sur un autre instrument primaire (par exemple `ordonnance-97-03-art-2`). Le validateur le signale comme avertissement, car cet article n'est pas un nœud de recherche du graphe.
 5. `author` : votre nom. `derived_from_graph` reste `no`.
 6. Donner le fichier à **Mohcem** : il vérifie chaque réponse attendue dans la source, remplit `verifier`, `verified_date` (ISO) et, pour les questions datées, `tracked_by_p3` (`yes`, `no` ou `unknown`). En cas de désaccord, corriger ou remplacer la question ; noter le nombre de désaccords pour le taux d'accord.
 

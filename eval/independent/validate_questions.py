@@ -34,7 +34,10 @@ ANSWER_TYPES = {"dated", "no_answer", "direct", "combined"}
 FORBIDDEN_AUTHORS = ("ikram", "assia", "mohcem", "mohcene")
 LAW_DATE = "1990-04-21"  # date of Law 90-11, given in the course brief
 PLACEHOLDERS = ("todo", "à compléter", "a completer", "...", "xxx", "???", "<", ">")
-CITE = re.compile(r"^loi-90-11-art-[0-9]+(-[a-z0-9]+)*$")
+# Accept article identifiers from the law corpus and primary-source instruments
+# outside the graph (for example, ordonnance-97-03-art-2). External references
+# are still reported as warnings by `known_cite_ids` below.
+CITE = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*-art-[0-9]+(?:-[a-z0-9]+)*$")
 
 
 def read_rows(path: Path) -> tuple[list[str], list[dict]]:
@@ -133,7 +136,7 @@ def validate(header: list[str], rows: list[dict], final: bool = False, expect: i
                 if not CITE.match(cite):
                     err(f"expected_cite_id '{cite}' is not of the form loi-90-11-art-<number>")
                 elif cite_ids and cite not in cite_ids:
-                    warnings.append(f"{tag}: {cite} is not an Article node of the graph (check the number)")
+                    warnings.append(f"{tag}: {cite} is not an Article node of the graph; check that its primary source is documented")
             if kind == "combined" and len(cites) < 2:
                 err("a combined question needs at least two cite_ids separated by ;")
         if kind == "dated":

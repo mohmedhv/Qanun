@@ -35,19 +35,18 @@ Source des mesures et des cellules de relecture : `docs/ocr.md`, tableau Échant
 
 ## Questions indépendantes
 
-- Le CSV contient 10 lignes réservées, mais les questions et leurs réponses attendues sont vides; le validateur signale 58 points à corriger.
-- Fichier gelé : non (sortie de `python -m eval.independent.validate_questions --check-frozen` : not frozen yet).
-Sources : `eval/independent/questions.csv` et `eval/independent/validate_questions.py`. Les questions doivent être rédigées et vérifiées indépendamment à partir des textes officiels avant le gel.
+- Les dix questions fournies par Mohamed dans `data/week4/independent_question_review.csv` ont été transférées avec les réponses relues et la contre-lecture de FOUGHALI Housseine (2026-12-03). Composition : 4 dated, 3 no_answer, 2 direct, 1 combined.
+- `python -m eval.independent.validate_questions --final` : 0 erreur; 1 avertissement attendu pour IQ02, qui cite l’article 2 de l’ordonnance 97-03, source officielle hors du graphe. La source est consignée dans la ligne.
+- Fichier gelé dans `eval/independent/FROZEN.txt`; contrôler avec `python -m eval.independent.validate_questions --check-frozen`.
 
 ## Déclaration de l’IA
 
-Aucune ligne d’usage de l’IA n’a été ajoutée sans confirmation du membre concerné. Le journal contient actuellement des entrées pour Ikram et Maram; les déclarations de Mohamed, Mohcem et Assia manquent. Maram doit préciser le modèle utilisé avec Claude Code; il ne faut pas le déduire du nom de l’outil.
+Aucune ligne n’a été ajoutée sans confirmation du membre concerné. `docs/P3_WEEK4.md` consigne l’assistance de Codex pour la revue des dix réponses; le journal `docs/AI_USAGE.md` conserve les déclarations confirmées d’Ikram et de Maram. Les membres concernés doivent confirmer leurs propres outil, modèle, usage et dates; le modèle Claude Code de Maram reste à préciser.
 
 ## À faire à la main
 
 - Faire étiqueter manuellement les 30 lignes aléatoires; atteindre 20 étiquettes minimum, calculer précision et rappel, puis faire relire un échantillon par une seconde personne. Sources : eval/filter_labels.csv, prompt de semaine 4 et docs/filter_evaluation.md.
 - Faire relire les références OCR par un autre membre et consigner son nom, sa date et son taux d’accord.
-- Faire compléter manuellement les 10 questions indépendantes et traiter les 58 points relevés avant le gel du fichier.
-- Demander aux membres concernés de confirmer l’outil, le modèle, l’usage et les dates avant de modifier `docs/AI_USAGE.md`.
+- Recueillir les déclarations d’usage de l’IA directement auprès des membres avant de modifier `docs/AI_USAGE.md`.
 
-Les étiquettes, questions, secondes relectures OCR et déclarations des autres membres nécessitent leurs contributions; aucune n’a été inférée.
+Les étiquettes, la seconde relecture OCR et les déclarations des autres membres nécessitent leurs contributions; aucune n’a été inférée.
