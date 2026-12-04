@@ -1,0 +1,188 @@
+{
+ "question": "L'article 73-4 a-t-il été modifié depuis 1995 ?",
+ "rules": {
+  "article": "73-4",
+  "question_date": null,
+  "since": "1995-01-01",
+  "route": "amended_since",
+  "lower_types": [],
+  "out_of_scope_reason": null
+ },
+ "refused": false,
+ "answer": "**(a) RÉPONSE COURTE**  \nOui, l’article 73‑4 a été modifié par l’ordonnance n° 96‑21 (art. 9) et la version en vigueur débute le 12 juillet 1996, soit après 1995.  \n\n**(b) EXPLICATION SIMPLE**  \nL’article 73‑4 de la loi 90‑11, qui traite du licenciement abusif, n’est plus dans sa forme originelle : il a été actualisé par l’ordonnance n° 96‑21 (signée en juillet 1996). Cette nouvelle version est applicable depuis le 12 juillet 1996, ce qui montre qu’une modification est intervenue après l’an 1995.  \n\n**(c) ARTICLES CITÉS**  \n\n- **Loi n° 90‑11 du 21 avril 1990**  \n  - *Article 73‑4* – en vigueur, valable du **12‑07‑1996** à aujourd’hui.  \n    > « Si le licenciement d’un travailleur survient en violation des procédures légales et/ou conventionnelles obligatoires, le tribunal saisi… [...] Le jugement rendu en la matière est susceptible de pourvoi en cassation. »  \n\n- **FAITS VÉRIFIÉS (hiérarchie des normes)**  \n  - *Ordonnance n° 96‑21* (art. 9, signé le 09‑07‑1996) – mentionnée comme modifiant la relation avec l’article 73‑4 et vérifiée officiellement.  \n\n**(d) CONFIANCE ET LIMITES**  \n- Niveau de confiance : **élevé**.  \n- Limites : le texte précis de l’ordonnance 96‑21 n’est pas fourni dans le corpus ; la réponse se base sur la mention de sa modification de l’article 73‑4 et la date de mise en vigueur de la version actuelle de l’article. Pour un examen détaillé de la rédaction modifiée, il conviendra de consulter le texte complet de l’ordonnance.",
+ "model_answer": "**(a) RÉPONSE COURTE**  \nOui, l’article 73‑4 a été modifié par l’ordonnance n° 96‑21 (art. 9) et la version en vigueur débute le 12 juillet 1996, soit après 1995.  \n\n**(b) EXPLICATION SIMPLE**  \nL’article 73‑4 de la loi 90‑11, qui traite du licenciement abusif, n’est plus dans sa forme originelle : il a été actualisé par l’ordonnance n° 96‑21 (signée en juillet 1996). Cette nouvelle version est applicable depuis le 12 juillet 1996, ce qui montre qu’une modification est intervenue après l’an 1995.  \n\n**(c) ARTICLES CITÉS**  \n\n- **Loi n° 90‑11 du 21 avril 1990**  \n  - *Article 73‑4* – en vigueur, valable du **12‑07‑1996** à aujourd’hui.  \n    > « Si le licenciement d’un travailleur survient en violation des procédures légales et/ou conventionnelles obligatoires, le tribunal saisi… [...] Le jugement rendu en la matière est susceptible de pourvoi en cassation. »  \n\n- **FAITS VÉRIFIÉS (hiérarchie des normes)**  \n  - *Ordonnance n° 96‑21* (art. 9, signé le 09‑07‑1996) – mentionnée comme modifiant la relation avec l’article 73‑4 et vérifiée officiellement.  \n\n**(d) CONFIANCE ET LIMITES**  \n- Niveau de confiance : **élevé**.  \n- Limites : le texte précis de l’ordonnance 96‑21 n’est pas fourni dans le corpus ; la réponse se base sur la mention de sa modification de l’article 73‑4 et la date de mise en vigueur de la version actuelle de l’article. Pour un examen détaillé de la rédaction modifiée, il conviendra de consulter le texte complet de l’ordonnance.",
+ "prompt": "CONTEXTE (Articles de loi) :\n--- Article 62 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nLe contrat de travail est modifié lorsque la loi, la réglementation, les conventions ou accords collectifs énoncent des règles plus favorables aux travailleurs que celles qui y sont stipulées.\n\n--- Article 73-4 (loi-90-11) ---\n[statut aujourd’hui de cette version : en vigueur | valable du 1996-07-12 au aujourd’hui (pas de date de fin) | applicable aujourd'hui : oui | rédaction issue de ordonnance-96-21]\nSi le licenciement d’un travailleur survient en violation des procédures légales et/ou conventionnelles obligatoires, le tribunal saisi, qui statue en premier et dernier ressort, annule la décision de licenciement pour non respect des procédures, et impose à l’employeur d’accomplir la procédure prévue, et accorde au travailleur, à la charge de l’employeur, une compensation pécuniaire qui ne saurait être inférieure au salaire perçu par le travailleur comme s’il avait continué à travailler.\nSi le licenciement d’un travailleur survient en violation des dispositions de l’article 73 ci-dessus, il est présumé abusif. Le tribunal saisi, statue en premier et en dernier ressort, et se prononce soit, sur la réintégration du travailleur dans l’entreprise avec maintien de ses avantages acquis soit, en cas de refus par l’une ou l’autre des parties, sur l’octroi au travailleur d’une compensation pécuniaire qui ne peut être inférieure à six (6) mois de salaire, sans préjudice des dommages et intérêts éventuels.\nLe jugement rendu en la matière est susceptible de pourvoi en cassation.\n\n--- Article 157 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nToutes dispositions contraires à celles de la présente loi sont abrogées, notamment l’ordonnance n° 71- 74 du 8 novembre 1971 relative à la gestion socialiste des entreprises, l’ordonnance n° 75- 31 du 29 avril 1975 relative aux conditions générales de travail dans le secteur privé, les articles 1 à 179 et 199 à 216 de la loi n° 78- 12 du 5 août 1978 relative au statut général du travailleur, la loi n° 81- 03 du 21 février 1981 fixant la durée légale du travail, la loi n° 81- 08 du 27 juin 1981 relative aux congés annuels, la loi n° 82- 06 du 27 février 1982 relative aux relations individuelles de travail et l’ensemble des textes réglementaires pris pour leur application.\nToutefois, et sous réserve des dispositions de l’article 3 ci-dessus les relations de travail conclues à la date de promulgation de la présente loi, sauf en leurs dispositions contraires, continuent de produire plein effet.\nLeur modification intervient en conformité avec les dispositions de la présente loi.\n\n--- Article 45 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nLa durée du congé principal peut être augmentée pour les travailleurs occupés à des travaux particulièrement pénibles ou dangereux impliquant des contraintes particulières sur les plans physique ou nerveux.\nLes conventions ou accords collectifs fixent les modalités d’application du présent article.\n\n--- Article 105 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nAu niveau de chaque lieu de travail, le représentant habilité de l’employeur assisté de ses principaux collaborateurs tient une réunion au moins tous les trois (03) mois avec les délégués du personnel concernés conformément à l’article 96 précédent sur la base d’un ordre du jour préalablement établi et qui leur aura été communiqué au moins sept (7) jours avant la tenue de la réunion.\n\n\nFAITS VÉRIFIÉS (graphe des textes et hiérarchie des normes) :\n- Depuis le 1995-01-01 : Ordonnance n° 96-21 (Art. 9, signé le 1996-07-09, JO n°43 du 1996-07-10) — relation « modifies » avec l'article 73-4 — statut du lien : verifie_jo_officiel.\n- Selon les versions P3, l'article 73-4 est en vigueur aujourd'hui (version 2 depuis le 1996-07-12).\n\nDATE DE LA QUESTION : aujourd'hui (ne présente comme en vigueur qu'une version applicable aujourd'hui)\n\nQUESTION :\nL'article 73-4 a-t-il été modifié depuis 1995 ?",
+ "api_calls": 0,
+ "new_call_needed": false,
+ "citations_valid": true,
+ "versions_valid": true,
+ "trace": [
+  {
+   "step": "1 rules",
+   "input": {
+    "question": "L'article 73-4 a-t-il été modifié depuis 1995 ?",
+    "date": null
+   },
+   "output": {
+    "article": "73-4",
+    "question_date": null,
+    "since": "1995-01-01",
+    "route": "amended_since",
+    "lower_types": [],
+    "out_of_scope_reason": null
+   },
+   "decision": "route = amended_since",
+   "ms": 0.0
+  },
+  {
+   "step": "2 graph",
+   "input": {
+    "article": "73-4",
+    "since": "1995-01-01"
+   },
+   "output": {
+    "events": [
+     {
+      "label": "Ordonnance n° 96-21",
+      "provision": "Art. 9",
+      "relation": "modifies",
+      "date_signed": "1996-07-09",
+      "edge_status": "verifie_jo_officiel"
+     }
+    ],
+    "lower_texts": 0,
+    "rank_conflicts": [],
+    "graph_citations_valid": true,
+    "facts_for_model": "- Depuis le 1995-01-01 : Ordonnance n° 96-21 (Art. 9, signé le 1996-07-09, JO n°43 du 1996-07-10) — relation « modifies » avec l'article 73-4 — statut du lien : verifie_jo_officiel.\n- Selon les versions P3, l'article 73-4 est en vigueur aujourd'hui (version 2 depuis le 1996-07-12)."
+   },
+   "decision": "1 événement(s), 0 contrôle(s) de hiérarchie",
+   "ms": 1.5
+  },
+  {
+   "step": "3 retrieval",
+   "input": {
+    "question": "L'article 73-4 a-t-il été modifié depuis 1995 ?",
+    "date": null
+   },
+   "output": {
+    "search_numbers": [
+     "62",
+     "73-4",
+     "157",
+     "45",
+     "105"
+    ],
+    "forced": null,
+    "articles": [
+     {
+      "number": "62",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "Le contrat de travail est modifié lorsque la loi, la réglementation, les conventions ou accords collectifs énoncent des règles plus favorables aux travailleurs "
+     },
+     {
+      "number": "73-4",
+      "version_id": 12,
+      "valid_from": "1996-07-12",
+      "valid_to": null,
+      "version_status": "in_force",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "Si le licenciement d’un travailleur survient en violation des procédures légales et/ou conventionnelles obligatoires, le tribunal saisi, qui statue en premier e"
+     },
+     {
+      "number": "157",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "Toutes dispositions contraires à celles de la présente loi sont abrogées, notamment l’ordonnance n° 71- 74 du 8 novembre 1971 relative à la gestion socialiste d"
+     },
+     {
+      "number": "45",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "La durée du congé principal peut être augmentée pour les travailleurs occupés à des travaux particulièrement pénibles ou dangereux impliquant des contraintes pa"
+     },
+     {
+      "number": "105",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "Au niveau de chaque lieu de travail, le représentant habilité de l’employeur assisté de ses principaux collaborateurs tient une réunion au moins tous les trois "
+     }
+    ]
+   },
+   "decision": "5 article(s) pour le modèle",
+   "ms": 517.4
+  },
+  {
+   "step": "4 model",
+   "input": {
+    "model": "openai/gpt-oss-120b",
+    "prompt_chars": 4249,
+    "cached": true
+   },
+   "output": {
+    "answer_chars": 1469
+   },
+   "decision": "réponse lue dans le cache (0 appel)",
+   "ms": 0.6
+  },
+  {
+   "step": "5 citation check",
+   "input": {
+    "cited": [
+     "73-4",
+     "9"
+    ],
+    "graph_provisions": [
+     "Art. 9"
+    ]
+   },
+   "output": {
+    "citations": {
+     "valid": true,
+     "cited": [
+      "73-4",
+      "9"
+     ],
+     "hallucinated": [],
+     "named_in_context": [],
+     "graph_provision": [
+      "9"
+     ],
+     "refusal": false,
+     "quotes_checked": 1,
+     "quotes_missing": []
+    },
+    "versions": {
+     "valid": true,
+     "reference_date": "2026-12-04",
+     "issues": []
+    },
+    "graph_citations_valid": true,
+    "post_processing": {
+     "rank_sentence_added": null,
+     "confidence_capped": null
+    }
+   },
+   "decision": "valide",
+   "ms": 0.4
+  }
+ ],
+ "chain_id": "C2_amended_since"
+}

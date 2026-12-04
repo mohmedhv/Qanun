@@ -90,8 +90,18 @@ def extract_citations(llm_answer: str) -> list[str]:
     return sorted(cited)
 
 
-def check_citations(llm_answer: str, retrieved_articles: list) -> dict:
-    """Detailed check of a RAG answer against the articles it was given."""
+def provision_numbers(provisions) -> set[str]:
+    """'Art. 9', 'Art. 1er', 'Art. 89' (articles of amending texts) -> {'9', '1', '89'}."""
+    return {_norm_number(n) for p in provisions for n in ARTICLE_RE.findall(str(p))}
+
+
+def check_citations(llm_answer: str, retrieved_articles: list, graph_provisions=()) -> dict:
+    """Detailed check of a RAG answer against the articles it was given.
+
+    `graph_provisions`: articles of the amending texts given to the model in the graph facts
+    (e.g. 'Art. 9' of ord. 96-21). A number cited from that list is reported as
+    `graph_provision`, not as invented.
+    """
     texts = {_article_number(a): str(a.get("text", "")) for a in retrieved_articles}
     quotes = _quotes(llm_answer)
     masked = _mask(llm_answer, quotes)
@@ -99,8 +109,10 @@ def check_citations(llm_answer: str, retrieved_articles: list) -> dict:
     # An article not retrieved but named inside a retrieved article's text (12 named in 12 bis)
     # comes from the context: it is reported, not counted as invented.
     in_context = {_norm_number(n) for t in texts.values() for n in ARTICLE_RE.findall(t)}
+    from_graph = provision_numbers(graph_provisions)
     named_in_context = [num for num in cited if num not in texts and num in in_context]
-    hallucinated = [num for num in cited if num not in texts and num not in in_context]
+    graph_provision = [num for num in cited if num not in texts and num not in in_context and num in from_graph]
+    hallucinated = [num for num in cited if num not in texts and num not in in_context and num not in from_graph]
     refusal = REFUSAL in normalize(llm_answer).replace("è", "e")
 
     mentions = [(m.start(), _norm_number(m.group(1))) for m in ARTICLE_RE.finditer(masked)]
@@ -120,7 +132,7 @@ def check_citations(llm_answer: str, retrieved_articles: list) -> dict:
     else:
         valid = not hallucinated and not quotes_missing
     return {"valid": valid, "cited": cited, "hallucinated": hallucinated,
-            "named_in_context": named_in_context, "refusal": refusal,
+            "named_in_context": named_in_context, "graph_provision": graph_provision, "refusal": refusal,
             "quotes_checked": len(quotes), "quotes_missing": quotes_missing}
 
 
@@ -140,6 +152,43 @@ def verify_citations(llm_answer: str, retrieved_articles: list) -> bool:
     if result["valid"] and result["cited"]:
         print("✅ All citations are valid and exist in the retrieved context.")
     return result["valid"]
+
+
+IN_FORCE_RE = re.compile(r"en vigueur|actuellement applicable|toujours applicable")
+NOT_IN_FORCE_RE = re.compile(r"(?:n'est plus|plus) en vigueur|abrog|n'est pas en vigueur|ancienne version|n'était")
+
+
+def check_version_consistency(llm_answer: str, retrieved_articles: list, question_date: str | None = None,
+                              today: str | None = None) -> dict:
+    """Flag an article presented as "en vigueur" when its version is not valid on the date.
+
+    The reference date is the question date, or today for an undated question. A line of the
+    answer that names the article and says "en vigueur" (and not "plus en vigueur" / "abrogé")
+    is a claim that the article applies on that date. Articles without version dates are only
+    flagged when search marked them as repealed (historical_repeal_documented).
+    """
+    from datetime import date as _date
+    ref = question_date or today or _date.today().isoformat()
+    by_number = {_article_number(a): a for a in retrieved_articles}
+    issues = []
+    for line in _mask(llm_answer, _quotes(llm_answer)).splitlines():
+        low = normalize(line)
+        if not IN_FORCE_RE.search(low) or NOT_IN_FORCE_RE.search(low):
+            continue
+        for number in {_norm_number(n) for n in ARTICLE_RE.findall(line)}:
+            art = by_number.get(number)
+            if art is None:
+                continue
+            start, end = art.get("valid_from"), art.get("valid_to")
+            if start:
+                valid = start <= ref and (not end or ref <= end)
+            else:
+                valid = art.get("version_status") != "historical_repeal_documented"
+            if not valid:
+                issues.append({"article": number, "reference_date": ref, "valid_from": start,
+                               "valid_to": end, "version_status": art.get("version_status"),
+                               "line": line.strip()[:160]})
+    return {"valid": not issues, "reference_date": ref, "issues": issues}
 
 
 def article_node(number: str, text_id: str = "loi-90-11") -> str:

@@ -59,7 +59,7 @@ Rerunning either script rewrites its CSV and empties the hand-score columns, so 
 - The citation verifier at run time only checked that cited article numbers were retrieved. The stricter verifier (quotes must appear in the article) was applied afterwards, offline; it led to Q08 being rescored.
 
 ## Next steps (P5 unless noted)
-1. **Open: pass version status and dates to the model.** Add `version_status`, `valid_from` and `valid_to` from `search()` to each article in the context (`eval/rag_pipeline.py`, `build_prompt`). This fixes Q04-type answers.
+1. **Done in week 4 (2026-12-04): pass version status and dates to the model.** With `build_prompt(..., with_versions=True)`, each article header carries its status today, `valid_from`/`valid_to`, whether it applies on the question date, and the amending or repealing text. The multi-step chain (`src/rag/chain.py`, see `docs/chain_examples.md`) uses it. `with_versions=False` keeps the week-3 prompt unchanged, so the RAG results above stay reproducible from the cache.
 2. **Done (2026-11-27): citation verifier** (`eval/citation_verifier.py`, 13 tests in `tests/test_citation_verifier.py`):
    - ✅ a correct refusal ("Je ne trouve pas de règle dans le corpus") with no citation is accepted (Q09, Q10);
    - ✅ an article only named inside a real quote isn't counted; one named in a retrieved article's text is reported as `named_in_context`, not invented (Q02, art. 12 named in 12 bis);

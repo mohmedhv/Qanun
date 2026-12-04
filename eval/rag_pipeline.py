@@ -7,6 +7,7 @@ Run from the repository root:
 """
 import argparse
 import hashlib
+from datetime import date
 
 import pandas as pd
 
@@ -20,14 +21,61 @@ QUESTIONS = ROOT / "eval" / "questions.csv"
 OUTPUT = ROOT / "eval" / "rag_answers.csv"  # eval/results/ is git-ignored
 
 
-def build_prompt(question: str, retrieved_articles: list) -> str:
+STATUS_FR = {"in_force": "en vigueur", "replaced": "remplacée par une version plus récente",
+             "repealed": "abrogée", "historical_repeal_documented": "abrogation documentée (dates non suivies par P3)",
+             "provisional_p2": "texte d'origine non suivi par P3 (dates de validité inconnues)"}
+
+
+def applies_on(art: dict, on_date: str | None) -> bool | None:
+    """Is this article version valid on the date? None when the version has no dates."""
+    start, end = art.get("valid_from"), art.get("valid_to")
+    if not start:
+        return None
+    if on_date is None:
+        on_date = date.today().isoformat()
+    return start <= on_date and (not end or on_date <= end)
+
+
+def version_line(art: dict, question_date: str | None = None) -> str:
+    """One header line with the version status and dates of a retrieved article (Q04 fix)."""
+    status = art.get("version_status") or "provisional_p2"
+    parts = [f"statut aujourd’hui de cette version : {STATUS_FR.get(status, status)}"]
+    if art.get("valid_from"):
+        parts.append(f"valable du {art['valid_from']} au {art.get('valid_to') or 'aujourd’hui (pas de date de fin)'}")
+        ok = applies_on(art, question_date)
+        when = f"le {question_date}" if question_date else "aujourd'hui"
+        parts.append(f"applicable {when} : {'oui' if ok else 'non'}")
+    if art.get("modifying_text_id") and art.get("modifying_text_id") != art.get("text_id"):
+        parts.append(f"rédaction issue de {art['modifying_text_id']}")
+    if art.get("repealing_text_id"):
+        parts.append(f"abrogé par {art['repealing_text_id']}")
+    return " | ".join(parts)
+
+
+def build_prompt(question: str, retrieved_articles: list, with_versions: bool = False,
+                 question_date: str | None = None, facts: str = "") -> str:
+    """Prompt sent to the model.
+
+    with_versions=False is the week-3 prompt, byte for byte (plain RAG, cached answers).
+    with_versions=True adds each article's version status and dates, the question date
+    and the graph/hierarchy facts (week 4 chain, Q04 fix).
+    """
     context = ""
     for art in retrieved_articles:
         # P4 returns the article number in the "number" field (data contract).
         art_num = art.get("number", "Inconnu")
         text_id = art.get("text_id", "")
-        context += f"--- Article {art_num} ({text_id}) ---\n{art.get('text', '')}\n\n"
-    return f"CONTEXTE (Articles de loi) :\n{context}\n\nQUESTION :\n{question}"
+        if with_versions:
+            context += (f"--- Article {art_num} ({text_id}) ---\n[{version_line(art, question_date)}]\n"
+                        f"{art.get('text', '')}\n\n")
+        else:
+            context += f"--- Article {art_num} ({text_id}) ---\n{art.get('text', '')}\n\n"
+    if not with_versions:
+        return f"CONTEXTE (Articles de loi) :\n{context}\n\nQUESTION :\n{question}"
+    when = (f"DATE DE LA QUESTION : {question_date} (réponds selon les versions applicables à cette date)"
+            if question_date else "DATE DE LA QUESTION : aujourd'hui (ne présente comme en vigueur qu'une version applicable aujourd'hui)")
+    facts_block = f"FAITS VÉRIFIÉS (graphe des textes et hiérarchie des normes) :\n{facts}\n\n" if facts else ""
+    return (f"CONTEXTE (Articles de loi) :\n{context}\n{facts_block}{when}\n\nQUESTION :\n{question}")
 
 
 def rag_answer(question: str, date: str = None, config: dict = None, dry_run: bool = False) -> dict:

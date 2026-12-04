@@ -11,4 +11,6 @@ Project LLM: Groq, model `openai/gpt-oss-120b`. The teacher's written return dat
 | Maram | Groq (`openai/gpt-oss-120b`) | Extraction rerun on P3's new data (2 calls; 8 from the cache) | 2026-11-27 |
 | Maram | Groq (`openai/gpt-oss-120b`) | RAG run on the 10 questions (10 calls); answers scored by hand | 2026-11-27 |
 | Maram | Claude Code (coding assistant) | Help writing and checking the P5 scripts (rag_pipeline fixes, baseline, extraction, scoring) and these docs; every result was reviewed by Maram | 2026-11-26 |
+| Maram | Groq (`openai/gpt-oss-120b`) | Multi-step chain demo, 3 questions (3 calls; the refusal makes none). Answers checked by Maram before commit. See `docs/chain_examples.md` | 2026-12-04 |
+| Maram | Claude Code (coding assistant) | Week 4: multi-step chain (`src/rag/chain.py`) and its tests, update of the 2 stale graph-answer tests, comparison script and blank scoring sheet, these docs. Claude Code ran the 3 Groq calls of the chain demo only after Maram approved them, and scored no answer; every result was reviewed by Maram | 2026-12-04 |
 | Ikram | Claude, model Claude| Help writing and checking P2 code and docs (splitter, chunking, amendment parser, OCR scripts, graph builder and tests, graph table) and comparing the base with the official JO; every result was run and reviewed by Ikram | 2026-11-13 to 2026-12-02 |
