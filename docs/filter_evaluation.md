@@ -2,6 +2,8 @@
 
 Les 30 textes échantillonnés dans `eval/filter_labels.csv` ont actuellement le champ `relevant` vide. Il n'existe donc pas encore de matrice de confusion mesurée. Les cellules ci-dessous restent explicitement non calculées; elles ne valent pas zéro.
 
+Labeled texts: **0 / 30**.
+
 | Seuil du filtre | Textes étiquetés | TP | FP | FN | TN | Précision | Rappel |
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 3 | 0/30 | n/a | n/a | n/a | n/a | n/a | n/a |

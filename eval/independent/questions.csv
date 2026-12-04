@@ -1,0 +1,11 @@
+﻿question_id,question,language,answer_type,date,expected_answer,expected_article_number,expected_cite_id,split,source,source_url,how_checked,author,verifier,verified_date,tracked_by_p3,derived_from_graph
+IQ01,,fr,dated,,,,,independent,,,,,,,,no
+IQ02,,fr,dated,,,,,independent,,,,,,,,no
+IQ03,,fr,dated,,,,,independent,,,,,,,,no
+IQ04,,fr,dated,,,,,independent,,,,,,,,no
+IQ05,,fr,no_answer,,,,,independent,,,,,,,,no
+IQ06,,fr,no_answer,,,,,independent,,,,,,,,no
+IQ07,,fr,no_answer,,,,,independent,,,,,,,,no
+IQ08,,fr,direct,,,,,independent,,,,,,,,no
+IQ09,,fr,direct,,,,,independent,,,,,,,,no
+IQ10,,fr,combined,,,,,independent,,,,,,,,no

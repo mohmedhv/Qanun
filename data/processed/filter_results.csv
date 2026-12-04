@@ -1,0 +1,33 @@
+text_id,type,score,matched_terms,kept,reason
+arrete-2025-11-02-1,arrete,0,,false,below_threshold
+arrete-2025-12-06-1,arrete,1,travail,false,below_threshold
+autre-04-d-c-c-cc-26-2,autre,0,,false,type_autre
+autre-04-d-c-c-cc-26,autre,0,,false,type_autre
+decret-executif-26-252,decret,0,,false,below_threshold
+decret-executif-26-253,decret,0,,false,below_threshold
+decret-executif-26-254,decret,0,,false,below_threshold
+decret-executif-26-255,decret,2,contrat de travail;travail,false,below_threshold
+decret-executif-26-256,decret,0,,false,below_threshold
+decret-executif-26-257,decret,2,travail;salaire,false,below_threshold
+decret-executif-26-258,decret,4,travailleur;employeur;relations de travail;travail,true,kept
+decret-executif-26-268,decret,3,relations de travail;travail;salaire,true,kept
+decret-executif-26-270,decret,1,travail,false,below_threshold
+decret-executif-26-271,decret,0,,false,below_threshold
+decret-executif-26-272,decret,0,,false,below_threshold
+decret-executif-26-273,decret,0,,false,below_threshold
+decret-presidentiel-26-239,decret,0,,false,below_threshold
+decret-presidentiel-26-240,decret,0,,false,below_threshold
+decret-presidentiel-26-241,decret,0,,false,below_threshold
+decret-presidentiel-26-242,decret,0,,false,below_threshold
+decret-presidentiel-26-243,decret,0,,false,below_threshold
+decret-presidentiel-26-244,decret,4,travail,true,kept
+decret-presidentiel-26-245,decret,1,travail,false,below_threshold
+decret-presidentiel-26-248,decret,0,,false,below_threshold
+decret-presidentiel-26-249,decret,0,,false,below_threshold
+decret-presidentiel-26-250,decret,0,,false,below_threshold
+decret-presidentiel-26-251,decret,0,,false,below_threshold
+decret-presidentiel-26-259,decret,1,travail,false,below_threshold
+decret-presidentiel-26-267,decret,0,,false,below_threshold
+decret-presidentiel-26-269,decret,0,,false,below_threshold
+loi-90-11,loi,17,travailleur;employeur;contrat de travail;relations de travail;travail;salaire;conge;licenciement;syndicat;syndical;greve,true,kept
+ordonnance-26-01,ordonnance,1,conge,false,below_threshold
