@@ -98,3 +98,43 @@ def test_article_named_in_context_is_reported_not_invented():
     assert result["named_in_context"] == ["12"]
     assert result["hallucinated"] == []
     assert result["valid"] is True
+
+
+# Week 4: version consistency (an article presented as "en vigueur" must be valid on the date)
+from eval.citation_verifier import check_version_consistency  # noqa: E402
+
+ART_22_V1 = {"number": "22", "text": "La durée légale de travail est fixée à quarante quatre (44) heures.",
+             "valid_from": "1990-04-27", "valid_to": "1997-03-11", "version_status": "repealed"}
+
+
+def test_repealed_article_presented_as_in_force_today_is_flagged():
+    answer = "(c) ARTICLES CITÉS\n- Article 22 — version en vigueur : 44 heures par semaine."
+    result = check_version_consistency(answer, [ART_22_V1], None, today="2026-12-04")
+    assert result["valid"] is False
+    assert result["issues"][0]["article"] == "22"
+
+
+def test_same_article_in_force_on_a_past_question_date_passes():
+    answer = "(c) ARTICLES CITÉS\n- Article 22 — version en vigueur du 1990-04-27 au 1997-03-11."
+    assert check_version_consistency(answer, [ART_22_V1], "1995-12-31")["valid"] is True
+
+
+def test_article_said_to_be_no_longer_in_force_passes():
+    answer = "- Article 22 : n'est plus en vigueur (abrogé par l'ordonnance 97-03)."
+    assert check_version_consistency(answer, [ART_22_V1], None, today="2026-12-04")["valid"] is True
+
+
+# Week 4: provisions of amending texts listed in the graph facts (C2: "ord. 96-21, art. 9")
+ART_73_4_SHORT = {"number": "73-4", "text": "Si le licenciement d'un travailleur survient en violation des procédures légales."}
+
+
+def test_graph_provision_is_accepted_and_reported_apart():
+    answer = "Oui, l'Article 73-4 a été modifié par l'ordonnance n° 96-21 (art. 9)."
+    result = check_citations(answer, [ART_73_4_SHORT], graph_provisions=["Art. 9"])
+    assert result["graph_provision"] == ["9"] and result["hallucinated"] == [] and result["valid"] is True
+
+
+def test_same_number_without_graph_facts_is_still_flagged():
+    answer = "Oui, l'Article 73-4 a été modifié par l'ordonnance n° 96-21 (art. 9)."
+    result = check_citations(answer, [ART_73_4_SHORT])
+    assert result["hallucinated"] == ["9"] and result["valid"] is False

@@ -1,0 +1,218 @@
+{
+ "question": "Un décret exécutif peut-il fixer le SNMG autrement que l'article 87 de la loi 90-11 ?",
+ "rules": {
+  "article": "87",
+  "question_date": null,
+  "since": null,
+  "route": "hierarchy",
+  "lower_types": [
+   "decret-executif",
+   "decret_executif"
+  ],
+  "out_of_scope_reason": null
+ },
+ "refused": false,
+ "answer": "**(a) RÉPONSE COURTE**  \nUn décret exécutif ne peut fixer le SNMG que dans le cadre fixé par l’article 87 de la loi 90‑11.\n\n**(b) EXPLICATION SIMPLE**  \nL’article 87 précise que le salaire national minimum garanti est déterminé après consultation des organisations syndicales et des employeurs, en tenant compte de critères économiques, et indique que « les éléments constitutifs du SNMG et son montant sont fixés par décret ». Ainsi, tout décret qui fixerait le SNMG doit se conformer à ces conditions ; il ne peut pas établir le SNMG d’une manière différente de ce qui est prévu par cet article.\n\n**(c) ARTICLES CITÉS**  \n\n- **Loi n° 90‑11**, Article 87  \n  - **Version** : en vigueur | valable du 2015‑01‑02 au aujourd’hui (pas de date de fin)  \n  - **Texte pertinent** : « Le salaire national minimum garanti (SNMG) ... est fixé après consultation des associations syndicales de travailleurs et d’employeurs les plus représentatives. … Les éléments constitutifs du SNMG et son montant sont fixés par décret. »\n\nHiérarchie des normes (contrôle automatique, rank_conflict) : la loi n° 90-11 (rang 2) prévaut sur un décret exécutif (rang 3), selon le principe de la norme supérieure ; un décret exécutif ne peut donc pas déroger à l'article 87.\n\n**(d) CONFIANCE ET LIMITES**  \n- **Niveau de confiance** : faible. (plafonné à « faible » par le contrôle automatique : liens du graphe non vérifiés au JO officiel)  \n- **Limites** : le corpus ne contient pas le texte du décret exécutif lui‑même ; il convient donc de vérifier le contenu exact du décret pour s’assurer qu’il respecte bien les exigences de l’article 87 (consultation, critères économiques, etc.). Aucun autre article du corpus ne prévoit de procédure différente pour la fixation du SNMG.",
+ "model_answer": "**(a) RÉPONSE COURTE**  \nUn décret exécutif ne peut fixer le SNMG que dans le cadre fixé par l’article 87 de la loi 90‑11.\n\n**(b) EXPLICATION SIMPLE**  \nL’article 87 précise que le salaire national minimum garanti est déterminé après consultation des organisations syndicales et des employeurs, en tenant compte de critères économiques, et indique que « les éléments constitutifs du SNMG et son montant sont fixés par décret ». Ainsi, tout décret qui fixerait le SNMG doit se conformer à ces conditions ; il ne peut pas établir le SNMG d’une manière différente de ce qui est prévu par cet article.\n\n**(c) ARTICLES CITÉS**  \n\n- **Loi n° 90‑11**, Article 87  \n  - **Version** : en vigueur | valable du 2015‑01‑02 au aujourd’hui (pas de date de fin)  \n  - **Texte pertinent** : « Le salaire national minimum garanti (SNMG) ... est fixé après consultation des associations syndicales de travailleurs et d’employeurs les plus représentatives. … Les éléments constitutifs du SNMG et son montant sont fixés par décret. »\n\n**(d) CONFIANCE ET LIMITES**  \n- **Niveau de confiance** : élevé.  \n- **Limites** : le corpus ne contient pas le texte du décret exécutif lui‑même ; il convient donc de vérifier le contenu exact du décret pour s’assurer qu’il respecte bien les exigences de l’article 87 (consultation, critères économiques, etc.). Aucun autre article du corpus ne prévoit de procédure différente pour la fixation du SNMG.",
+ "prompt": "CONTEXTE (Articles de loi) :\n--- Article 87 (loi-90-11) ---\n[statut aujourd’hui de cette version : en vigueur | valable du 2015-01-02 au aujourd’hui (pas de date de fin) | applicable aujourd'hui : oui | rédaction issue de loi-14-10]\nLe salaire national minimum garanti (SNMG) applicable dans les secteurs d'activité est fixé après consultation des associations syndicales de travailleurs et d'employeurs les plus représentatives.\nPour la détermination du SNMG, il est tenu compte de l'évolution :\n– de la productivité moyenne nationale enregistrée ;\n– de l'indice des prix à la consommation ;\n– de la conjoncture économique générale.\nLes éléments constitutifs du SNMG et son montant sont fixés par décret.\n\n--- Article 157 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nToutes dispositions contraires à celles de la présente loi sont abrogées, notamment l’ordonnance n° 71- 74 du 8 novembre 1971 relative à la gestion socialiste des entreprises, l’ordonnance n° 75- 31 du 29 avril 1975 relative aux conditions générales de travail dans le secteur privé, les articles 1 à 179 et 199 à 216 de la loi n° 78- 12 du 5 août 1978 relative au statut général du travailleur, la loi n° 81- 03 du 21 février 1981 fixant la durée légale du travail, la loi n° 81- 08 du 27 juin 1981 relative aux congés annuels, la loi n° 82- 06 du 27 février 1982 relative aux relations individuelles de travail et l’ensemble des textes réglementaires pris pour leur application.\nToutefois, et sous réserve des dispositions de l’article 3 ci-dessus les relations de travail conclues à la date de promulgation de la présente loi, sauf en leurs dispositions contraires, continuent de produire plein effet.\nLeur modification intervient en conformité avec les dispositions de la présente loi.\n\n--- Article 12 bis (loi-90-11) ---\n[statut aujourd’hui de cette version : en vigueur | valable du 1996-07-12 au aujourd’hui (pas de date de fin) | applicable aujourd'hui : oui | rédaction issue de ordonnance-96-21]\nEn vertu des attributions qui lui sont dévolues par la législation et la réglementation en vigueur, l’inspecteur du travail territorialement compétent s’assure que le contrat de travail à durée déterminée est conclu pour l’un des cas expressément cités par l’article 12 de la présente loi, et que la durée prévue au contrat correspond à l’activité pour laquelle le travailleur a été recruté.\n\n--- Article 120 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nLes conventions collectives conclues dans les conditions fixées par la présente loi traitent des conditions d’emploi et de travail et peuvent notamment traiter des éléments ci-après : 1 ) classification professionnelle. 2 ) normes de travail, y compris les horaires de travail et leur répartition. 3 ) salaires de base minimum correspondants. 4 ) indemnités liées à l’ancienneté, aux heures supplémentaires ou aux conditions de travail y compris l’indemnité de zone. 5 ) primes liées à la productivité et aux résultats du travail. 6 ) modalités de rémunération au rendement pour les catégories de travailleurs concernés. 7 ) remboursement de frais engagés. 8 ) période d’essai et préavis. 9 ) durée de travail effectif pour les emplois à fortes sujétions ou comportant des périodes d’inactivité. 10 ) absences spéciales. 11 ) procédures de conciliation en cas de conflit collectif de travail. 12 ) service minimum en cas de grève. 13 ) exercice du droit syndical. 14 ) durée de la convention et modalités de reconduction, de révision ou de dénonciation.\n\n--- Article 127 (loi-90-11) ---\n[statut aujourd’hui de cette version : texte d'origine non suivi par P3 (dates de validité inconnues)]\nLes conventions collectives obligent tous ceux qui les ont signées ou qui y ont adhéré dès accomplissement des formalités prévues à l’article précédent.\n\n\nFAITS VÉRIFIÉS (graphe des textes et hiérarchie des normes) :\n- Textes d'application liés à l'article 87 dans le graphe (10) : Décret exécutif n° 15-59 (2015-02-08), Décret exécutif n° 15-107 (2015-04-21), Décret exécutif n° 15-205 (2015-07-27), Décret exécutif n° 15-319 (2015-12-13), Décret exécutif n° 15-338 (2015-12-28), Décret exécutif n° 16-122 (2016-04-06) et 4 autres. Statut de ces liens : portal_listed_unverified (non vérifiés au JO). Leur texte n'est pas dans le corpus.\n- Hiérarchie des normes (rank_conflict, P3) : Le texte 'loi-90-11' (type: loi, rang: 2) prévaut sur 'decret-executif-15-59' (type: decret_executif, rang: 3) en vertu du principe de primauté de la norme supérieure. Règle : lex_superior. Texte qui prévaut : loi-90-11.\n- Selon les versions P3, l'article 87 est en vigueur aujourd'hui (version 2 depuis le 2015-01-02).\n\nDATE DE LA QUESTION : aujourd'hui (ne présente comme en vigueur qu'une version applicable aujourd'hui)\n\nQUESTION :\nUn décret exécutif peut-il fixer le SNMG autrement que l'article 87 de la loi 90-11 ?",
+ "api_calls": 0,
+ "new_call_needed": false,
+ "citations_valid": true,
+ "versions_valid": true,
+ "trace": [
+  {
+   "step": "1 rules",
+   "input": {
+    "question": "Un décret exécutif peut-il fixer le SNMG autrement que l'article 87 de la loi 90-11 ?",
+    "date": null
+   },
+   "output": {
+    "article": "87",
+    "question_date": null,
+    "since": null,
+    "route": "hierarchy",
+    "lower_types": [
+     "decret-executif",
+     "decret_executif"
+    ],
+    "out_of_scope_reason": null
+   },
+   "decision": "route = hierarchy",
+   "ms": 0.0
+  },
+  {
+   "step": "2 graph",
+   "input": {
+    "article": "87",
+    "since": null
+   },
+   "output": {
+    "events": [
+     {
+      "label": "Loi n° 14-10",
+      "provision": "Art. 89",
+      "relation": "modifies",
+      "date_signed": "2014-12-30",
+      "edge_status": "verifie_jo_officiel"
+     }
+    ],
+    "lower_texts": 10,
+    "rank_conflicts": [
+     {
+      "text_a": "decret-executif-15-59",
+      "text_b": "loi-90-11",
+      "prevailing_text": "loi-90-11",
+      "winner": "text_b",
+      "rank_a": 3,
+      "rank_b": 2,
+      "type_a": "decret_executif",
+      "type_b": "loi",
+      "rule": "lex_superior",
+      "explanation": "Le texte 'loi-90-11' (type: loi, rang: 2) prévaut sur 'decret-executif-15-59' (type: decret_executif, rang: 3) en vertu du principe de primauté de la norme supérieure."
+     }
+    ],
+    "graph_citations_valid": true,
+    "facts_for_model": "- Textes d'application liés à l'article 87 dans le graphe (10) : Décret exécutif n° 15-59 (2015-02-08), Décret exécutif n° 15-107 (2015-04-21), Décret exécutif n° 15-205 (2015-07-27), Décret exécutif n° 15-319 (2015-12-13), Décret exécutif n° 15-338 (2015-12-28), Décret exécutif n° 16-122 (2016-04-06) et 4 autres. Statut de ces liens : portal_listed_unverified (non vérifiés au JO). Leur texte n'est pas dans le corpus.\n- Hiérarchie des normes (rank_conflict, P3) : Le texte 'loi-90-11' (type: loi, rang: 2) prévaut sur 'decret-executif-15-59' (type: decret_executif, rang: 3) en vertu du principe de primauté de la norme supérieure. Règle : lex_superior. Texte qui prévaut : loi-90-11.\n- Selon les versions P3, l'article 87 est en vigueur aujourd'hui (version 2 depuis le 2015-01-02)."
+   },
+   "decision": "1 événement(s), 1 contrôle(s) de hiérarchie",
+   "ms": 0.7
+  },
+  {
+   "step": "3 retrieval",
+   "input": {
+    "question": "Un décret exécutif peut-il fixer le SNMG autrement que l'article 87 de la loi 90-11 ?",
+    "date": null
+   },
+   "output": {
+    "search_numbers": [
+     "87",
+     "157",
+     "12 bis",
+     "120",
+     "127"
+    ],
+    "forced": null,
+    "articles": [
+     {
+      "number": "87",
+      "version_id": 5,
+      "valid_from": "2015-01-02",
+      "valid_to": null,
+      "version_status": "in_force",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "Le salaire national minimum garanti (SNMG) applicable dans les secteurs d'activité est fixé après consultation des associations syndicales de travailleurs et d'"
+     },
+     {
+      "number": "157",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "Toutes dispositions contraires à celles de la présente loi sont abrogées, notamment l’ordonnance n° 71- 74 du 8 novembre 1971 relative à la gestion socialiste d"
+     },
+     {
+      "number": "12 bis",
+      "version_id": 11,
+      "valid_from": "1996-07-12",
+      "valid_to": null,
+      "version_status": "in_force",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "En vertu des attributions qui lui sont dévolues par la législation et la réglementation en vigueur, l’inspecteur du travail territorialement compétent s’assure "
+     },
+     {
+      "number": "120",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "Les conventions collectives conclues dans les conditions fixées par la présente loi traitent des conditions d’emploi et de travail et peuvent notamment traiter "
+     },
+     {
+      "number": "127",
+      "version_id": null,
+      "valid_from": null,
+      "valid_to": null,
+      "version_status": "provisional_p2",
+      "applies_on_question_date": null,
+      "method": "hybrid",
+      "text": "Les conventions collectives obligent tous ceux qui les ont signées ou qui y ont adhéré dès accomplissement des formalités prévues à l’article précédent."
+     }
+    ]
+   },
+   "decision": "5 article(s) pour le modèle",
+   "ms": 20.6
+  },
+  {
+   "step": "4 model",
+   "input": {
+    "model": "openai/gpt-oss-120b",
+    "prompt_chars": 4972,
+    "cached": true
+   },
+   "output": {
+    "answer_chars": 1419
+   },
+   "decision": "réponse lue dans le cache (0 appel)",
+   "ms": 0.6
+  },
+  {
+   "step": "5 citation check",
+   "input": {
+    "cited": [
+     "87"
+    ],
+    "graph_provisions": [
+     "Art. 89"
+    ]
+   },
+   "output": {
+    "citations": {
+     "valid": true,
+     "cited": [
+      "87"
+     ],
+     "hallucinated": [],
+     "named_in_context": [],
+     "graph_provision": [],
+     "refusal": false,
+     "quotes_checked": 2,
+     "quotes_missing": []
+    },
+    "versions": {
+     "valid": true,
+     "reference_date": "2026-12-04",
+     "issues": []
+    },
+    "graph_citations_valid": true,
+    "post_processing": {
+     "rank_sentence_added": "Hiérarchie des normes (contrôle automatique, rank_conflict) : la loi n° 90-11 (rang 2) prévaut sur un décret exécutif (rang 3), selon le principe de la norme supérieure ; un décret exécutif ne peut donc pas déroger à l'article 87.",
+     "confidence_capped": {
+      "from": "élevé",
+      "to": "faible",
+      "unverified_links": [
+       "Décret exécutif n° 15-107 (portal_listed_unverified)",
+       "Décret exécutif n° 15-205 (portal_listed_unverified)",
+       "Décret exécutif n° 15-319 (portal_listed_unverified)",
+       "Décret exécutif n° 15-338 (portal_listed_unverified)",
+       "Décret exécutif n° 15-59 (portal_listed_unverified)",
+       "Décret exécutif n° 16-122 (portal_listed_unverified)",
+       "Décret exécutif n° 16-162 (portal_listed_unverified)",
+       "Décret exécutif n° 16-163 (portal_listed_unverified)",
+       "Décret exécutif n° 17-107 (portal_listed_unverified)",
+       "Décret exécutif n° 17-136 (portal_listed_unverified)"
+      ]
+     }
+    }
+   },
+   "decision": "valide ; réponse complétée par le code : rank_sentence_added, confidence_capped",
+   "ms": 0.4
+  }
+ ],
+ "chain_id": "C3_hierarchy"
+}

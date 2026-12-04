@@ -1,0 +1,42 @@
+{
+ "question": "Quel est le préavis de démission en France ?",
+ "rules": {
+  "article": null,
+  "question_date": null,
+  "since": null,
+  "route": "refuse",
+  "lower_types": [],
+  "out_of_scope_reason": "droit étranger (« en France »)"
+ },
+ "refused": true,
+ "answer": "(a) RÉPONSE COURTE\nJe ne trouve pas de règle dans le corpus.\n\n(b) EXPLICATION SIMPLE\nLa question porte sur un droit étranger (« en France »), hors du corpus.\n\n(c) ARTICLES CITÉS\nAucun.\n\n(d) CONFIANCE ET LIMITES\nNiveau de confiance : élevé.\nLimites : le corpus ne couvre que le droit du travail algérien (loi n° 90-11 et ses textes modificatifs) ; le système informe et ne remplace pas un avocat.",
+ "prompt": null,
+ "api_calls": 0,
+ "new_call_needed": false,
+ "trace": [
+  {
+   "step": "1 rules",
+   "input": {
+    "question": "Quel est le préavis de démission en France ?",
+    "date": null
+   },
+   "output": {
+    "article": null,
+    "question_date": null,
+    "since": null,
+    "route": "refuse",
+    "lower_types": [],
+    "out_of_scope_reason": "droit étranger (« en France »)"
+   },
+   "decision": "refus avant le modèle : droit étranger (« en France »)",
+   "ms": 0.0
+  }
+ ],
+ "skipped": [
+  "2 graph",
+  "3 retrieval",
+  "4 model",
+  "5 citation check"
+ ],
+ "chain_id": "C4_refusal"
+}
