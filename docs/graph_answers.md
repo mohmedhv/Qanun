@@ -9,7 +9,7 @@ python -m pytest tests/test_graph_answers.py
 
 ## How it works
 1. **Article:** read from the question ("article 73", "l’article 87 bis", "art. 73‑4" with any dash).
-2. **Graph** (P2, Ikram, `data/graph/edges.csv` and `nodes.csv`): take the `modifies`, `repeals` and `adds` edges from a text to that article. Each gives the amending text, its article (`provision`), the date signed, the JO number and date, the source URL, and the edge status (`verifie_jo_officiel`, `regex_to_check`, …). Text-to-text `summary_link` edges are ignored.
+2. **Graph** (P2, Ikram, `data/graph/edges.csv` and `nodes.csv`): take the `modifies`, `repeals` and `adds` edges from a text to that article. Each gives the amending text, its article (`provision`), the date signed, the JO number and date, the source URL, and the edge status (`verifie_jo_officiel`, `verifie_texte_loi`, …). Text-to-text `summary_link` edges are ignored.
 3. **Versions** (P3, Mohcem, `src/versions/versions.py`): `list_versions` checks each event against P3's history.
    - `confirmed`: a version was created or repealed by that text.
    - `mismatch`: versions exist, but none comes from that text.
