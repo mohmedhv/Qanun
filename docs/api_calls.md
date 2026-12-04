@@ -11,4 +11,8 @@ The LLM wrapper (`src/rag/llm_cache.py`, Groq) records every uncached provider c
 | 2026-11-26 | Maram | openai/gpt-oss-120b | Replay of the extraction from the cache | 0 |
 | 2026-11-27 | Maram | openai/gpt-oss-120b | Extraction rerun on P3's new amendments data (10 prompts, 8 from the cache) | 2 |
 | 2026-11-27 | Maram | openai/gpt-oss-120b | RAG run on the 10 questions (P4 hybrid search, top 5, system prompt) | 10 |
-| **Total logged** | | | | **32** |
+| 2026-12-04 | Maram | — | Week 4: stale tests, docs, chain and comparison script built and tested with a fake LLM and `--dry-run` | 0 |
+| 2026-12-04 | Maram | openai/gpt-oss-120b | Multi-step chain demo (`python -m src.rag.chain --demo --run`): C1 dated, C2 amended since, C3 hierarchy; C4 (refusal) stops at the rules step with no call. Log 32 → 35 lines | 3 |
+| **Total logged** | | | | **35** |
+
+**How to count:** `wc -l cache/llm/api_calls.jsonl` before and after each run. The difference is that run's number of calls. On 2026-12-04, after the chain demo, the file has 35 lines, which matches the total above. Cached answers and dry runs add no line. Every week 4 script defaults to a dry run that prints how many new calls a real run would make.
