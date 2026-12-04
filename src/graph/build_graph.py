@@ -139,6 +139,31 @@ def extract_cites(articles: list[dict]):
 
 
 # ---------------------------------------------------------------- the graph
+REVIEW_PATH = ROOT / "data" / "week4" / "graph_edge_review_week4.csv"
+# verdict -> new status for the `cites` and `applies` edges reviewed by hand in week 4 (P2)
+REVIEWED = {("cites", "correct"): "verifie_texte_loi", ("applies", "correct"): "verifie_copie_publiee",
+            ("cites", "incorrect"): "rejete_revue", ("cites", "not_related"): "rejete_revue",
+            ("applies", "incorrect"): "rejete_revue", ("applies", "not_related"): "rejete_revue"}
+
+
+def apply_review(g, review_path=REVIEW_PATH) -> int:
+    """Updates `cites`/`applies` edge statuses from the hand review. `unsure` or missing rows keep their status."""
+    path = Path(review_path)
+    if not path.exists():
+        return 0
+    with path.open(encoding="utf-8", newline="") as f:
+        reviews = {(r["source"], r["target"], r["relation"]): r for r in csv.DictReader(f)}
+    done = 0
+    for u, v, k, d in g.edges(keys=True, data=True):
+        r = reviews.get((u, v, d["relation"]))
+        new = REVIEWED.get((d["relation"], r["verdict"])) if r else None
+        if new:
+            d["status"] = "verifie_index_jo" if (new == "verifie_copie_publiee" and r["jo_check"] == "published_here") else new
+            d["provision"] = f"{r['evidence']} [{r['reviewer']}, {r['date']}]"
+            done += 1
+    return done
+
+
 def build_graph(db_path=DB_PATH, evolution_path=EVOLUTION_PATH, report=None) -> nx.MultiDiGraph:
     g = nx.MultiDiGraph()
     con = sqlite3.connect(db_path)
@@ -238,6 +263,7 @@ def build_graph(db_path=DB_PATH, evolution_path=EVOLUTION_PATH, report=None) -> 
                        type="lexical_candidate", status="lexical_match_unreviewed", origin="seed vocabulary")
             g.add_edge(node, concept_node, relation="mentions", source_url=attrs.get("source_url"),
                        status="lexical_match_unreviewed", origin=f"{attrs['entity'].lower()} content")
+    apply_review(g)
     if report is not None:
         report.update(cites=cites, rejected=rejected)
     con.close()
