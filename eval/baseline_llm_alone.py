@@ -3,7 +3,7 @@
 Each question is framed "En droit algérien, ..." so the model does not default
 to French law. Run from the repo root:  python -m eval.baseline_llm_alone
 """
-import pandas as pd
+import csv
 
 from src.common.config import ROOT, load_config
 from src.rag.llm_cache import generate_cached
@@ -26,9 +26,10 @@ def frame(question: str, category: str = "") -> str:
 def main() -> None:
     config = load_config()
     model = config["llm"]["model"]
-    questions = pd.read_csv(ROOT / "eval/questions.csv", encoding="utf-8-sig").fillna("")
+    with open(ROOT / "eval/questions.csv", encoding="utf-8-sig", newline="") as handle:
+        questions = list(csv.DictReader(handle))
     rows = []
-    for q in questions.to_dict("records"):
+    for q in questions:
         prompt = frame(str(q["question"]), str(q["category"]))
         print(f"{q['question_id']} - {prompt[:70]}")
         answer = generate_cached(prompt, config=config)
@@ -41,7 +42,10 @@ def main() -> None:
             "cited_article": "", "notes": "",
         })
     destination = ROOT / "eval/baseline_llm_alone.csv"
-    pd.DataFrame(rows).to_csv(destination, index=False, encoding="utf-8-sig")
+    with open(destination, "w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
+        writer.writeheader()
+        writer.writerows(rows)
     print(f"Wrote {destination}")
 
 

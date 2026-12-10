@@ -119,7 +119,7 @@ def test_hierarchy_uses_rank_conflict_and_loi_prevails():
     conflicts = res["trace"][1]["output"]["rank_conflicts"]
     assert conflicts and all(c["prevailing_text"] == "loi-90-11" and c["rule"] == "lex_superior" for c in conflicts)
     assert all(c["type_a"] == "decret_executif" for c in conflicts)
-    assert "portal_listed_unverified" in llm.prompts[0]
+    assert "verifie_index_jo" in llm.prompts[0]
 
 
 def test_named_article_missed_by_search_is_added_from_p3():
@@ -161,7 +161,7 @@ def test_c3_step5_caps_confidence_when_graph_links_are_unverified():
     res = run_chain(C3_QUESTION, run=True, llm=FakeLLM(C3_MODEL_ANSWER), search_fn=fake_search(["87"]), config=CONFIG)
     capped = res["trace"][4]["output"]["post_processing"]["confidence_capped"]
     assert capped["from"] == "élevé" and capped["to"] == "faible"
-    assert any("portal_listed_unverified" in link for link in capped["unverified_links"])
+    assert any("verifie_index_jo" in link for link in capped["unverified_links"])
     assert "**Niveau de confiance** : faible. (plafonné à « faible »" in res["answer"]
     assert "élevé" not in res["answer"].split("(d) CONFIANCE")[1]
     assert "confidence_capped" in res["trace"][4]["decision"]
