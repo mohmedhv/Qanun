@@ -99,12 +99,42 @@ def test_search_rejects_bad_inputs(monkeypatch):
 
 
 def test_search_handoff_contract(monkeypatch):
-    monkeypatch.setenv('JURIDEAZOR_SEARCH_METHOD','bm25')
-    result=svc.search('Quelle est la durée légale hebdomadaire du travail ?', k=5)
+    monkeypatch.setenv("JURIDEAZOR_SEARCH_METHOD", "bm25")
+
+    result = svc.search(
+        "Quelle est la dur?e l?gale hebdomadaire du travail ?",
+        k=5
+    )
+
     assert result
-    assert {'cite_id','score','number','text','source_url','version_id','valid_from','valid_to','version_verified','method'} <= result[0].keys()
-    assert result[0]['version_id'] is None
-    assert result[0]['version_verified'] is False
+
+    required = {
+        "cite_id", "score", "number", "text",
+        "source_url", "version_id", "valid_from",
+        "valid_to", "version_verified", "method"
+    }
+
+    for item in result:
+        assert required <= item.keys()
+        assert item["version_verified"] is False
+
+        if item["version_id"] is None:
+            assert item["version_status"] == "provisional_p2"
+        else:
+            with sqlite3.connect("data/db/qanun.db") as con:
+                row = con.execute(
+                    """
+                    SELECT article_number, article_id
+                    FROM versions
+                    WHERE version_id = ?
+                    """,
+                    (item["version_id"],)
+                ).fetchone()
+
+            assert row is not None
+            assert row[0] == item["number"]
+            assert row[1] == item["article_id"]
+
 
 
 def test_semantic_cache_detects_text_change_without_download(tmp_path):
