@@ -51,7 +51,16 @@ Rerunning either script rewrites its CSV and empties the hand-score columns, so 
 ## What changes and why
 - **Grounding works.** With the retrieved articles and the system prompt, the model stops inventing texts and numbers. Every RAG answer uses the 4-part format, and the right figures appear: +50 % overtime, 6/12-month trial period, 2.5 days per month of leave.
 - **The main RAG error is now retrieval: 4 of the 6 answers not fully correct.** The other two are Q04 (wrong version) and Q08 (a quote that joins two paragraphs of 73-4 and misstates the condition). When the right article isn't in the top 5 (12 for CDD, 73 for dismissal, 42 for leave in the South), the model either refuses honestly (Q07, Q09) or says the context is insufficient (Q02). That's a much safer failure than the baseline's confident invention.
-- **One version error (Q04).** Search flagged art. 22 as `historical_repeal_documented`, but the pipeline doesn't pass that status to the model, so it stated the 1990 rule (44 h) as "en vigueur".
+- **Erreur de version (Q04).** Depuis le 2026-12-04, le statut de version et les dates sont transmis au modèle (`build_prompt(..., with_versions=True)`). L'erreur Q04 a été mesurée AVANT ce changement et n'a pas été réévaluée.
+
+| Question | Articles récupérés (`retrieved_articles`) | Articles cités (`cited_by_model`) | Cause |
+|---|---|---|---|
+| Q02 | 47;12 bis;120;73;139 | 12;12 bis | Récupération |
+| Q04 | 22;33;24;23;43 | 22 | Version |
+| Q05 | 157;64;94;41;40 | 40;41 | Récupération partielle : parmi 39–42, seuls 40–41 ont été récupérés et cités |
+| Q07 | 77;62;27;82;81 | 77 | Récupération |
+| Q08 | 81;41;83;73-4;73 | 73 | Citation erronée : la citation assemble deux paragraphes de l'article 73-4 |
+| Q09 | 27;77;62;96;97 | — | Récupération |
 
 ## Limits
 - 10 questions, hand-scored by one person, so the figures aren't a general measure. Two references are themselves doubtful: Q02 (13 is about part-time work) and Q07/Q08 (74 and 75 don't cover dismissal; 73-4 does). See `docs/baseline_results.md`.
