@@ -15,7 +15,9 @@ The earlier run used 20 French questions, 10 `dev` and 10 held-out `test`. Each 
 - **Hybrid**: article-deduplicated Reciprocal Rank Fusion with constant 60. Every available article rank is considered rather than truncating source lists at 30. RRF scores are not BM25 nor cosine similarities.
 - **Recall@k**: fraction of questions where the expected `cite_id` is within the first `k` distinct article citations. **MRR@5**: mean reciprocal rank of first expected article, counted as zero beyond the top five. The results below are from the updated package run by P4 on Windows on 21 November 2026, using full-depth RRF ranking. The original-1990 article mappings have been checked against the official archived Journal officiel (pages 488–491; `eval/reference_audit_1990.csv`); all 20 still require independent P2/P3 sign-off and checks against later amendments.
 
-## Empirical results supplied by P4's updated Windows run (21 November 2026)
+## Ancien tableau de recherche — remplacé
+
+Les anciennes valeurs Recall@5 (Dev 0.90, Test 1.00) ci-dessous sont remplacées par les mesures P4 semaine 4.
 
 P4 ran `build_embeddings`, `evaluate`, and `smoke_test` on Windows with the revised full-depth RRF package. The numbers below are **observed Windows terminal output**, not measurements rerun in the packaging environment. See `docs/P4_FINAL_SUBMISSION.md` and the included `data/processed/search_metrics.json`.
 
@@ -28,7 +30,20 @@ P4 ran `build_embeddings`, `evaluate`, and `smoke_test` on Windows with the revi
 | Held-out test | 10 | E5 | 1.00 | 1.00 | 1.00 | 1.0000 |
 | Held-out test | 10 | Hybrid | 1.00 | 1.00 | 1.00 | 1.0000 |
 
-**Interpretation:** Hybrid gives the highest Dev Recall@1 (0.90), but its Dev Recall@5 (0.90) remains unchanged; E5 and Hybrid tie on the held-out ten-question Test set. The original 1990 article mappings were checked against the official PDF; independent second-person verification and subsequent-amendment checks remain pending. Scores must not be treated as measures of legal correctness, and the held-out test is very small.
+## Mesures P4 semaine 4
+
+Valeurs de `eval/p4/week4_final_summary.json`, intégré au commit source `7be17ac` du 2026-12-04 (la date d'exécution n'est pas indiquée dans le JSON).
+
+| Split | Méthode | Hit@1 | Hit@3 | Hit@5 | MRR@5 |
+|---|---|---:|---:|---:|---:|
+| Dev | Hybrid | 7/10 | 8/10 | 8/10 | 0.7333 |
+| Dev | Hybrid+graph | 7/10 | 8/10 | 8/10 | 0.7333 |
+| Test | Hybrid | 8/10 | 8/10 | 8/10 | 0.8000 |
+| Test | Hybrid+graph | 8/10 | 8/10 | 8/10 | 0.8000 |
+
+écart avec l'ancien tableau à confirmer avec P4
+
+**Interpretation (ancien tableau):** Hybrid gives the highest Dev Recall@1 (0.90), but its Dev Recall@5 (0.90) remains unchanged; E5 and Hybrid tie on the held-out ten-question Test set. The original 1990 article mappings were checked against the official PDF; independent second-person verification and subsequent-amendment checks remain pending. Scores must not be treated as measures of legal correctness, and the held-out test is very small.
 
 ## Failure analysis — updated Windows run
 
