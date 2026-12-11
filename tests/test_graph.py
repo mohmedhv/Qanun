@@ -25,8 +25,8 @@ def test_graph_integrity():
 
     assert concepts
     for node, data in concepts:
-        assert data["type"] == "lexical_candidate"
-        assert data["status"] == "lexical_match_unreviewed"
+        assert data["type"] == "lexical_concept"
+        assert data["status"] == "vocabulary_validated"
 
         incoming = list(g.in_edges(node, data=True))
         assert incoming

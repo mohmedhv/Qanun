@@ -5,12 +5,26 @@ from src.graph import build_graph as bg
 UNREVIEWED = {"regex_to_check", "portal_listed_unverified"}
 
 
-def test_every_cites_and_applies_edge_was_reviewed_by_hand():
+def test_reviewed_edges_remain_verified_and_new_73_4_citation_is_pending():
     g = bg.build_graph()
-    rows = [d for _, _, d in g.edges(data=True) if d["relation"] in ("cites", "applies")]
-    assert len(rows) == 41
-    assert not [d for d in rows if d["status"] in UNREVIEWED]
-    assert all("Ikram" in d["provision"] or "ikram" in d["provision"].lower() for d in rows)
+    rows = [
+        (source, target, data)
+        for source, target, data in g.edges(data=True)
+        if data["relation"] in ("cites", "applies")
+    ]
+    reviewed = [data for _, _, data in rows if data["status"] not in UNREVIEWED]
+    pending = [(source, target, data) for source, target, data in rows if data["status"] in UNREVIEWED]
+
+    assert len(reviewed) == 41
+    assert all("Ikram" in d["provision"] or "ikram" in d["provision"].lower() for d in reviewed)
+    assert len(pending) == 1
+    source, target, data = pending[0]
+    assert (source, target, data["status"]) == (
+        "article:loi-90-11-art-73-4",
+        "article:loi-90-11-art-73",
+        "regex_to_check",
+    )
+    assert data["source_url"].endswith("F1996043.pdf#page=7")
 
 
 def test_review_csv_has_41_rows_with_verdicts():
