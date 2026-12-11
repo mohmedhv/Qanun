@@ -119,3 +119,56 @@ Environment: Windows, Python 3.12.10, pytest 8.3.3.
 The module remains experimental. Passing software tests
 does not establish independent retrieval performance
 or legal correctness.
+
+## Frozen-set V3 regression evaluation
+
+Evaluation protocol commit: 4f283df.
+
+| Metric | V1 | V3 |
+|---|---:|---:|
+| Hit@5 | 71.43% | 71.43% |
+| Recall@5 | 71.43% | 71.43% |
+| MRR@5 | 0.642857 | 0.642857 |
+| Matching reference acceptance | 3/7 | 4/7 |
+| Wrong acceptance on answerable questions | 1 | 1 |
+| Correct NONE abstentions | 3/3 | 2/3 |
+| False citations on NONE | 0 | 1 |
+| Answerable abstentions | 3 | 2 |
+| Correct decisions | 6/10 | 6/10 |
+
+Results are identical for Hybrid and Hybrid + Graph.
+
+V3 improves IQ08 but introduces a false citation on IQ05,
+which concerns a foreign jurisdiction.
+
+Decision: retain V3 as experimental.
+Do not enable it by default.
+
+The frozen benchmark was not modified.
+The original baseline results were preserved.
+
+## BM25 diagnostic experiment
+
+Removing document context did not change development Hit@5:
+8/10 for both configurations.
+
+Q001 expected citation ranks:
+- BM25: 32
+- Semantic E5: 24
+- Hybrid RRF: 19
+
+French morphological normalization is a potential improvement.
+Arabic characters are currently excluded by the lexical tokenizer.
+
+No benchmark-specific retrieval rules were introduced.
+
+## Final integration integrity check
+
+Date: 2026-12-11
+Full suite: 215 passed in 9.25 seconds.
+Graph nodes: 263.
+Graph edges: 345.
+Frozen dataset: unchanged.
+Independent human sign-off: 20 reviews pending.
+
+Further legal corpus expansion requires P1/P2/P3 coordination.

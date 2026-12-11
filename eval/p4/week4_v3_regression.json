@@ -1,0 +1,1019 @@
+{
+  "evaluation_type": "regression_not_independent",
+  "commit": "4f283df99d9029367b27051093bd01c0f69a040e",
+  "min_rrf": 0.032,
+  "min_e5": 0.85,
+  "original_threshold": 0.03278688524590164,
+  "candidate_pool": 20,
+  "top_k": 5,
+  "summary": {
+    "hybrid_V1": {
+      "answerable_n": 7,
+      "none_n": 3,
+      "hit_at_5": 0.7142857142857143,
+      "recall_at_5": 0.7142857142857143,
+      "full_hit_at_5": 0.7142857142857143,
+      "mrr_at_5": 0.6428571428571429,
+      "outcomes": {
+        "matching_reference_acceptance": 3,
+        "wrong_acceptance": 1,
+        "correct_none_abstention": 3,
+        "answerable_abstention": 3
+      }
+    },
+    "hybrid_V3": {
+      "answerable_n": 7,
+      "none_n": 3,
+      "hit_at_5": 0.7142857142857143,
+      "recall_at_5": 0.7142857142857143,
+      "full_hit_at_5": 0.7142857142857143,
+      "mrr_at_5": 0.6428571428571429,
+      "outcomes": {
+        "matching_reference_acceptance": 4,
+        "wrong_acceptance": 1,
+        "false_citation_on_none": 1,
+        "correct_none_abstention": 2,
+        "answerable_abstention": 2
+      }
+    },
+    "hybrid_graph_V1": {
+      "answerable_n": 7,
+      "none_n": 3,
+      "hit_at_5": 0.7142857142857143,
+      "recall_at_5": 0.7142857142857143,
+      "full_hit_at_5": 0.7142857142857143,
+      "mrr_at_5": 0.6428571428571429,
+      "outcomes": {
+        "matching_reference_acceptance": 3,
+        "wrong_acceptance": 1,
+        "correct_none_abstention": 3,
+        "answerable_abstention": 3
+      }
+    },
+    "hybrid_graph_V3": {
+      "answerable_n": 7,
+      "none_n": 3,
+      "hit_at_5": 0.7142857142857143,
+      "recall_at_5": 0.7142857142857143,
+      "full_hit_at_5": 0.7142857142857143,
+      "mrr_at_5": 0.6428571428571429,
+      "outcomes": {
+        "matching_reference_acceptance": 4,
+        "wrong_acceptance": 1,
+        "false_citation_on_none": 1,
+        "correct_none_abstention": 2,
+        "answerable_abstention": 2
+      }
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "IQ01",
+      "date": "1995-03-15",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-22"
+      ],
+      "top5": [
+        "loi-90-11-art-22",
+        "loi-90-11-art-143",
+        "loi-90-11-art-26",
+        "loi-90-11-art-24",
+        "loi-90-11-art-25"
+      ],
+      "predicted": "loi-90-11-art-22",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-22\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ01",
+      "date": "1995-03-15",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-22"
+      ],
+      "top5": [
+        "loi-90-11-art-22",
+        "loi-90-11-art-143",
+        "loi-90-11-art-26",
+        "loi-90-11-art-24",
+        "loi-90-11-art-25"
+      ],
+      "predicted": "loi-90-11-art-22",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-22\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ01",
+      "date": "1995-03-15",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-22"
+      ],
+      "top5": [
+        "loi-90-11-art-22",
+        "loi-90-11-art-143",
+        "loi-90-11-art-26",
+        "loi-90-11-art-24",
+        "loi-90-11-art-25"
+      ],
+      "predicted": "loi-90-11-art-22",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 3,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-22\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ01",
+      "date": "1995-03-15",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-22"
+      ],
+      "top5": [
+        "loi-90-11-art-22",
+        "loi-90-11-art-143",
+        "loi-90-11-art-26",
+        "loi-90-11-art-24",
+        "loi-90-11-art-25"
+      ],
+      "predicted": "loi-90-11-art-22",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 3,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-22\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ02",
+      "date": "1998-06-15",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "ordonnance-97-03-art-2"
+      ],
+      "top5": [
+        "loi-90-11-art-143",
+        "loi-90-11-art-143-bis",
+        "loi-90-11-art-142",
+        "loi-90-11-art-141",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-143",
+      "abstained": false,
+      "outcome": "wrong_acceptance",
+      "graph_only_count": 0,
+      "rank": null,
+      "reference_ranks": "{\"ordonnance-97-03-art-2\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ02",
+      "date": "1998-06-15",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "ordonnance-97-03-art-2"
+      ],
+      "top5": [
+        "loi-90-11-art-143",
+        "loi-90-11-art-143-bis",
+        "loi-90-11-art-142",
+        "loi-90-11-art-141",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-143",
+      "abstained": false,
+      "outcome": "wrong_acceptance",
+      "graph_only_count": 0,
+      "rank": null,
+      "reference_ranks": "{\"ordonnance-97-03-art-2\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ02",
+      "date": "1998-06-15",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "ordonnance-97-03-art-2"
+      ],
+      "top5": [
+        "loi-90-11-art-143",
+        "loi-90-11-art-143-bis",
+        "loi-90-11-art-142",
+        "loi-90-11-art-141",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-143",
+      "abstained": false,
+      "outcome": "wrong_acceptance",
+      "graph_only_count": 4,
+      "rank": null,
+      "reference_ranks": "{\"ordonnance-97-03-art-2\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ02",
+      "date": "1998-06-15",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "ordonnance-97-03-art-2"
+      ],
+      "top5": [
+        "loi-90-11-art-143",
+        "loi-90-11-art-143-bis",
+        "loi-90-11-art-142",
+        "loi-90-11-art-141",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-143",
+      "abstained": false,
+      "outcome": "wrong_acceptance",
+      "graph_only_count": 4,
+      "rank": null,
+      "reference_ranks": "{\"ordonnance-97-03-art-2\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ03",
+      "date": "1995-09-10",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-22",
+        "loi-90-11-art-142"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ03",
+      "date": "1995-09-10",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-22",
+        "loi-90-11-art-142"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ03",
+      "date": "1995-09-10",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-22",
+        "loi-90-11-art-142"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 5,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ03",
+      "date": "1995-09-10",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-22",
+        "loi-90-11-art-142"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 5,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ04",
+      "date": "1999-03-10",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-142",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ04",
+      "date": "1999-03-10",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-142",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ04",
+      "date": "1999-03-10",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-142",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 4,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ04",
+      "date": "1999-03-10",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-87",
+        "loi-90-11-art-148",
+        "loi-90-11-art-142",
+        "loi-90-11-art-144"
+      ],
+      "predicted": "loi-90-11-art-87-bis",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 4,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-87-bis\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ05",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-43",
+        "loi-90-11-art-34",
+        "loi-90-11-art-157",
+        "loi-90-11-art-64",
+        "loi-90-11-art-41"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ05",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-43",
+        "loi-90-11-art-34",
+        "loi-90-11-art-157",
+        "loi-90-11-art-64",
+        "loi-90-11-art-41"
+      ],
+      "predicted": "loi-90-11-art-43",
+      "abstained": false,
+      "outcome": "false_citation_on_none",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ05",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-43",
+        "loi-90-11-art-34",
+        "loi-90-11-art-157",
+        "loi-90-11-art-64",
+        "loi-90-11-art-41"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 8
+    },
+    {
+      "question_id": "IQ05",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-43",
+        "loi-90-11-art-34",
+        "loi-90-11-art-157",
+        "loi-90-11-art-64",
+        "loi-90-11-art-41"
+      ],
+      "predicted": "loi-90-11-art-43",
+      "abstained": false,
+      "outcome": "false_citation_on_none",
+      "graph_only_count": 8
+    },
+    {
+      "question_id": "IQ06",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-69",
+        "loi-90-11-art-70",
+        "loi-90-11-art-73-4",
+        "loi-90-11-art-66",
+        "loi-90-11-art-68"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ06",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-69",
+        "loi-90-11-art-70",
+        "loi-90-11-art-73-4",
+        "loi-90-11-art-66",
+        "loi-90-11-art-68"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ06",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-69",
+        "loi-90-11-art-70",
+        "loi-90-11-art-73-4",
+        "loi-90-11-art-66",
+        "loi-90-11-art-68"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 3
+    },
+    {
+      "question_id": "IQ06",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [
+        "loi-90-11-art-69",
+        "loi-90-11-art-70",
+        "loi-90-11-art-73-4",
+        "loi-90-11-art-66",
+        "loi-90-11-art-68"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 3
+    },
+    {
+      "question_id": "IQ07",
+      "date": "1988-06-01",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ07",
+      "date": "1988-06-01",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ07",
+      "date": "1988-06-01",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ07",
+      "date": "1988-06-01",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "NONE"
+      ],
+      "top5": [],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "correct_none_abstention",
+      "graph_only_count": 0
+    },
+    {
+      "question_id": "IQ08",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-68"
+      ],
+      "top5": [
+        "loi-90-11-art-68",
+        "loi-90-11-art-50",
+        "loi-90-11-art-7",
+        "loi-90-11-art-67",
+        "loi-90-11-art-74"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-68\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ08",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-68"
+      ],
+      "top5": [
+        "loi-90-11-art-68",
+        "loi-90-11-art-50",
+        "loi-90-11-art-7",
+        "loi-90-11-art-67",
+        "loi-90-11-art-74"
+      ],
+      "predicted": "loi-90-11-art-68",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 0,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-68\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ08",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-68"
+      ],
+      "top5": [
+        "loi-90-11-art-68",
+        "loi-90-11-art-50",
+        "loi-90-11-art-7",
+        "loi-90-11-art-67",
+        "loi-90-11-art-74"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 4,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-68\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ08",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-68"
+      ],
+      "top5": [
+        "loi-90-11-art-68",
+        "loi-90-11-art-50",
+        "loi-90-11-art-7",
+        "loi-90-11-art-67",
+        "loi-90-11-art-74"
+      ],
+      "predicted": "loi-90-11-art-68",
+      "abstained": false,
+      "outcome": "matching_reference_acceptance",
+      "graph_only_count": 4,
+      "rank": 1,
+      "reference_ranks": "{\"loi-90-11-art-68\": 1}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 1.0
+    },
+    {
+      "question_id": "IQ09",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-15"
+      ],
+      "top5": [
+        "loi-90-11-art-17",
+        "loi-90-11-art-15",
+        "loi-90-11-art-60",
+        "loi-90-11-art-81",
+        "loi-90-11-art-140"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 0,
+      "rank": 2,
+      "reference_ranks": "{\"loi-90-11-art-15\": 2}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 0.5
+    },
+    {
+      "question_id": "IQ09",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-15"
+      ],
+      "top5": [
+        "loi-90-11-art-17",
+        "loi-90-11-art-15",
+        "loi-90-11-art-60",
+        "loi-90-11-art-81",
+        "loi-90-11-art-140"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 0,
+      "rank": 2,
+      "reference_ranks": "{\"loi-90-11-art-15\": 2}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 0.5
+    },
+    {
+      "question_id": "IQ09",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-15"
+      ],
+      "top5": [
+        "loi-90-11-art-17",
+        "loi-90-11-art-15",
+        "loi-90-11-art-60",
+        "loi-90-11-art-81",
+        "loi-90-11-art-140"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 7,
+      "rank": 2,
+      "reference_ranks": "{\"loi-90-11-art-15\": 2}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 0.5
+    },
+    {
+      "question_id": "IQ09",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-15"
+      ],
+      "top5": [
+        "loi-90-11-art-17",
+        "loi-90-11-art-15",
+        "loi-90-11-art-60",
+        "loi-90-11-art-81",
+        "loi-90-11-art-140"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 7,
+      "rank": 2,
+      "reference_ranks": "{\"loi-90-11-art-15\": 2}",
+      "hit_at_5": 1,
+      "recall_at_5": 1.0,
+      "full_hit_at_5": 1,
+      "mrr_at_5": 0.5
+    },
+    {
+      "question_id": "IQ10",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-72",
+        "loi-90-11-art-73"
+      ],
+      "top5": [
+        "loi-90-11-art-20",
+        "loi-90-11-art-30",
+        "loi-90-11-art-44",
+        "loi-90-11-art-52",
+        "loi-90-11-art-150"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 0,
+      "rank": null,
+      "reference_ranks": "{\"loi-90-11-art-72\": null, \"loi-90-11-art-73\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ10",
+      "date": "",
+      "method": "hybrid",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-72",
+        "loi-90-11-art-73"
+      ],
+      "top5": [
+        "loi-90-11-art-20",
+        "loi-90-11-art-30",
+        "loi-90-11-art-44",
+        "loi-90-11-art-52",
+        "loi-90-11-art-150"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 0,
+      "rank": null,
+      "reference_ranks": "{\"loi-90-11-art-72\": null, \"loi-90-11-art-73\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ10",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V1",
+      "expected": [
+        "loi-90-11-art-72",
+        "loi-90-11-art-73"
+      ],
+      "top5": [
+        "loi-90-11-art-20",
+        "loi-90-11-art-30",
+        "loi-90-11-art-44",
+        "loi-90-11-art-52",
+        "loi-90-11-art-150"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 10,
+      "rank": null,
+      "reference_ranks": "{\"loi-90-11-art-72\": null, \"loi-90-11-art-73\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    },
+    {
+      "question_id": "IQ10",
+      "date": "",
+      "method": "hybrid_graph",
+      "strategy": "V3",
+      "expected": [
+        "loi-90-11-art-72",
+        "loi-90-11-art-73"
+      ],
+      "top5": [
+        "loi-90-11-art-20",
+        "loi-90-11-art-30",
+        "loi-90-11-art-44",
+        "loi-90-11-art-52",
+        "loi-90-11-art-150"
+      ],
+      "predicted": null,
+      "abstained": true,
+      "outcome": "answerable_abstention",
+      "graph_only_count": 10,
+      "rank": null,
+      "reference_ranks": "{\"loi-90-11-art-72\": null, \"loi-90-11-art-73\": null}",
+      "hit_at_5": 0,
+      "recall_at_5": 0.0,
+      "full_hit_at_5": 0,
+      "mrr_at_5": 0
+    }
+  ]
+}
