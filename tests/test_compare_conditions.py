@@ -1,4 +1,4 @@
-"""P5 week 4: comparison script. Fake LLM, fake search, fake chain: no network."""
+"""Frozen comparison. Fake LLM and retrieval methods; no network."""
 import csv
 
 from eval import compare_conditions as cc
@@ -12,10 +12,8 @@ def fake_search(question, date, k=5):
     return [{"number": "8", "text_id": "loi-90-11", "text": "T"}]
 
 
-def fake_chain(question, date, run, llm, config):
-    if not run:
-        return {"prompt": "chain prompt", "new_call_needed": True}
-    return {"answer": llm("chain prompt", system_instruction="s", config=config)}
+def fake_graph_search(question, date, k=5):
+    return [{"number": "73", "text_id": "loi-90-11", "text": "Graph result"}]
 
 
 class FakeLLM:
@@ -28,9 +26,11 @@ class FakeLLM:
 
 
 def test_dry_run_plans_3_jobs_per_question_and_makes_no_call():
-    jobs = cc.plan_jobs(QUESTIONS, CONFIG, search_fn=fake_search, chain_fn=fake_chain)
+    jobs = cc.plan_jobs(QUESTIONS, CONFIG, search_fn=fake_search, graph_search_fn=fake_graph_search)
     s = cc.summary(jobs)
     assert len(jobs) == 12 and s["new_calls"] == {"A": 4, "B": 4, "C": 4} and s["total"] == 12
+    assert {cc.CONDITIONS[job["condition"]] for job in jobs} == {"llm_alone", "hybrid", "hybrid_graph"}
+    assert "Graph result" in next(job for job in jobs if job["condition"] == "C")["prompt"]
 
 
 def test_run_requires_frozen_hash(tmp_path):
@@ -46,8 +46,8 @@ def test_run_requires_frozen_hash(tmp_path):
 
 def test_blinded_sheet_has_empty_scores_and_key_maps_back():
     llm = FakeLLM()
-    jobs = cc.plan_jobs(QUESTIONS, CONFIG, search_fn=fake_search, chain_fn=fake_chain)
-    rows = cc.run_jobs(jobs, llm, CONFIG, chain_fn=fake_chain)
+    jobs = cc.plan_jobs(QUESTIONS, CONFIG, search_fn=fake_search, graph_search_fn=fake_graph_search)
+    rows = cc.run_jobs(jobs, llm, CONFIG)
     assert llm.calls == 12
     sheet, key = cc.blind(rows)
     assert all(row[c] == "" for row in sheet for c in cc.SCORE_COLUMNS)

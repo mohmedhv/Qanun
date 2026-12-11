@@ -18,6 +18,8 @@ data/db/*
 !data/db/.gitkeep
 eval/results/*
 !eval/results/.gitkeep
+eval/compare_answers.csv
+eval/compare_key.csv
 
 # Caches
 cache/

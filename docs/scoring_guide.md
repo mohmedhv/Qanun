@@ -1,18 +1,18 @@
-# Scoring guide: LLM alone vs RAG vs RAG + rules (week 4)
+# Scoring guide: LLM alone vs Hybrid vs Hybrid + graph (independent set)
 
-**Status (2026-12-04): not run.** The question set isn't frozen yet: all 30 P4 questions (`eval/p4/week3_completion/independent_review_30.csv`) are still `PENDING` independent review. Only the script and the blank sheet are ready. No answer has been generated or scored.
+**Status (2026-12-12):** the 10 questions in `eval/independent/questions.csv` are frozen. The dry run planned 28 uncached calls (A=10, B=9, C=9) and made none. The actual run and blinded scoring are pending a rotated local Groq key; no answer has been scored.
 
 ## Who does what
-- **Question writer (P4):** freezes the set. Write the file's sha256 into `eval/frozen_questions.sha256` (one line: `<sha256>  <path>`, from `shasum -a 256 <file>`). After that the file must not change, or the script refuses to run.
-- **P5 (Maram):** runs `python -m eval.compare_conditions --questions <frozen file>` as a dry run, which gives the exact number of API calls. She runs `--run` only after approval, then hands over `eval/scoring_sheet.csv`. **P5 doesn't score.**
+- **P4:** froze the set and recorded its SHA-256 in `eval/frozen_questions.sha256`. The script refuses `--run` if the file changes.
+- **Project lead:** runs `python -m eval.compare_conditions --questions eval/independent/questions.csv` as a dry run, then runs with `--run`; logs uncached calls in `docs/api_calls.md` and gives `eval/scoring_sheet.csv` to an independent scorer. **The lead does not score.**
 - **Scorer:** a team member **who didn't write the questions**. They score `eval/scoring_sheet.csv` and must not open `eval/compare_key.csv` or `eval/compare_answers.csv` before finishing.
 
 ## The three conditions (same model `openai/gpt-oss-120b`, same questions)
 | | Condition | What the model gets |
 |---|---|---|
 | A | LLM alone | the question only, prefixed "En droit algérien, " |
-| B | RAG | system prompt + the 5 articles from P4 `search()` (week-3 prompt) |
-| C | RAG + rules | the multi-step chain: rules, graph, retrieval with version status and dates, model, citation check (`src/rag/chain.py`) |
+| B | Hybrid | system prompt + the 5 articles from P4 `search()` using hybrid BM25 + E5 retrieval |
+| C | Hybrid + graph | system prompt + the 5 articles from Assia's P4 `hybrid_graph_search()` |
 
 In the sheet, each question has three answers labelled **X, Y, Z**. The order is shuffled for each question, so the label doesn't tell you the condition.
 
@@ -31,4 +31,4 @@ In the sheet, each question has three answers labelled **X, Y, Z**. The order is
 The error types are the ones used in `docs/llm_vs_rag.md`, so the results can be compared with week 3.
 
 ## API calls
-At most 3 calls per question (A, B, C). Cached prompts and questions refused at the rules step make no call. The dry run prints the exact number. Every call is logged in `docs/api_calls.md`.
+At most 3 calls per question (A, B, C). Cached prompts and retrievals with no articles make no call. The dry run prints the exact number. Every uncached provider call is logged in `docs/api_calls.md`.

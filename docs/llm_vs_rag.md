@@ -50,8 +50,8 @@ Rerunning either script rewrites its CSV and empties the hand-score columns, so 
 
 ## What changes and why
 - **Grounding works.** With the retrieved articles and the system prompt, the model stops inventing texts and numbers. Every RAG answer uses the 4-part format, and the right figures appear: +50 % overtime, 6/12-month trial period, 2.5 days per month of leave.
-- **The main RAG error is now retrieval: 4 of the 6 answers not fully correct.** The other two are Q04 (wrong version) and Q08 (a quote that joins two paragraphs of 73-4 and misstates the condition). When the right article isn't in the top 5 (12 for CDD, 73 for dismissal, 42 for leave in the South), the model either refuses honestly (Q07, Q09) or says the context is insufficient (Q02). That's a much safer failure than the baseline's confident invention.
-- **Erreur de version (Q04).** Depuis le 2026-12-04, le statut de version et les dates sont transmis au modèle (`build_prompt(..., with_versions=True)`). L'erreur Q04 a été mesurée AVANT ce changement et n'a pas été réévaluée.
+- **Breakdown of the six RAG answers that were not fully correct:** Q02, Q07, and Q09 are retrieval failures (the expected article was missing from the top five, as classified by the teacher). Q05 is also a partial retrieval failure: only articles 40–41 were retrieved from the expected range 39–42. Q04 is a version error. Q08 is a citation error: the answer joins two paragraphs of article 73-4 and changes the condition. These account for all six cases.
+- **Erreur de version (Q04).** Depuis le 2026-12-04, le statut de version et les dates sont transmis au modèle (`build_prompt(..., with_versions=True)`). Le résultat Q04 ci-dessus a été mesuré avant ce changement et n'a pas été réévalué avec le nouveau prompt; il ne permet donc pas de dire si la correction a résolu l'erreur.
 
 | Question | Articles récupérés (`retrieved_articles`) | Articles cités (`cited_by_model`) | Cause |
 |---|---|---|---|

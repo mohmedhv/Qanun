@@ -30,7 +30,9 @@ def _reviewed_wording(row, instrument):
     if row["text_id"] != "loi-90-11":
         return None
     path = Path(__file__).resolve().parents[2] / "data/week4/wording_review.csv"
-    with path.open(encoding="utf-8", newline="") as stream:
+    # Review sheets may be saved by Excel with a UTF-8 BOM; strip it so the
+    # first DictReader key remains `article` and the review still applies.
+    with path.open(encoding="utf-8-sig", newline="") as stream:
         for item in csv.DictReader(stream):
             ids = item["version_ids"].split(",")
             version_id = str(row["version_id"])

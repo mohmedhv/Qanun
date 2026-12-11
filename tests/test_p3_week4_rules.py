@@ -141,7 +141,7 @@ def test_documentary_review_matches_all_19_chains_and_official_pages():
     root = Path(__file__).resolve().parents[1]
     with (root / "data/week3/full_wording_review.csv").open(encoding="utf-8-sig") as f:
         human_rows = list(csv.DictReader(f))
-    with (root / "data/week4/wording_review.csv").open(encoding="utf-8") as f:
+    with (root / "data/week4/wording_review.csv").open(encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
     key = lambda row: row["version_ids"]
     assert len(rows) == len({key(row) for row in rows}) == 19

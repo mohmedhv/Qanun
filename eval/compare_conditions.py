@@ -1,9 +1,9 @@
-"""P5 week 4: LLM alone vs RAG vs RAG + rules on the frozen question set.
+"""Compare LLM alone, P4 hybrid retrieval, and P4 hybrid + graph on frozen questions.
 
 Conditions (same model, same questions):
   A  llm_alone  - question only, "En droit algérien, ..." (eval/baseline_llm_alone.frame)
-  B  rag        - P4 search top 5 + system prompt, week-3 prompt (no version data)
-  C  rag_rules  - the multi-step chain (src/rag/chain.py): rules, graph, versions, citation check
+  B  hybrid     - P4 hybrid BM25 + E5 search top 5 + system prompt
+  C  hybrid_graph - Assia's P4 hybrid + graph search top 5 + system prompt
 
 Default is a DRY RUN: it builds every prompt and prints how many new API calls a real run
 would make. No call is made. `--run` is refused unless the questions file matches the
@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import os
 import random
 from pathlib import Path
 
@@ -31,7 +32,7 @@ from eval.baseline_llm_alone import frame
 from eval.rag_pipeline import SYSTEM_PROMPT_PATH, build_prompt, is_cached
 from src.common.config import ROOT
 
-CONDITIONS = {"A": "llm_alone", "B": "rag", "C": "rag_rules"}
+CONDITIONS = {"A": "llm_alone", "B": "hybrid", "C": "hybrid_graph"}
 LABELS = ["X", "Y", "Z"]
 FROZEN = ROOT / "eval" / "frozen_questions.sha256"
 OUT_ANSWERS = ROOT / "eval" / "compare_answers.csv"
@@ -71,12 +72,13 @@ def _search(question, date, k=5):
     return search(question, date=date, k=k)
 
 
-def _chain(question, date, run, llm, config):
-    from src.rag.chain import run_chain
-    return run_chain(question, date=date, run=run, llm=llm, config=config)
+def _graph_search(question, date, k=5):
+    from src.search.hybrid_graph_search import hybrid_graph_search
+    return hybrid_graph_search(question, date=date, k=k)
 
 
-def plan_jobs(questions: list[dict], config: dict, search_fn=_search, chain_fn=_chain) -> list[dict]:
+def plan_jobs(questions: list[dict], config: dict, search_fn=_search,
+              graph_search_fn=_graph_search) -> list[dict]:
     """Every (question, condition) prompt, and whether a real run would be a new call."""
     model = config["llm"]["model"]
     system = SYSTEM_PROMPT_PATH.read_text(encoding="utf-8")
@@ -89,23 +91,23 @@ def plan_jobs(questions: list[dict], config: dict, search_fn=_search, chain_fn=_
         prompt_b = build_prompt(q["question"], retrieved) if retrieved else None
         jobs.append({**q, "condition": "B", "system": system, "prompt": prompt_b, "retrieved": retrieved,
                      "new_call": bool(prompt_b) and not is_cached(model, system, prompt_b, config)})
-        dry = chain_fn(q["question"], q["date"], False, None, config)
-        jobs.append({**q, "condition": "C", "system": system, "prompt": dry.get("prompt"),
-                     "new_call": bool(dry.get("new_call_needed")), "dry_chain": dry})
+        graph_retrieved = graph_search_fn(q["question"], q["date"], 5)
+        prompt_c = build_prompt(q["question"], graph_retrieved) if graph_retrieved else None
+        jobs.append({**q, "condition": "C", "system": system, "prompt": prompt_c,
+                     "retrieved": graph_retrieved,
+                     "new_call": bool(prompt_c) and not is_cached(model, system, prompt_c, config)})
     return jobs
 
 
-def run_jobs(jobs: list[dict], llm, config: dict, chain_fn=_chain) -> list[dict]:
+def run_jobs(jobs: list[dict], llm, config: dict) -> list[dict]:
     """Answers for every job. Only called after the freeze check and the user's approval."""
     rows = []
     for job in jobs:
         if job["condition"] == "A":
             answer = llm(job["prompt"], config=config)
-        elif job["condition"] == "B":
+        else:
             answer = (llm(job["prompt"], system_instruction=job["system"], config=config) if job["prompt"]
                       else "Je ne trouve pas de règle dans le corpus. (aucun article retrouvé)")
-        else:
-            answer = chain_fn(job["question"], job["date"], True, llm, config)["answer"]
         rows.append({"question_id": job["question_id"], "question": job["question"],
                      "reference_articles": job["reference"], "condition": job["condition"],
                      "condition_name": CONDITIONS[job["condition"]], "answer": answer})
@@ -147,6 +149,8 @@ def main() -> None:
     parser.add_argument("--questions", required=True, type=Path)
     parser.add_argument("--run", action="store_true", help="make the API calls (frozen set + approval only)")
     args = parser.parse_args()
+    # Match the method Assia evaluated; do not inherit a local BM25-only override.
+    os.environ["JURIDEAZOR_SEARCH_METHOD"] = "hybrid"
     from src.common.config import load_config
     config = load_config()
     if args.run and not is_frozen(args.questions):
