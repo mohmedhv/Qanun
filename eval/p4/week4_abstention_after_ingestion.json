@@ -1,0 +1,270 @@
+{
+  "method": "hybrid",
+  "candidate_pool": 20,
+  "calibration_commit": "5c7efe28df7782a0eac1dffee557091e225dbb98",
+  "dataset": "Old dev split + 4 development negatives",
+  "negative_review": "PENDING independent review",
+  "frozen_questions_used": false,
+  "threshold_selection": "Maximum balanced accuracy",
+  "threshold": 0.03225806451612903,
+  "calibration_metrics": {
+    "threshold": 0.03225806451612903,
+    "supported_acceptance_rate": 1.0,
+    "unsupported_rejection_rate": 0.8,
+    "balanced_accuracy": 0.9
+  },
+  "candidates": [
+    {
+      "threshold": 0.026597524255603883,
+      "supported_acceptance_rate": 1.0,
+      "unsupported_rejection_rate": 0.0,
+      "balanced_accuracy": 0.5
+    },
+    {
+      "threshold": 0.026655348047538198,
+      "supported_acceptance_rate": 1.0,
+      "unsupported_rejection_rate": 0.2,
+      "balanced_accuracy": 0.6
+    },
+    {
+      "threshold": 0.03007688828584351,
+      "supported_acceptance_rate": 1.0,
+      "unsupported_rejection_rate": 0.4,
+      "balanced_accuracy": 0.7
+    },
+    {
+      "threshold": 0.03131881575727918,
+      "supported_acceptance_rate": 1.0,
+      "unsupported_rejection_rate": 0.6,
+      "balanced_accuracy": 0.8
+    },
+    {
+      "threshold": 0.03225806451612903,
+      "supported_acceptance_rate": 1.0,
+      "unsupported_rejection_rate": 0.8,
+      "balanced_accuracy": 0.9
+    },
+    {
+      "threshold": 0.032266458495966696,
+      "supported_acceptance_rate": 0.8888888888888888,
+      "unsupported_rejection_rate": 0.8,
+      "balanced_accuracy": 0.8444444444444444
+    },
+    {
+      "threshold": 0.03252247488101534,
+      "supported_acceptance_rate": 0.7777777777777778,
+      "unsupported_rejection_rate": 1.0,
+      "balanced_accuracy": 0.8888888888888888
+    },
+    {
+      "threshold": 0.03278688524590164,
+      "supported_acceptance_rate": 0.6666666666666666,
+      "unsupported_rejection_rate": 1.0,
+      "balanced_accuracy": 0.8333333333333333
+    },
+    {
+      "threshold": 0.03278688524590165,
+      "supported_acceptance_rate": 0.0,
+      "unsupported_rejection_rate": 1.0,
+      "balanced_accuracy": 0.5
+    }
+  ],
+  "per_question": [
+    {
+      "question_id": "Q001",
+      "question": "Quels travailleurs sont concern\u00e9s par la d\u00e9finition de la relation salari\u00e9e dans cette loi ?",
+      "expected": "loi-90-11-art-2",
+      "predicted": "loi-90-11-art-62",
+      "score": 0.03007688828584351,
+      "supported_top_citation": false,
+      "decision": {
+        "abstained": true,
+        "predicted_cite_id": null,
+        "top_score": 0.03007688828584351,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "question_id": "Q002",
+      "question": "Quels droits fondamentaux la loi reconna\u00eet-elle aux travailleurs, notamment en mati\u00e8re syndicale et de s\u00e9curit\u00e9 sociale ?",
+      "expected": "loi-90-11-art-5",
+      "predicted": "loi-90-11-art-5",
+      "score": 0.03278688524590164,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-5",
+        "top_score": 0.03278688524590164,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q003",
+      "question": "Quelles obligations essentielles un salari\u00e9 doit-il respecter dans l\u2019exercice de son poste ?",
+      "expected": "loi-90-11-art-7",
+      "predicted": "loi-90-11-art-7",
+      "score": 0.03225806451612903,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-7",
+        "top_score": 0.03225806451612903,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q004",
+      "question": "Comment une relation de travail peut-elle \u00eatre \u00e9tablie et \u00e0 partir de quel fait existe-t-elle ?",
+      "expected": "loi-90-11-art-8",
+      "predicted": "loi-90-11-art-8",
+      "score": 0.032266458495966696,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-8",
+        "top_score": 0.032266458495966696,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q005",
+      "question": "Par quels moyens peut-on prouver l\u2019existence d\u2019un contrat ou d\u2019une relation de travail ?",
+      "expected": "loi-90-11-art-10",
+      "predicted": "loi-90-11-art-10",
+      "score": 0.03252247488101534,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-10",
+        "top_score": 0.03252247488101534,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q006",
+      "question": "Quelle est la r\u00e8gle par d\u00e9faut concernant la dur\u00e9e du contrat lorsqu\u2019aucun \u00e9crit ne pr\u00e9voit une dur\u00e9e d\u00e9termin\u00e9e ?",
+      "expected": "loi-90-11-art-11",
+      "predicted": "loi-90-11-art-11",
+      "score": 0.03278688524590164,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-11",
+        "top_score": 0.03278688524590164,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q007",
+      "question": "Quel est l\u2019\u00e2ge minimum l\u00e9gal pour recruter un travailleur, sous r\u00e9serve de l\u2019apprentissage ?",
+      "expected": "loi-90-11-art-15",
+      "predicted": "loi-90-11-art-15",
+      "score": 0.03278688524590164,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-15",
+        "top_score": 0.03278688524590164,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q008",
+      "question": "Quelle est la dur\u00e9e l\u00e9gale hebdomadaire normale du travail ?",
+      "expected": "ordonnance-97-03-art-2",
+      "predicted": "ordonnance-97-03-art-2",
+      "score": 0.03278688524590164,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "ordonnance-97-03-art-2",
+        "top_score": 0.03278688524590164,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q009",
+      "question": "\u00c0 partir de quelles heures un travail est-il consid\u00e9r\u00e9 comme travail de nuit ?",
+      "expected": "loi-90-11-art-27",
+      "predicted": "loi-90-11-art-27",
+      "score": 0.03278688524590164,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-27",
+        "top_score": 0.03278688524590164,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "Q010",
+      "question": "Quelle majoration minimale doit \u00eatre pay\u00e9e pour les heures suppl\u00e9mentaires ?",
+      "expected": "loi-90-11-art-32",
+      "predicted": "loi-90-11-art-32",
+      "score": 0.03278688524590164,
+      "supported_top_citation": true,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-32",
+        "top_score": 0.03278688524590164,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "CAL-N01",
+      "question": "Quel est le taux de TVA en Algerie ?",
+      "expected": "NONE",
+      "predicted": "loi-90-11-art-94",
+      "score": 0.026597524255603883,
+      "supported_top_citation": false,
+      "decision": {
+        "abstained": true,
+        "predicted_cite_id": null,
+        "top_score": 0.026597524255603883,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "question_id": "CAL-N02",
+      "question": "Quel est le taux de cotisation salariale a la CNAS ?",
+      "expected": "NONE",
+      "predicted": "loi-90-11-art-94",
+      "score": 0.03131881575727918,
+      "supported_top_citation": false,
+      "decision": {
+        "abstained": true,
+        "predicted_cite_id": null,
+        "top_score": 0.03131881575727918,
+        "reason": "below_threshold"
+      }
+    },
+    {
+      "question_id": "CAL-N03",
+      "question": "Quelle est la peine pour le vol d'une voiture ?",
+      "expected": "NONE",
+      "predicted": "loi-90-11-art-145",
+      "score": 0.032266458495966696,
+      "supported_top_citation": false,
+      "decision": {
+        "abstained": false,
+        "predicted_cite_id": "loi-90-11-art-145",
+        "top_score": 0.032266458495966696,
+        "reason": "citation_accepted"
+      }
+    },
+    {
+      "question_id": "CAL-N04",
+      "question": "Comment obtenir la nationalite canadienne ?",
+      "expected": "NONE",
+      "predicted": "loi-90-11-art-129",
+      "score": 0.026655348047538198,
+      "supported_top_citation": false,
+      "decision": {
+        "abstained": true,
+        "predicted_cite_id": null,
+        "top_score": 0.026655348047538198,
+        "reason": "below_threshold"
+      }
+    }
+  ]
+}
