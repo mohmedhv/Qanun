@@ -1,6 +1,7 @@
 """P5 week 3: answers from the knowledge graph (no LLM call)."""
 from eval.citation_verifier import verify_graph_citations
 from src.rag.graph_answer import answer, article_from_question, events_for, load_graph
+from src.versions.versions import list_versions
 
 
 def _pairs(result):
@@ -30,7 +31,7 @@ def test_article_87_bis_added_then_repealed_by_loi_14_10_art_90():
 
 def test_article_73_4_versions_match_p3_history():
     # P3 contains both historical versions of article 73-4.
-    result = answer("Quel texte a modifi? l'article 73-4 ?")
+    result = answer("Quel texte a modifi\u00e9 l'article 73-4 ?")
     checks = {
         e["text_id"]: e["version_check"]["status"]
         for e in result["events"]
@@ -40,8 +41,27 @@ def test_article_73_4_versions_match_p3_history():
         "ordonnance-96-21": "confirmed",
     }
 
+
+def test_article_73_4_graph_and_p3_agree_after_week3_timelines():
+    # Week 3 (P3, d842e52) added the 1991 version of 73-4, so both events now match.
+    result = answer("Quel texte a modifié l'article 73‑4 ?")  # non-breaking hyphen
+    checks = {e["text_id"]: e["version_check"]["status"] for e in result["events"]}
+    assert checks == {"loi-91-29": "confirmed", "ordonnance-96-21": "confirmed"}
+    first = list_versions("loi-90-11", "73-4")[0]
+    assert (first["valid_from"], first["modifying_text_id"]) == ("1991-12-27", "loi-91-29")
+    assert result["current"]["in_force"] is True
+    assert result["confidence"] == "élevé"
+
+
+def test_article_22_repealed_and_confirmed_by_p3():
+    result = answer("Quel texte a abrogé l'article 22 ?")
+    assert _pairs(result) == [("ordonnance-97-03", "Art. 8", "repeals")]
+    assert result["events"][0]["version_check"]["status"] == "confirmed"
+    assert result["current"]["in_force"] is False
+    assert result["confidence"] == "élevé"
+
 def test_article_22_repealed_and_tracked_by_p3():
-    result = answer("Quel texte a abrog? l'article 22 ?")
+    result = answer("Quel texte a abroge l'article 22 ?")
     assert _pairs(result) == [
         ("ordonnance-97-03", "Art. 8", "repeals")
     ]

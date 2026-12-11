@@ -1,0 +1,174 @@
+{
+ "question": "Quelle était la durée légale du travail par semaine en 1995 ?",
+ "rules": {
+  "article": null,
+  "question_date": "1995-12-31",
+  "since": null,
+  "route": "dated",
+  "lower_types": [],
+  "out_of_scope_reason": null
+ },
+ "refused": false,
+ "answer": "**(a) RÉPONSE COURTE**  \nEn 1995, la durée légale du travail était de **quarante‑quatre (44) heures par semaine**.\n\n**(b) EXPLICATION SIMPLE**  \nLa loi du 21 avril 1990 (loi n° 90‑11) fixait la durée maximale de travail hebdomadaire à 44 h, réparties au minimum sur cinq jours ouvrables. Cette disposition était en vigueur le 31 décembre 1995.\n\n**(c) ARTICLES CITÉS**  \n\n- **Loi n° 90‑11 du 21 avril 1990**  \n  - **Article 22** – *en vigueur du 27 avril 1990 au 11 mars 1997* (donc applicable le 31 décembre 1995)  \n  - Texte : « La durée légale de travail est fixée à quarante‑quatre (44) heures par semaine dans les conditions normales de travail. Elle est répartie au minimum sur cinq (5) jours ouvrables. »\n\n**(d) CONFIANCE ET LIMITES**  \n- Niveau de confiance : **élevé**.  \n- Limites : Le corpus fourni ne mentionne aucune autre disposition modifiant la durée hebdomadaire pour 1995 ; il convient néanmoins de vérifier, auprès d’un juriste, que d’éventuelles conventions collectives ou accords spécifiques n’aient pas prévu de dérogations applicables à des secteurs particuliers.",
+ "model_answer": "**(a) RÉPONSE COURTE**  \nEn 1995, la durée légale du travail était de **quarante‑quatre (44) heures par semaine**.\n\n**(b) EXPLICATION SIMPLE**  \nLa loi du 21 avril 1990 (loi n° 90‑11) fixait la durée maximale de travail hebdomadaire à 44 h, réparties au minimum sur cinq jours ouvrables. Cette disposition était en vigueur le 31 décembre 1995.\n\n**(c) ARTICLES CITÉS**  \n\n- **Loi n° 90‑11 du 21 avril 1990**  \n  - **Article 22** – *en vigueur du 27 avril 1990 au 11 mars 1997* (donc applicable le 31 décembre 1995)  \n  - Texte : « La durée légale de travail est fixée à quarante‑quatre (44) heures par semaine dans les conditions normales de travail. Elle est répartie au minimum sur cinq (5) jours ouvrables. »\n\n**(d) CONFIANCE ET LIMITES**  \n- Niveau de confiance : **élevé**.  \n- Limites : Le corpus fourni ne mentionne aucune autre disposition modifiant la durée hebdomadaire pour 1995 ; il convient néanmoins de vérifier, auprès d’un juriste, que d’éventuelles conventions collectives ou accords spécifiques n’aient pas prévu de dérogations applicables à des secteurs particuliers.",
+ "prompt": "CONTEXTE (Articles de loi) :\n--- Article 22 (loi-90-11) ---\n[statut aujourd’hui de cette version : abrogée | valable du 1990-04-27 au 1997-03-11 | applicable le 1995-12-31 : oui | abrogé par ordonnance-97-03]\nLa durée légale de travail est fixée à quarante quatre (44) heures par semaine dans les conditions normales de travail.\nElle est répartie au minimum sur cinq (5) jours ouvrables.\n\n--- Article 24 (loi-90-11) ---\n[statut aujourd’hui de cette version : abrogée | valable du 1990-04-27 au 1997-03-11 | applicable le 1995-12-31 : oui | abrogé par ordonnance-97-03]\nDans les exploitations agricoles, la durée légale de travail de référence est fixée à 2000 heures par année, répartie par périodes selon les particularités de la région ou de l’activité.\n\n--- Article 143 (loi-90-11) ---\n[statut aujourd’hui de cette version : remplacée par une version plus récente | valable du 1990-04-27 au 2017-12-29 | applicable le 1995-12-31 : oui]\nTout contrevenant aux dispositions de la présente loi, relative à la durée légale hebdomadaire de travail, à l’amplitude journalière de travail et aux limitations en matière de recours aux heures supplémentaires et au travail de nuit pour les jeunes et les femmes est puni d’une amende de 500 à 1.000 DA appliquée pour chacune des infractions constatées et autant de fois qu’il y a de travailleurs concernés.\n\n--- Article 13 (loi-90-11) ---\n[statut aujourd’hui de cette version : remplacée par une version plus récente | valable du 1990-04-27 au 1996-07-11 | applicable le 1995-12-31 : oui]\nLe contrat de travail peut être conclu également pour une durée indéterminée mais pour un temps partiel, c’est-à-dire pour un volume horaire moyen inférieur à la durée légale de travail et ce lorsque :\n– le volume de travail disponible ne permet pas de recourir aux services à plein temps d’un travailleur,\n– le travailleur en activité en fait la demande pour des raisons familiales ou convenances personnelles et que l’employeur accepte.\nEn aucun cas le temps partiel de travail ne peut être inférieur à la moitié de la durée légale de travail.\n\n--- Article 23 (loi-90-11) ---\n[statut aujourd’hui de cette version : abrogée | valable du 1990-04-27 au 1997-03-11 | applicable le 1995-12-31 : oui | abrogé par ordonnance-97-03]\nPar dérogation à l’article 22 ci-dessus, la durée hebdomadaire de travail peut être :\n— réduite pour les personnes occupées à des travaux particulièrement pénibles et dangereux ou impliquant des contraintes sur les plans physique ou nerveux,\n— augmentée pour certains postes comportant des périodes d’inactivité.\nLes conventions ou accords collectifs fixent la liste des postes concernés et précisent, pour chacun d’entre eux, le niveau de réduction ou d’augmentation de la durée du travail effectif.\n\n\nDATE DE LA QUESTION : 1995-12-31 (réponds selon les versions applicables à cette date)\n\nQUESTION :\nQuelle était la durée légale du travail par semaine en 1995 ?",
+ "api_calls": 0,
+ "new_call_needed": false,
+ "citations_valid": true,
+ "versions_valid": true,
+ "trace": [
+  {
+   "step": "1 rules",
+   "input": {
+    "question": "Quelle était la durée légale du travail par semaine en 1995 ?",
+    "date": null
+   },
+   "output": {
+    "article": null,
+    "question_date": "1995-12-31",
+    "since": null,
+    "route": "dated",
+    "lower_types": [],
+    "out_of_scope_reason": null
+   },
+   "decision": "route = dated",
+   "ms": 0.0
+  },
+  {
+   "step": "2 graph",
+   "input": {
+    "article": null,
+    "since": null
+   },
+   "output": {
+    "events": [],
+    "lower_texts": 0,
+    "rank_conflicts": [],
+    "graph_citations_valid": null,
+    "facts_for_model": ""
+   },
+   "decision": "0 événement(s), 0 contrôle(s) de hiérarchie",
+   "ms": 0.0
+  },
+  {
+   "step": "3 retrieval",
+   "input": {
+    "question": "Quelle était la durée légale du travail par semaine en 1995 ?",
+    "date": "1995-12-31"
+   },
+   "output": {
+    "search_numbers": [
+     "22",
+     "24",
+     "143",
+     "13",
+     "23"
+    ],
+    "forced": null,
+    "articles": [
+     {
+      "number": "22",
+      "version_id": 13,
+      "valid_from": "1990-04-27",
+      "valid_to": "1997-03-11",
+      "version_status": "repealed",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "La durée légale de travail est fixée à quarante quatre (44) heures par semaine dans les conditions normales de travail.\nElle est répartie au minimum sur cinq (5"
+     },
+     {
+      "number": "24",
+      "version_id": 15,
+      "valid_from": "1990-04-27",
+      "valid_to": "1997-03-11",
+      "version_status": "repealed",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "Dans les exploitations agricoles, la durée légale de travail de référence est fixée à 2000 heures par année, répartie par périodes selon les particularités de l"
+     },
+     {
+      "number": "143",
+      "version_id": 31,
+      "valid_from": "1990-04-27",
+      "valid_to": "2017-12-29",
+      "version_status": "replaced",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "Tout contrevenant aux dispositions de la présente loi, relative à la durée légale hebdomadaire de travail, à l’amplitude journalière de travail et aux limitatio"
+     },
+     {
+      "number": "13",
+      "version_id": 19,
+      "valid_from": "1990-04-27",
+      "valid_to": "1996-07-11",
+      "version_status": "replaced",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "Le contrat de travail peut être conclu également pour une durée indéterminée mais pour un temps partiel, c’est-à-dire pour un volume horaire moyen inférieur à l"
+     },
+     {
+      "number": "23",
+      "version_id": 14,
+      "valid_from": "1990-04-27",
+      "valid_to": "1997-03-11",
+      "version_status": "repealed",
+      "applies_on_question_date": true,
+      "method": "hybrid",
+      "text": "Par dérogation à l’article 22 ci-dessus, la durée hebdomadaire de travail peut être :\n— réduite pour les personnes occupées à des travaux particulièrement pénib"
+     }
+    ]
+   },
+   "decision": "5 article(s) pour le modèle",
+   "ms": 2270.3
+  },
+  {
+   "step": "4 model",
+   "input": {
+    "model": "openai/gpt-oss-120b",
+    "prompt_chars": 2920,
+    "cached": true
+   },
+   "output": {
+    "answer_chars": 1085
+   },
+   "decision": "réponse lue dans le cache (0 appel)",
+   "ms": 0.4
+  },
+  {
+   "step": "5 citation check",
+   "input": {
+    "cited": [
+     "22"
+    ],
+    "graph_provisions": []
+   },
+   "output": {
+    "citations": {
+     "valid": true,
+     "cited": [
+      "22"
+     ],
+     "hallucinated": [],
+     "named_in_context": [],
+     "graph_provision": [],
+     "refusal": false,
+     "quotes_checked": 1,
+     "quotes_missing": []
+    },
+    "versions": {
+     "valid": true,
+     "reference_date": "1995-12-31",
+     "issues": []
+    },
+    "graph_citations_valid": null,
+    "post_processing": {
+     "rank_sentence_added": null,
+     "confidence_capped": null
+    }
+   },
+   "decision": "valide",
+   "ms": 0.5
+  }
+ ],
+ "chain_id": "C1_dated"
+}

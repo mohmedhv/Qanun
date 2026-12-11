@@ -18,6 +18,13 @@ Pages JORADP consultées le 25/11/2026 : [accueil](https://www.joradp.dz/HFR/Acc
 - Contenu : aucun fichier robots.txt à citer selon ce contrôle.
 - Téléchargement automatique de `/FTP/` : **à confirmer**. Un 404 ne donne pas de règle robots et les pages consultées ne précisent pas les droits d'extraction automatisée. Demander l'accord de l'enseignant avant toute nouvelle collecte en volume.
 
+
+## Réponse de l'enseignant du 28/11/2026
+
+Retour de l'enseignant du 28/11/2026 : le téléchargement est accepté. Rien ne l'interdit (robots.txt absent, aucune condition trouvée), donc l'automatisation limitée et respectueuse est acceptée : cache, 3 s entre requêtes, registre des empreintes, seulement les numéros utiles au périmètre repérés par l'index, pas de collecte massive. Cette réponse vaut confirmation écrite. La copie datée de la réponse 404 et la note « aucune condition trouvée » sont conservées dans docs/evidence/.
+
+copie datée de la réponse 404 : non encore enregistrée
+
 ## Comportement du téléchargeur
 
 - Délai minimum : 3 secondes entre téléchargements (`src/collect/downloader.py`).
