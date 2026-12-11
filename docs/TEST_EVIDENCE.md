@@ -1,3 +1,12 @@
+# Current full-suite result — 12 December 2026
+
+- Commit tested: `9603065` (`960306563ad29a5b63fb56e72c209733b46e6c6a`)
+- Environment: Windows, Python 3.11.9, project virtual environment
+- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-final -p no:cacheprovider`
+- Result: **223 passed, 0 failed** in 6.46 seconds.
+
+The dated validation notes below are historical results from earlier commits.
+
 # Preuve des tests — 10 décembre 2026
 
 - Commit testé (`git rev-parse --short HEAD`) : `a5783e1`
