@@ -1,4 +1,4 @@
-> État actuel: les cinq contre-lectures demandées sont renseignées par Codex en assistance de FOUGHALI HOUSSEINE. Quatre références sont confirmées au texte original, Q008 nécessite une correction. Les quinze autres questions restent hors de cette revue de cinq références. L’ancienne colonne supplémentaire human_confirmation_status a été retirée. Le protocole reçu et ses états historiques sont conservés ci-dessous.
+> Current status (2026-12-11): Five historical Codex-assisted documentary reviews are preserved in separate assisted_review fields. Four original-text mappings were confirmed and one requires correction (Q008). These are not independent human signatures. All 20 human reviews remain PENDING. Original questions and expected citations remain unchanged.
 
 # P4 → P3 | Questions, références et sign-off (25 novembre 2026)
 

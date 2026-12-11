@@ -6,6 +6,7 @@ from .search_service import load_documents
 from .bm25_search import BM25Index
 from .semantic_search import E5Index
 from .hybrid_search import reciprocal_rank_fusion
+from .abstention_eval import is_none_question
 
 QUESTIONS = Path('eval/p4/questions.csv')
 OUT = Path('data/processed/search_results.csv')
@@ -24,7 +25,7 @@ def dedupe(ranked, k=None):
     return out
 
 def metrics(rows, split, method):
-    subset = [r for r in rows if r['split'] == split]
+    subset = [r for r in rows if r['split'] == split and not is_none_question(r.get('expected_cite_id', ''))]
     if not subset:
         return {'n':0,'recall@1':None,'recall@3':None,'recall@5':None,'mrr':None}
     hits = {1:0,3:0,5:0}
@@ -49,7 +50,7 @@ def main():
     if len({q['question_id'] for q in questions}) != len(questions):
         raise ValueError('Duplicate question IDs')
     for q in questions:
-        if not any(d['cite_id'] == q['expected_cite_id'] for d in docs):
+        if q['expected_cite_id'].strip().upper() != 'NONE' and not any(d['cite_id'] == q['expected_cite_id'] for d in docs):
             raise ValueError('Missing expected cite_id for '+q['question_id'])
     try:
         e5 = E5Index(docs)
@@ -67,7 +68,7 @@ def main():
             ranked['hybrid'] = dedupe(reciprocal_rank_fusion(b, s, k=len(docs)))
         ranks = {}
         for method, ranking in ranked.items():
-            ranks[method] = next((i for i,(d,_) in enumerate(ranking, 1) if d['cite_id'] == q['expected_cite_id']), None)
+            ranks[method] = None if is_none_question(q['expected_cite_id']) else next((i for i,(d,_) in enumerate(ranking, 1) if d['cite_id'] == q['expected_cite_id']), None)
         rows.append({**q, 'ranked':ranked, 'ranks':ranks})
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open('w', newline='', encoding='utf-8-sig') as f:
@@ -82,6 +83,9 @@ def main():
         w = csv.writer(f)
         w.writerow(['question_id','split','question','expected_cite_id','method','target_rank','top5','failure_type'])
         for row in rows:
+            if is_none_question(row['expected_cite_id']):
+                # NONE requires separate abstention evaluation.
+                continue
             for method in methods:
                 rank = row['ranks'][method]
                 if rank != 1:
@@ -90,12 +94,21 @@ def main():
                                 ';'.join(d['cite_id'] for d,_ in row['ranked'][method][:5]),
                                 'missed_top5' if rank is None or rank > 5 else 'ranked_below_first'])
     summary = {split:{m:metrics(rows,split,m) for m in methods} for split in ['dev','test']}
+    none_counts = {
+        split: sum(
+            r['split'] == split and is_none_question(r['expected_cite_id'])
+            for r in rows
+        )
+        for split in ['dev', 'test']
+    }
     SUMMARY.write_text(json.dumps({
         'dataset':'eval/p4/questions.csv',
         'article_level':True,
         'mrr_definition':'MRR@5 (reciprocal rank is 0 if the target is beyond top 5)',
         'reference_review':'PENDING independent second-person verification',
         'model':'intfloat/multilingual-e5-small' if e5 is not None else None,
+        'none_questions_by_split': none_counts,
+        'none_evaluation_status': 'PENDING_EXPLICIT_ABSTENTION_DECISION',
         'metrics':summary}, indent=2, ensure_ascii=False)+'\n', encoding='utf-8')
     print(json.dumps(summary, indent=2))
     print('Saved:', OUT, SUMMARY, FAILURES)

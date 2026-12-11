@@ -103,6 +103,16 @@ def _tracked_numbers(text_id='loi-90-11'):
         )}
 
 
+def _tracked_article_keys():
+    if not DB.exists():
+        return set()
+
+    with sqlite3.connect(DB) as connection:
+        return set(connection.execute(
+            "SELECT DISTINCT text_id, article_number FROM versions"
+        ))
+
+
 def _paragraphs(content, raw_paragraphs):
     if isinstance(raw_paragraphs, str):
         try:
@@ -119,10 +129,11 @@ def _paragraphs(content, raw_paragraphs):
 def _versioned_documents(base_docs, date=None):
     get_version, _ = _version_module()
     requested_date = _iso_date(date)
-    tracked = _tracked_numbers()
+    tracked = _tracked_article_keys()
     base_by_article = {}
     for doc in base_docs:
-        base_by_article.setdefault(doc['number'], []).append(doc)
+        key = (doc.get('text_id') or 'loi-90-11', doc['number'])
+        base_by_article.setdefault(key, []).append(doc)
 
     output = []
     # Preserve the P2 provisional corpus for undated queries, except that
@@ -134,30 +145,42 @@ def _versioned_documents(base_docs, date=None):
                 "WHERE r.type = 'repeals' AND t.jo_date < date('now')"
             )}
         for doc in base_docs:
-            if doc["number"] not in tracked:
+            key = (doc.get('text_id') or 'loi-90-11', doc['number'])
+            if key not in tracked:
                 if doc["article_id"] in historic_sources:
                     doc = dict(doc, version_status="historical_repeal_documented")
                 output.append(doc)
 
-    for number in sorted(tracked, key=lambda x: (int(''.join(ch for ch in x if ch.isdigit()) or 0), x)):
-        version = get_version('loi-90-11', number, requested_date)
+    for text_id, number in sorted(
+        tracked,
+        key=lambda x: (
+            x[0],
+            int(''.join(ch for ch in x[1] if ch.isdigit()) or 0),
+            x[1]
+        )
+    ):
+        version = get_version(text_id, number, requested_date)
         if version is None:
             continue
-        base = base_by_article.get(number, [{}])[0]
+        base = base_by_article.get((text_id, number), [{}])[0]
         content = str(version.get('content') or '').strip()
         if not content:
             # Never index empty/fictitious version text.
             continue
         parts = _paragraphs(content, version.get('paragraphs'))
-        article_id = version.get('article_id') or base.get('article_id') or f'loi-90-11-art-{number.replace(" ", "-")}'
+        article_id = version.get('article_id') or base.get('article_id') or f'{text_id}-art-{number.replace(" ", "-")}'
         cite_id = base.get('cite_id') or article_id
         for i, part in enumerate(parts, 1):
             chunk_id = f"p3-version-{version['version_id']}" + (f"-p{i}" if len(parts) > 1 else '')
             output.append({
                 'cite_id': cite_id, 'article_id': article_id,
-                'number': number, 'text_id': version.get('text_id') or 'loi-90-11',
+                'number': number, 'text_id': version.get('text_id') or text_id,
                 'chunk_id': chunk_id, 'text': part,
-                'embedding_text': f"Loi n° 90-11, article {number}. {part}",
+                'embedding_text': (
+                    f"Loi n\u00b0 90-11, article {number}. {part}"
+                    if text_id == 'loi-90-11'
+                    else f"{text_id}, article {number}. {part}"
+                ),
                 'context': base.get('context', ''), 'source_url': version.get('source_url') or base.get('source_url'),
                 'version_id': version.get('version_id'), 'valid_from': version.get('valid_from'),
                 'valid_to': version.get('valid_to'), 'version_status': version.get('status'),
@@ -210,6 +233,23 @@ def _dedupe(ranked, k):
     return result
 
 
+def _article_signals(ranked):
+    # Keep the best-ranked chunk per article.
+    # Missing signals are represented by None, not zero.
+    signals = {}
+
+    for doc, score in ranked or []:
+        cid = doc["cite_id"]
+
+        if cid not in signals:
+            signals[cid] = {
+                "rank": len(signals) + 1,
+                "score": float(score),
+            }
+
+    return signals
+
+
 def search(question: str, date=None, k: int = 5):
     """Search Law 90-11 and return article citations with P3 version metadata.
 
@@ -240,12 +280,21 @@ def search(question: str, date=None, k: int = 5):
     else:
         ranked = reciprocal_rank_fusion(rank_b, rank_e, k=len(docs))
 
+    bm25_signals = _article_signals(rank_b)
+    semantic_signals = _article_signals(rank_e)
+
     results = []
     for doc, score in _dedupe(ranked, k):
+        bm25_signal = bm25_signals.get(doc["cite_id"], {})
+        semantic_signal = semantic_signals.get(doc["cite_id"], {})
         results.append({
             'cite_id': doc['cite_id'], 'article_id': doc['article_id'],
             'number': doc['number'], 'text_id': doc['text_id'],
             'chunk_id': doc['chunk_id'], 'score': float(score), 'text': doc['text'],
+            'bm25_score': bm25_signal.get('score'),
+            'bm25_rank': bm25_signal.get('rank'),
+            'semantic_score': semantic_signal.get('score'),
+            'semantic_rank': semantic_signal.get('rank'),
             'source_url': doc.get('source_url'), 'version_id': doc.get('version_id'),
             'valid_from': doc.get('valid_from'), 'valid_to': doc.get('valid_to'),
             'version_status': doc.get('version_status', 'provisional_p2'),

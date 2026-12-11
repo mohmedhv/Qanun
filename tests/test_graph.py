@@ -10,8 +10,32 @@ def test_graph_integrity():
     assert bg.check(g) == []
     entities = {d["entity"] for _, d in g.nodes(data=True)}
     assert entities == {"Text", "Article", "Version", "Concept"}
+
     relations = {d["relation"] for _, _, d in g.edges(data=True)}
-    assert relations <= {"belongs_to", "modifies", "repeals", "adds", "applies", "cites", "mentions"}
+    assert relations <= {
+        "belongs_to", "modifies", "repeals",
+        "adds", "applies", "cites", "mentions"
+    }
+
+    concepts = [
+        (node, data)
+        for node, data in g.nodes(data=True)
+        if data["entity"] == "Concept"
+    ]
+
+    assert concepts
+    for node, data in concepts:
+        assert data["type"] == "lexical_candidate"
+        assert data["status"] == "lexical_match_unreviewed"
+
+        incoming = list(g.in_edges(node, data=True))
+        assert incoming
+        assert all(edge["relation"] == "mentions" for _, _, edge in incoming)
+
+        assert all(
+            g.nodes[source]["entity"] in {"Article", "Version"}
+            for source, _, _ in incoming
+        )
 
 
 def test_graph_is_reproducible(tmp_path):

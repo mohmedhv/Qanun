@@ -5,6 +5,7 @@ Run from the repository root:
     python -m eval.rag_pipeline --batch          # every question in eval/questions.csv
     python -m eval.rag_pipeline --batch --dry-run   # build prompts only, no API call
 """
+from datetime import date
 import argparse
 import hashlib
 import json
