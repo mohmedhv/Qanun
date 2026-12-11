@@ -26,3 +26,6 @@ llm_cache/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Generated temporal embedding caches
+data/processed/e5_temporal_*.npz
