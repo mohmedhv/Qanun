@@ -44,7 +44,9 @@ def test_delayed_repeal_uses_the_repealing_source(number):
 def test_hierarchy_in_either_order_and_same_rank():
     for pair in [("loi-14-10", "decret-legislatif-94-03"), ("decret-legislatif-94-03", "loi-14-10")]:
         facts = conflict_facts(*pair)
-        assert (facts["status"], facts["winner"]) == ("higher_rank", "loi-14-10")
+        assert facts["status"] == "same_rank_review" and facts["winner"] is None
+        assert facts["review_required"] and all(t["rank"] == t["rank_level"] == 2 for t in facts["texts"])
+        assert all(t["date_signed"] in facts["decision"] for t in facts["texts"])
         assert "rang" in facts["decision"] and len(facts["citations"]) == 2
     facts = conflict_facts("loi-91-29", "ordonnance-96-21")
     assert facts["review_required"] and facts["winner"] is None
@@ -157,11 +159,12 @@ def test_documentary_review_matches_all_19_chains_and_official_pages():
     assert [c["printed_page"] for c in amended["citations"]] == ["45", "8-9"]
 
 
-def test_disputed_transcription_reports_version_but_never_quotes_it():
+def test_corrected_inherited_wording_is_available():
     response = rag_answer("Version de l’article 152 ?", dry_run=True)
     assert response["facts"]["version"] == 52
-    assert response["facts"]["wording_review_required"] and response["facts"]["wording"] is None
-    assert "corrigée" in response["answer"] and "Extrait" not in response["answer"]
+    assert not response["facts"]["wording_review_required"]
+    assert "accords collectifs," in response["facts"]["wording"]
+    assert "de l’un de ses descendants" in article_facts(LAW, "54")["wording"]
 
 
 def test_changed_database_wording_invalidates_prior_documentary_check(tmp_path, monkeypatch):
@@ -199,3 +202,37 @@ def test_verified_source_locators_distinguish_printed_page_and_pdf_index():
         citation = article_facts(LAW, number, day)["citations"][0]
         assert citation["printed_page"] == printed
         assert citation["source_url"].endswith(f"#page={pdf}")
+
+def test_legislative_decree_corpus_rank_and_ingestion_agree(tmp_path):
+    from src.collect.split_issue import classify
+    from src.common.init_db import init_db
+    from src.versions.hierarchy import LEGAL_HIERARCHY
+
+    kind, rank, _ = classify("Décret législatif n° 94-03")
+    assert (kind, rank) == ("decret_legislatif", LEGAL_HIERARCHY["loi"])
+    fixture = tmp_path / "pre_correction.db"
+    copyfile(versions.DEFAULT_DB_PATH, fixture)
+    with closing(sqlite3.connect(fixture)) as con:
+        con.execute("UPDATE texts SET rank_level=3 WHERE type=?", (kind,))
+        con.commit()
+    init_db(fixture)
+    with closing(sqlite3.connect(fixture)) as con:
+        assert con.execute("SELECT rank_level FROM texts WHERE type=?", (kind,)).fetchall() == [(2,), (2,)]
+    comparison = versions.rank_conflict("decret-legislatif-94-09", LAW)
+    assert comparison["winner"] == "equal"
+    assert all(day in comparison["explanation"] for day in ("1994-05-26", "1990-04-21"))
+    assert versions.rank_conflict(kind, "decret_executif")["winner"] == "text_a"
+
+
+def test_snmg_vocabulary_and_lexical_mentions_remain_distinct():
+    from src.graph.build_graph import extract_concepts, build_graph
+
+    assert all(extract_concepts(form) == ["snmg"] for form in ("SNMG", "salaire national minimum garanti"))
+    assert extract_concepts("SMIC ou prime") == []
+    graph = build_graph(versions.DEFAULT_DB_PATH)
+    concept = graph.nodes["concept:snmg"]
+    assert concept["status"] == "vocabulary_validated"
+    assert concept["source_url"].endswith("F2015008.pdf#page=11")
+    mentions = [edge for _, _, edge in graph.in_edges("concept:snmg", data=True)]
+    assert len(mentions) == 5
+    assert all(e["relation"] == "mentions" and e["status"] == "lexical_match_unreviewed" for e in mentions)

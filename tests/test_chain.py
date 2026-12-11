@@ -189,3 +189,13 @@ def test_c2_provision_from_graph_facts_is_not_flagged():
                     search_fn=fake_search(["73-4"]), config=CONFIG)
     cit = res["trace"][4]["output"]["citations"]
     assert cit["graph_provision"] == ["9"] and cit["hallucinated"] == [] and res["citations_valid"] is True
+
+
+@pytest.mark.parametrize("status,limited", [
+    ("verifie_jo_officiel", False), ("verifie_index_jo", True),
+    ("verifie_copie_publiee", True), ("portal_listed_unverified", True),
+])
+def test_confidence_policy_on_each_used_edge(status, limited):
+    facts = {"events": [{"label": "Official event", "edge_status": "verifie_jo_officiel"}],
+             "lower_texts": [{"label": "Text", "edge_status": status}]}
+    assert bool(chain.unverified_edges(facts)) is limited

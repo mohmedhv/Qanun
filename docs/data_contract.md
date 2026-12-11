@@ -9,7 +9,7 @@ La base SQLite partagée est `data/db/qanun.db`. Le DDL commun est `src/common/s
 ## Conventions communes
 
 - Les dates sont du texte ISO `YYYY-MM-DD`. `date_signed` est la date de signature; `jo_date` est la date de publication au Journal officiel; `valid_from` est la date d'entrée en vigueur, qui peut être différente de la signature.
-- `rank_level` est un entier de 1 à 5 : 1 Constitution, 2 loi ou ordonnance, 3 décret, 4 arrêté, 5 circulaire. Une loi ou ordonnance existante reçoit le niveau 2.
+- `rank_level` est un entier de 1 à 5 : 1 Constitution, 2 loi, ordonnance ou décret législatif de transition (94-03 et 94-09), 3 décret réglementaire, 4 arrêté, 5 circulaire. Une loi ou ordonnance existante reçoit le niveau 2.
 - Les numéros d'article sont conservés en texte, par exemple `33`, `87 bis`, `73-1`. `sort_key` est la partie entière initiale utilisée pour le tri; plusieurs articles peuvent donc partager cette clé.
 - `text_id` est en minuscules et stable, par exemple `loi-90-11` ou `ordonnance-96-21`.
 - `article_id` vaut `<text_id>-art-<number>`, les espaces du numéro étant remplacés par des tirets. Exemples : `loi-90-11-art-33`, `loi-90-11-art-87-bis`, `loi-90-11-art-73-1`.

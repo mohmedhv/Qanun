@@ -1,6 +1,32 @@
-# P3 Week 4 delivery · 4 December 2026
+# P3 Week 4 delivery · updated 10 December 2026
 
-**Ready for code review.** The five legal rules, the structured facts and the offline presentation tests are complete. Mohamed supplied his ten independent questions. All ten expected answers have now been checked. The 19 reconstructed wordings still need a second human reader. The standalone P3 free-text run also exposed coverage limits on the independent questions.
+## Corrections on 10 December
+
+Based on `main` at `a13ec2782c71631ad6b1b15ae0709d788074d223`. All five findings from 4 December were corrected in the P3 source of record. The 19 documentary checks now read VERIFIED. The independent human queues still show **0/19 wordings** and **0/20 references**. Human agreement is undefined for both.
+
+| Article | Reproducible correction |
+|---|---|
+| 13 | The original spans printed pp. 489–490 in JO 17/1990. The seed evidence now records both. |
+| 54 | Version 24 follows the possessive in article 8 of Ordonnance 96-21, JO 43/1996, p. 7. Version 23 keeps the older wording. |
+| 97 | Version 25 now points to printed p. 496, PDF page 10 of JO 17/1990. |
+| 146 bis | The baseline for the 2017 amendment includes both pp. 8–9 of JO 43/1996. |
+| 152 | Versions 51 and 52 retain the plural « accords collectifs » on p. 500 of JO 17/1990. The 2017 penalty is on p. 46 of JO 76/2017. |
+
+**Q008** asks about normal weekly working time without a historical date. Its reference is `ordonnance-97-03-art-2`, 40 hours across at least five working days in normal conditions. Article 8 repeals the former article 22 and article 9 sets commencement two months after publication. The P4 gold and current review sheet use the ordonnance. The original 1990 audit and earlier experiment scores remain historical. The P2 search index has 160 chunks of Law 90-11 and does not contain the new target. A retrieval miss should be recorded as such. [Ordonnance 97-03, JO 3/1997, p. 7](https://www.joradp.dz/FTP/Jo-Francais/1997/F1997003.pdf#page=7)
+
+**Hierarchy.** Article 42 of the transitional platform empowers the President to legislate by décret législatif until installation of the Conseil national de transition. Both corpus instruments, 94-03 and 94-09, cite that authority. In Qanun they receive legislative rank 2. The course brief places executive and presidential regulatory decrees at rank 3. For two sources at rank 2, show both instruments and dates and flag the conflict for review. An express amendment or repeal is applied according to its own timeline. The available Week 4 instruction explicitly leaves equal rank undecided. Any separate subsequent teacher qualification still needs the original sentence. [Plate-forme du 26 janvier 1994, art. 42, JO 6, p. 14](https://www.joradp.dz/FTP/jo-francais/1994/F1994006.PDF#page=14)
+
+**Confidence.** The running chain checks every amendment or application link it uses. Only `verifie_jo_officiel` clears the edge-level cap. One `verifie_index_jo`, `verifie_copie_publiee` or unknown status keeps the maximum at *faible*. Clearing this cap never raises the model’s confidence automatically. This preserves the current code policy. Mohamed’s agreement is pending.
+
+**Vocabulary.** Décret exécutif 15-59, art. 2 explicitly pairs “salaire national minimum garanti” and “SNMG”. The Concept node stores the official page and `vocabulary_validated`. Five individual mention edges retain their lexical status. The graph has 263 nodes and 345 edges. [JO 8/2015, p. 11](https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf#page=11)
+
+**Second reader.** Ask Maram (P5), subject to her confirmation that she did not write the items. For wordings, compare the version IDs and official pages in [the 19-row ledger](../data/week4/wording_review.csv). Record actual name, date, agreement and any discrepancy in the independent columns. For references, review Q001–Q020 in [the existing human review sheet](../eval/p4/week3_completion/independent_review_30.csv), checking each against [the 20 legal references](../eval/p4/P4_P3_legal_references_20.csv). Record the decision, actual name and date, checked citation, page and source. The five earlier assisted checks and Mohamed’s ten separate IQ questions do not count toward these totals. Report each agreement rate as agreements divided by reviewed items, alongside coverage.
+
+**Validation.** The untouched base had 170 passing and eight failing tests. The corrected checkout passed all 184 offline tests. The version validator passed. The article validator found zero errors or warnings in 158 articles. A clean rebuild matched the distributed DB for texts, versions, relations and all 79 amendment-verification rows. Both SQLite integrity and foreign-key checks passed. The Q008 search contract test also incorporates the P4 branch’s existing check that returned version IDs resolve to the correct article in SQLite.
+
+## Original delivery record · 4 December 2026
+
+The sections below describe the original delivery and its test run before the corrections above.
 
 ## Repository and scope
 

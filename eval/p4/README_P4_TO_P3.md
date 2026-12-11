@@ -1,4 +1,4 @@
-> Current status (2026-12-11): Five historical Codex-assisted documentary reviews are preserved in separate assisted_review fields. Four original-text mappings were confirmed and one requires correction (Q008). These are not independent human signatures. All 20 human reviews remain PENDING. Original questions and expected citations remain unchanged.
+> Current status (2026-12-11): Q008 now cites Article 2 of Ordinance 97-03 (OJ 3/1997, p. 7); its 1990 Article 22 reference remains in the historical audit as repealed. Five Codex-assisted checks are recorded separately from independent sign-off. Four original-text mappings were confirmed and Q008 required correction. These are not independent human signatures. All 20 human reviews remain PENDING. The second-review worksheet is `week3_completion/independent_review_30.csv`, rows Q001–Q020.
 
 # P4 → P3 | Questions, références et sign-off (25 novembre 2026)
 

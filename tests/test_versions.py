@@ -204,8 +204,8 @@ class TestVersionsEtHierarchie(unittest.TestCase):
 
         # 6. Test avec text_id réels de la base
         res_ids = rank_conflict("loi-90-11", "decret-legislatif-94-09")
-        self.assertEqual(res_ids["winner"], "text_a")
-        self.assertEqual(res_ids["prevailing_text"], "loi-90-11")
+        self.assertEqual(res_ids["winner"], "equal")
+        self.assertIsNone(res_ids["prevailing_text"])
 
         # 7. Test avec les textes fiscaux ajoutés
         res_ord15 = rank_conflict("ordonnance-15-01", "arrete")
