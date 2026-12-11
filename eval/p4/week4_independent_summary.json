@@ -1,0 +1,51 @@
+{
+  "dataset": "eval\\independent\\questions.csv",
+  "dataset_sha256": "70f72e513df2b21d654e28ce64093673da48c151210967fbc3f0a2e2074bcf55",
+  "freeze_commit": "a13ec2782c71631ad6b1b15ae0709d788074d223",
+  "evaluation_commit": "ea35473018ed7b66d0be81cd2cf6c25c482450ca",
+  "evaluation_date": "2026-12-11",
+  "calibration_sha256": "5172665e9a367c56e74be844a1c8104980b6561feea79f4978a9bd220e25cb14",
+  "threshold": 0.03278688524590164,
+  "candidate_pool": 20,
+  "top_k": 5,
+  "total_questions": 10,
+  "graph_nodes_sha256": "1e7148efd767add1658ab0d6b4cdda9ca453083d0aa93d8927769416da424557",
+  "graph_edges_sha256": "a088344a1e94dec8cc255d17997ffa943e0393c3f6a24643652687d9da088cd6",
+  "protocol": {
+    "ranking": "First 5 legal citations from up to 20 candidates",
+    "graph_only_nodes": "Excluded from citation metrics",
+    "dates": "Explicit dates passed unchanged; undated queries use current corpus",
+    "abstention": "Fixed development-calibrated RRF threshold",
+    "citation_metrics": "Answerable questions only, before abstention",
+    "recall": "Macro average of fraction of expected citations retrieved",
+    "legal_correctness": "Citation retrieval is not proof of answer correctness"
+  },
+  "metrics": {
+    "hybrid": {
+      "answerable_n": 7,
+      "no_answer_n": 3,
+      "hit@5": 0.7142857142857143,
+      "recall@5": 0.7142857142857143,
+      "full_hit@5": 0.7142857142857143,
+      "mrr@5": 0.6428571428571429,
+      "correct_abstentions": 3,
+      "abstention_accuracy": 1,
+      "false_citations": 0,
+      "answerable_abstentions": 3,
+      "graph_only_results": 0
+    },
+    "hybrid_graph": {
+      "answerable_n": 7,
+      "no_answer_n": 3,
+      "hit@5": 0.7142857142857143,
+      "recall@5": 0.7142857142857143,
+      "full_hit@5": 0.7142857142857143,
+      "mrr@5": 0.6428571428571429,
+      "correct_abstentions": 3,
+      "abstention_accuracy": 1,
+      "false_citations": 0,
+      "answerable_abstentions": 3,
+      "graph_only_results": 52
+    }
+  }
+}
