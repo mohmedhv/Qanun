@@ -1,3 +1,16 @@
+# Preuve des tests — 10 décembre 2026
+
+- Commit testé (`git rev-parse --short HEAD`) : `a5783e1`
+- OS : Microsoft Windows NT 10.0.26300.0
+- Python : 3.11.9
+- PyMuPDF : 1.24.10
+- Commande : `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp="$HOME\pytest-tmp" -p no:cacheprovider`
+- Résultat final : 199 tests au total, 199 réussis, 0 échec (4,44 s).
+
+Un premier essai, sans accès de suppression au dossier temporaire, a produit 29 erreurs de configuration/nettoyage (`PermissionError`, WinError 5 sur `sheet.csv`, sans assertion échouée). La même commande, relancée avec accès à ce dossier, a réussi entièrement.
+
+---
+
 > Historical validation notes. Current P3 counts, source corrections and Week 3 checks: [P3_WEEK3_DELIVERY.md](P3_WEEK3_DELIVERY.md). The historical 19 wording flags are now 16; this differs from the 28 original source flags.
 
 État P3 Week 2 au 26 novembre 2026: module, base et chargeur intégrés. Résultats courants dans docs/P3_WEEK2_DELIVERY.md. Les observations antérieures ci-dessous sont historiques.

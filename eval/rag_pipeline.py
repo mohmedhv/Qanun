@@ -5,14 +5,12 @@ Run from the repository root:
     python -m eval.rag_pipeline --batch          # every question in eval/questions.csv
     python -m eval.rag_pipeline --batch --dry-run   # build prompts only, no API call
 """
-from datetime import date
 import argparse
+import csv
 import hashlib
 import json
 import re
 from datetime import date
-
-import pandas as pd
 
 from eval.citation_verifier import extract_citations, verify_citations
 from src.common.config import ROOT, load_config, resolve_path
@@ -162,9 +160,10 @@ def is_cached(model: str, system_prompt: str, prompt: str, config: dict) -> bool
 def main(dry_run: bool = False) -> None:
     config = load_config()
     model = config["llm"]["model"]
-    questions = pd.read_csv(QUESTIONS, encoding="utf-8-sig").fillna("")
+    with open(QUESTIONS, encoding="utf-8-sig", newline="") as handle:
+        questions = list(csv.DictReader(handle))
     rows, new_calls = [], 0
-    for q in questions.to_dict("records"):
+    for q in questions:
         res = rag_answer(str(q["question"]), config=config, dry_run=True)
         cached = is_cached(model, res["system_prompt"], res["prompt"], config)
         new_calls += not cached
@@ -184,7 +183,10 @@ def main(dry_run: bool = False) -> None:
         })
     print(f"\n{len(rows)} questions, {new_calls} new API call(s){' (dry run: none made)' if dry_run else ''}")
     if not dry_run:
-        pd.DataFrame(rows).to_csv(OUTPUT, index=False, encoding="utf-8-sig")
+        with open(OUTPUT, "w", encoding="utf-8-sig", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
+            writer.writeheader()
+            writer.writerows(rows)
         print(f"Wrote {OUTPUT}")
 
 
