@@ -16,6 +16,7 @@ from src.rag.graph_answer import TEXT_ID
 from src.search.evidence_search import evidence_search
 from src.search.grounding_policy import WEEK4_RRF_THRESHOLD, decide_grounding
 from src.versions.rules import article_facts
+from src.versions.versions import get_version
 
 # Conservative routing guard, not a complete multilingual legal parser.
 ARABIC = re.compile(r'[\u0600-\u06ff]')
@@ -25,8 +26,36 @@ LAW_90_11 = re.compile(r'\bloi\s*(?:n[°ºo]\s*)?90\s*[-‑–]\s*11\b', re.I)
 GRAPH_INTENT = re.compile(r'\b(?:modifi[ée]\w*|abrog[ée]\w*|ajout[ée]\w*|hi[ée]rarchie)\b', re.I)
 
 
+def exact_article_evidence(question, target, as_of, facts):
+    """Resolve a single known identity from P3, then run the existing verifier.
+
+    An exact lookup is not a hybrid ranking or an entailment judgement.
+    Never fall back to another article if the requested version is unavailable.
+    """
+    def retrieve(q, date=None, k=5):
+        if (facts.get('text_id'), facts.get('article_number'), facts.get('as_of')) != (*target, as_of):
+            return []
+        if facts.get('status') != 'in_force' or facts.get('wording_review_required') or not facts.get('wording'):
+            return []
+        row = get_version(*target, as_of)
+        if not row or (row.get('text_id'), row.get('article_number')) != target:
+            return []
+        if (row.get('article_id'), row.get('version_id'), row.get('content')) != (facts.get('article_id'), facts.get('version'), facts.get('wording')):
+            return []
+        return [dict(cite_id=row['article_id'], article_id=row['article_id'],
+                     text_id=row['text_id'], number=row['article_number'],
+                     chunk_id=f"p3-exact-{row['version_id']}", text=row['content'],
+                     source_url=row['source_url'], version_id=row['version_id'],
+                     valid_from=row['valid_from'], valid_to=row['valid_to'],
+                     version_status=row['status'], modifying_text_id=row['modifying_text_id'],
+                     repealing_text_id=row['repealing_text_id'], method='exact_article_lookup',
+                     score=None, graph_evidence=[], version_verified=False)]
+    return evidence_search(question, on_date=as_of, k=1, search_fn=retrieve)
+
+
 def grounded_retrieval(question, on_date=None, k=5, *, threshold=WEEK4_RRF_THRESHOLD,
-                       evidence_fn=evidence_search, facts_fn=article_facts):
+                       evidence_fn=evidence_search, facts_fn=article_facts,
+                       exact_lookup=False):
     if not isinstance(question, str) or not question.strip():
         raise ValueError('question must be non-empty')
     if type(k) is not int or k < 1:
@@ -74,7 +103,13 @@ def grounded_retrieval(question, on_date=None, k=5, *, threshold=WEEK4_RRF_THRES
                 return finish('review_required', 'negative_temporal_evidence_incomplete')
             return finish('temporal_fact_only', 'explicit_target_not_in_force',
                           replacement_rule_established=False)
-    out['retrieval'] = evidence_fn(question, on_date=day, k=k)
+    if target is not None and exact_lookup:
+        try:
+            out['retrieval'] = exact_article_evidence(question, target, as_of, facts)
+        except (OSError, sqlite3.Error, ValueError, KeyError, IndexError, TypeError) as exc:
+            return finish('review_required', 'exact_article_lookup_unavailable', error_type=type(exc).__name__)
+    else:
+        out['retrieval'] = evidence_fn(question, on_date=day, k=k)
     if out['retrieval'].get('as_of') != as_of:
         return finish('review_required', 'retrieval_date_mismatch')
     out['grounding'] = decide_grounding(out['retrieval'], target=target, threshold=threshold)

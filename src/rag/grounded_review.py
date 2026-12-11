@@ -56,7 +56,13 @@ def _overlap(question, candidate):
                 interpretation='lexical diagnostic only; not relevance or entailment')
 
 
-def grounded_review(question, on_date=None, k=5, *, route_fn=grounded_retrieval,
+def _review_route(question, on_date=None, k=5):
+    # Only the opt-in review adapter uses exact identity lookup. The frozen
+    # hybrid regression route and legacy P5 production chain stay unchanged.
+    return grounded_retrieval(question, on_date=on_date, k=k, exact_lookup=True)
+
+
+def grounded_review(question, on_date=None, k=5, *, route_fn=_review_route,
                     verify_fn=verify_candidate):
     """Build an offline P5 review packet, not a callable model endpoint."""
     if not isinstance(question, str) or not question.strip():
