@@ -27,7 +27,7 @@ def test_csv_rows_survive_rebuild_and_reload(tmp_path):
                    r["pdf_page"].isdigit() for r in reviewed)
         assert db.execute("PRAGMA integrity_check").fetchone() == ("ok",)
         assert not db.execute("PRAGMA foreign_key_check").fetchall()
-        assert db.execute("SELECT count(*) FROM chunks").fetchone() == (160,)
+        assert db.execute("SELECT count(*) FROM chunks").fetchone() == (162,)
 
 
 def test_cdd_historical_boundary_and_p4_lookup(monkeypatch):

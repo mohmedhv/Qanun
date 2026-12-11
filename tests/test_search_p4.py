@@ -12,10 +12,13 @@ def test_bm25_returns_relevant_article_for_exact_terms():
           {'cite_id':'a2','text':'Le congé annuel rémunéré est calculé par mois de travail.'}]
     assert BM25Index(docs).search('durée légale du travail',1)[0][0]['cite_id']=='a1'
 
-def test_p2_chunks_load_and_have_unique_article_citations():
+def test_processed_chunks_include_original_and_supplemental_article_citations():
     docs=load_documents()
-    assert len(docs)==160
-    assert all(d['cite_id'].startswith('loi-90-11-art-') for d in docs)
+    assert len(docs)==162
+    citations = {d['cite_id'] for d in docs}
+    assert len({d['chunk_id'] for d in docs}) == len(docs)
+    assert 'loi-90-11-art-73-4' in citations
+    assert 'ordonnance-97-03-art-2' in citations
 
 def test_date_filter_uses_p3_version_rows():
     docs=load_documents()

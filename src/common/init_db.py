@@ -28,6 +28,10 @@ def init_db(db_path: str | Path | None = None) -> Path:
             connection.execute("ALTER TABLE texts ADD COLUMN language TEXT NOT NULL DEFAULT 'fr'")
         if "pdf_path" not in text_columns:
             connection.execute("ALTER TABLE texts ADD COLUMN pdf_path TEXT")
+        for table in ("articles", "chunks"):
+            columns = {row[1] for row in connection.execute(f"PRAGMA table_info({table})")}
+            if "printed_pages" not in columns:
+                connection.execute(f"ALTER TABLE {table} ADD COLUMN printed_pages TEXT")
         connection.execute(
             "UPDATE texts SET rank_level = CASE "
             "WHEN lower(type) IN ('loi', 'ordonnance', 'law', 'ordinance', 'decret_legislatif', 'decret-legislatif') THEN 2 "

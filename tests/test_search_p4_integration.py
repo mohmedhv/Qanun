@@ -24,7 +24,7 @@ def test_bm25_identical_in_all_environments():
 
 def test_full_corpus_has_20_distinct_verified_ids_pending():
     docs=load_documents()
-    assert len(docs) == 160
+    assert len(docs) == 162
     with open('eval/p4/questions.csv', encoding='utf-8-sig') as f:
         questions=list(csv.DictReader(f))
     assert len(questions) >= 20
