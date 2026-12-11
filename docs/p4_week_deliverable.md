@@ -1,6 +1,6 @@
 # P4 week-2 checklist / submission status
 
-- [x] P2 chunks exported in `data/processed/chunks.jsonl` (160 chunks, 158 article IDs).
+- [x] P4 retrieval chunks exported in `data/processed/chunks.jsonl` (162 chunks across 160 article IDs, including curated legal amendments).
 - [x] 20 French questions, 10 development + 10 held-out test, IDs matched to P2 content.
 - [ ] 20 official-reference checks signed by an **independent second person** (currently PENDING).
 - [x] Deterministic French preprocessing and BM25 (positive IDF).

@@ -12,10 +12,13 @@ def test_bm25_returns_relevant_article_for_exact_terms():
           {'cite_id':'a2','text':'Le congé annuel rémunéré est calculé par mois de travail.'}]
     assert BM25Index(docs).search('durée légale du travail',1)[0][0]['cite_id']=='a1'
 
-def test_p2_chunks_load_and_have_unique_article_citations():
+def test_processed_chunks_include_original_and_supplemental_article_citations():
     docs=load_documents()
-    assert len(docs)==160
-    assert all(d['cite_id'].startswith('loi-90-11-art-') for d in docs)
+    assert len(docs)==162
+    citations = {d['cite_id'] for d in docs}
+    assert len({d['chunk_id'] for d in docs}) == len(docs)
+    assert 'loi-90-11-art-73-4' in citations
+    assert 'ordonnance-97-03-art-2' in citations
 
 def test_date_filter_uses_p3_version_rows():
     docs=load_documents()
@@ -33,10 +36,10 @@ def test_search_public_api_returns_cite_id_and_score(monkeypatch):
     svc._DOCS = svc._BM25 = None
     # Article 22 is now tracked by P3 and was repealed on 1997-03-12.
     # Check its citation at a historical date, not as a current source.
-    results=svc.search('duree legale hebdomadaire travail',date='1996-01-01',k=5)
+    results=svc.search('duree legale de travail quarante quatre heures semaine',date='1996-01-01',k=5)
     assert results and {'cite_id','score','number','text'} <= set(results[0])
     assert 'loi-90-11-art-22' in [r['cite_id'] for r in results]
-    current=svc.search('duree legale hebdomadaire travail',k=30)
+    current=svc.search('duree legale de travail quarante quatre heures semaine',k=30)
     assert 'loi-90-11-art-22' not in [r['cite_id'] for r in current]
 
 def test_p3_version_valid_to_boundary_is_inclusive():

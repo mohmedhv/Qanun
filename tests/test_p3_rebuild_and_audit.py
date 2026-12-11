@@ -22,7 +22,7 @@ class RebuildAndAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             db = rebuild(Path(td) / 'fresh.db')
             con=sqlite3.connect(db)
-            self.assertEqual(con.execute('select count(*) from articles').fetchone()[0],158)
+            self.assertEqual(con.execute('select count(*) from articles').fetchone()[0],160)
             self.assertEqual(con.execute('select count(*) from texts').fetchone()[0],11)
             self.assertEqual(con.execute('select count(*) from relations').fetchone()[0],89)
             seed = json.loads((Path(__file__).resolve().parents[1] / 'data/version_seed/p3_seed.json').read_text(encoding='utf-8'))

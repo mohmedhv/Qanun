@@ -31,6 +31,7 @@ CREATE TABLE IF NOT EXISTS articles (
     valid_from TEXT,
     valid_to TEXT,
     source_url TEXT,
+    printed_pages TEXT,
     UNIQUE (text_id, number),
     CHECK (valid_from IS NULL OR valid_from GLOB '????-??-??'),
     CHECK (valid_to IS NULL OR valid_to GLOB '????-??-??')
@@ -51,7 +52,8 @@ CREATE TABLE IF NOT EXISTS chunks (
     text TEXT NOT NULL,
     text_for_embedding TEXT NOT NULL,
     n_chars INTEGER NOT NULL,
-    source_url TEXT
+    source_url TEXT,
+    printed_pages TEXT
 );
 
 CREATE INDEX IF NOT EXISTS idx_articles_text_number ON articles(text_id, number);

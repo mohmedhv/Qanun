@@ -1,21 +1,21 @@
 question_id,expected_cite_id,independent_reviewer,independent_review_date,independent_review_status,review_notes,documentary_check,checked_by,check_date,evidence_url,printed_page,p3_owner,assisted_reviewer,assisted_review_date,assisted_review_status
-Q001,loi-90-11-art-2,,,PENDING,Définition du travailleur salarié et de l’employeur. Revue assistée des références au texte original de 1990.,ORIGINAL_MATCH,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=3,488,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
-Q002,loi-90-11-art-5,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q003,loi-90-11-art-7,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q004,loi-90-11-art-8,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q005,loi-90-11-art-10,,,PENDING,La relation ou le contrat peut être prouvé par tout moyen. Revue assistée des références au texte original de 1990.,ORIGINAL_MATCH,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,489,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
-Q006,loi-90-11-art-11,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q007,loi-90-11-art-15,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q008,ordonnance-97-03-art-2,,,PENDING,"40 heures par semaine dans les conditions normales, réparties au minimum sur cinq jours ouvrables (art. 2). Les articles 8 et 9 abrogent l’ancien article 22 avec effet le 12 mars 1997. La revue assistée du 25 novembre figure dans reference_audit_1990.csv.",CURRENT_REFERENCE_CORRECTED,OpenAI Codex (contrôle documentaire),2026-12-10,https://www.joradp.dz/FTP/Jo-Francais/1997/F1997003.pdf#page=7,7,FOUGHALI HOUSSEINE,OpenAI Codex (P3 documentary correction),2026-12-10,CURRENT_REFERENCE_CORRECTED
-Q009,loi-90-11-art-27,,,PENDING,La plage horaire du travail de nuit est donnée dans cet article. Revue assistée des références au texte original de 1990.,ORIGINAL_MATCH,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=5,490,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
-Q010,loi-90-11-art-32,,,PENDING,La majoration figure en page imprimée 490. Le tableau transmis indiquait 491. Revue assistée des références au texte original de 1990. Confirmation après correction de la page.,PAGE_CORRECTED,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=5,490,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
-Q011,loi-90-11-art-20,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q012,loi-90-11-art-26,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q013,loi-90-11-art-33,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q014,loi-90-11-art-41,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q015,loi-90-11-art-39,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q016,loi-90-11-art-13,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q017,loi-90-11-art-6,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q018,loi-90-11-art-14,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q019,loi-90-11-art-36,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
-Q020,loi-90-11-art-25,,,PENDING,,,,,,,FOUGHALI HOUSSEINE,,,
+Q001,loi-90-11-art-2,Hiouel Mohamed,2026-12-11,CONFIRMED,Définition du travailleur salarié et de l’employeur. Revue assistée des références au texte original de 1990.,ORIGINAL_MATCH,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=3,488,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
+Q002,loi-90-11-art-5,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q003,loi-90-11-art-7,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q004,loi-90-11-art-8,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q005,loi-90-11-art-10,Hiouel Mohamed,2026-12-11,CONFIRMED,La relation ou le contrat peut être prouvé par tout moyen. Revue assistée des références au texte original de 1990.,ORIGINAL_MATCH,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4,489,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
+Q006,loi-90-11-art-11,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q007,loi-90-11-art-15,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q008,ordonnance-97-03-art-2,Hiouel Mohamed,2026-12-11,CONFIRMED,"40 heures par semaine dans les conditions normales, réparties au minimum sur cinq jours ouvrables (art. 2). Les articles 8 et 9 abrogent l’ancien article 22 avec effet le 12 mars 1997. La revue assistée du 25 novembre figure dans reference_audit_1990.csv.",CURRENT_REFERENCE_CORRECTED,OpenAI Codex (contrôle documentaire),2026-12-10,https://www.joradp.dz/FTP/Jo-Francais/1997/F1997003.pdf#page=7,7,FOUGHALI HOUSSEINE,OpenAI Codex (P3 documentary correction),2026-12-10,CURRENT_REFERENCE_CORRECTED
+Q009,loi-90-11-art-27,Hiouel Mohamed,2026-12-11,CONFIRMED,La plage horaire du travail de nuit est donnée dans cet article. Revue assistée des références au texte original de 1990.,ORIGINAL_MATCH,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=5,490,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
+Q010,loi-90-11-art-32,Hiouel Mohamed,2026-12-11,CONFIRMED,La majoration figure en page imprimée 490. Le tableau transmis indiquait 491. Revue assistée des références au texte original de 1990. Confirmation après correction de la page.,PAGE_CORRECTED,Codex (revue documentaire),2026-11-25,https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=5,490,FOUGHALI HOUSSEINE,Codex — revue assistée pour FOUGHALI HOUSSEINE,2026-11-25,CONFIRMED
+Q011,loi-90-11-art-20,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q012,loi-90-11-art-26,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q013,loi-90-11-art-33,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q014,loi-90-11-art-41,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q015,loi-90-11-art-39,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q016,loi-90-11-art-13,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q017,loi-90-11-art-6,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q018,loi-90-11-art-14,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q019,loi-90-11-art-36,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,
+Q020,loi-90-11-art-25,Hiouel Mohamed,2026-12-11,CONFIRMED,,,,,,,FOUGHALI HOUSSEINE,,,

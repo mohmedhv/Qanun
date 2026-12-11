@@ -19,11 +19,13 @@
 
 ## Details
 - When the first paragraph ends with ":" (an intro such as "...les obligations suivantes :"), it is **repeated at the top of the following parts**, so a list item is never read without its intro.
-- **`text_for_embedding`** = `Loi n° 90-11, article N (TITRE ... > Chapitre ... > Section ...)` + the text. P4 embeds this field (the article number and its place in the law help the search), and shows `text` to the user and the LLM.
-- Result: **160 chunks for 158 articles** (articles 7 and 94 give 2 chunks each; longest chunk = 1391 characters). Checked by script: no paragraph is lost.
+- **`text_for_embedding`** = `<legal title>, article N (TITRE ... > Chapitre ... > Section ...)` + the text. P4 embeds this field (the article number and its place in the text help the search), and shows `text` to the user and the LLM.
+- Base result: **160 chunks for 158 original articles** (articles 7 and 94 give 2 chunks each; longest chunk = 1391 characters). Two supplemental provisions bring the current corpus to **162 chunks for 160 article records**. Checked by script: no paragraph is lost.
 
 ## How P4 uses it
-Table `chunks` in `data/db/qanun.db` (columns: chunk_id, article_id, part, n_parts, text, text_for_embedding, n_chars, source_url) and the same data in `data/interim/chunks.json`. Build with `python src/structuring/build_db.py` then `python src/structuring/chunks.py` (the second step needs the first).
+Table `chunks` in `data/db/qanun.db` stores each chunk's article ID, official URL, and printed page. The canonical rebuild also exports `data/processed/chunks.jsonl`, which P4 reads ahead of the preserved P2 snapshot in `data/interim/chunks.json`. Do not edit the P2 snapshot to add later-amended provisions. Run `python -m src.versions.rebuild_db` to rebuild the database and P4 chunk export from the source files.
+
+`data/interim/supplemental_articles.json` holds provisions absent from the original-law splitter output. It currently supplies Article 2 of Ordonnance 97-03 and the latest P3 version of Article 73-4. The rebuild loads P3 text/version metadata before these P1 article records, then creates all database and search chunks. It does not modify P3's version seed.
 
 ## Open points
 - **Versions (P3):** when an article has several versions, each version should be chunked with the same rule and keep `article_id` + a version id. To agree with P3 and P4.

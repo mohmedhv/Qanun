@@ -22,9 +22,9 @@ def test_bm25_identical_in_all_environments():
     assert BM25Index(docs).search('durée légale du travail')[0][0]['cite_id'] == 'a1'
 
 
-def test_full_corpus_has_20_distinct_verified_ids_pending():
+def test_full_corpus_has_20_ids_and_reference_signoffs_match_audit():
     docs=load_documents()
-    assert len(docs) == 160
+    assert len(docs) == 162
     with open('eval/p4/questions.csv', encoding='utf-8-sig') as f:
         questions=list(csv.DictReader(f))
     assert len(questions) >= 20
@@ -38,15 +38,22 @@ def test_full_corpus_has_20_distinct_verified_ids_pending():
     assert {q['expected_cite_id'] for q in questions} - base_ids <= {current_hours['expected_cite_id']}
     with open('eval/p4/P4_P3_signoff_status.csv', encoding='utf-8-sig') as f:
         reviews = {row['question_id']: row for row in csv.DictReader(f)}
+    with open('eval/p4/P4_P3_legal_references_20.csv', encoding='utf-8-sig') as f:
+        references = {row['question_id']: row for row in csv.DictReader(f)}
     assert set(reviews) == {q['question_id'] for q in questions}
+    assert set(references) == {q['question_id'] for q in questions}
     for q in questions:
         review = reviews[q['question_id']]
-        status = q['independent_second_check']
+        reference = references[q['question_id']]
+        status = reference['independent_review_status']
         assert review['independent_review_status'] == status
         assert review['expected_cite_id'] == q['expected_cite_id']
+        assert reference['expected_cite_id'] == q['expected_cite_id']
+        assert reference['independent_second_check'] == status
         assert status in {'PENDING', 'CONFIRMED', 'CORRECTION_REQUIRED'}
         if status != 'PENDING':
             assert review['independent_reviewer'] and review['independent_review_date']
+            assert reference['independent_reviewer'] and reference['independent_review_date']
 
 
 def test_rrf_duplicate_chunks_only_one_vote():

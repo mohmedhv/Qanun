@@ -234,9 +234,12 @@ class TestVersionsEtHierarchie(unittest.TestCase):
             rel_count = cur.execute("SELECT COUNT(*) FROM relations").fetchone()[0]
             self.assertGreaterEqual(rel_count, 20, "La table relations doit contenir les liens juridiques vérifiés.")
 
-            # Corpus articles de 1990 intact (158 articles)
-            art_count = cur.execute("SELECT COUNT(*) FROM articles").fetchone()[0]
-            self.assertEqual(art_count, 158, "La table articles doit conserver ses 158 articles originaux.")
+            # The 158 original articles remain, with Article 73-4 added separately.
+            original_count = cur.execute(
+                "SELECT COUNT(*) FROM articles WHERE text_id='loi-90-11' AND number != '73-4'"
+            ).fetchone()[0]
+            self.assertEqual(original_count, 158)
+            self.assertEqual(cur.execute("SELECT COUNT(*) FROM articles").fetchone()[0], 160)
         finally:
             con.close()
 

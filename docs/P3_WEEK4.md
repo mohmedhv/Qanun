@@ -2,7 +2,7 @@
 
 ## Corrections on 10 December
 
-Based on `main` at `a13ec2782c71631ad6b1b15ae0709d788074d223`. All five findings from 4 December were corrected in the P3 source of record. The 19 documentary checks now read VERIFIED. The independent human queues still show **0/19 wordings** and **0/20 references**. Human agreement is undefined for both.
+Based on `main` at `a13ec2782c71631ad6b1b15ae0709d788074d223`. All five findings from 4 December were corrected in the P3 source of record. The 19 documentary checks read VERIFIED. Hiouel Mohamed independently reviewed all 19 wordings and 20 references on 2026-12-11 and recorded agreement in the review ledgers. The frozen P4 question file remains unchanged; reference sign-off is recorded in its sidecar.
 
 | Article | Reproducible correction |
 |---|---|
@@ -20,7 +20,7 @@ Based on `main` at `a13ec2782c71631ad6b1b15ae0709d788074d223`. All five findings
 
 **Vocabulary.** Décret exécutif 15-59, art. 2 explicitly pairs “salaire national minimum garanti” and “SNMG”. The Concept node stores the official page and `vocabulary_validated`. Five individual mention edges retain their lexical status. The graph has 263 nodes and 345 edges. [JO 8/2015, p. 11](https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf#page=11)
 
-**Second reader.** Ask Maram (P5), subject to her confirmation that she did not write the items. For wordings, compare the version IDs and official pages in [the 19-row ledger](../data/week4/wording_review.csv). Record actual name, date, agreement and any discrepancy in the independent columns. For references, review Q001–Q020 in [the existing human review sheet](../eval/p4/week3_completion/independent_review_30.csv), checking each against [the 20 legal references](../eval/p4/P4_P3_legal_references_20.csv). Record the decision, actual name and date, checked citation, page and source. The five earlier assisted checks and Mohamed’s ten separate IQ questions do not count toward these totals. Report each agreement rate as agreements divided by reviewed items, alongside coverage.
+**Second reader.** Hiouel Mohamed reviewed the version IDs and official pages in [the 19-row wording ledger](../data/week4/wording_review.csv) and Q001–Q020 in [the P4 legal-reference ledger](../eval/p4/P4_P3_legal_references_20.csv). The reviewer name, date, agreement and status are recorded in the independent columns and [the sign-off sidecar](../eval/p4/P4_P3_signoff_status.csv). The five earlier assisted checks and Mohamed’s ten separate IQ questions remain separate from these reviews.
 
 **Validation.** The untouched base had 170 passing and eight failing tests. The corrected checkout passed all 184 offline tests. The version validator passed. The article validator found zero errors or warnings in 158 articles. A clean rebuild matched the distributed DB for texts, versions, relations and all 79 amendment-verification rows. Both SQLite integrity and foreign-key checks passed. The Q008 search contract test also incorporates the P4 branch’s existing check that returned version IDs resolve to the correct article in SQLite.
 
