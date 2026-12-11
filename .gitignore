@@ -29,3 +29,6 @@ Thumbs.db
 
 # Generated temporal embedding caches
 data/processed/e5_temporal_*.npz
+
+# Backup files
+*.bak
