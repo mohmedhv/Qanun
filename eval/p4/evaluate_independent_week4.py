@@ -6,6 +6,7 @@ import subprocess
 from datetime import date
 from pathlib import Path
 from statistics import mean
+from eval.independent.validate_questions import file_hash
 
 os.environ["JURIDEAZOR_SEARCH_METHOD"] = "hybrid"
 
@@ -90,7 +91,7 @@ def score_retrieval(expected, ranked_ids):
 def main():
     check_frozen()
 
-    frozen_hash = sha256(QUESTIONS)
+    frozen_hash = file_hash(QUESTIONS)
 
     with QUESTIONS.open(encoding="utf-8-sig", newline="") as f:
         questions = list(csv.DictReader(f))
@@ -222,6 +223,8 @@ def main():
     summary = {
         "dataset": str(QUESTIONS),
         "dataset_sha256": frozen_hash,
+        "dataset_raw_sha256": sha256(QUESTIONS),
+        "dataset_hash_definition": "SHA-256 with CRLF normalized to LF",
         "freeze_commit": git(
             "log", "-1", "--format=%H",
             "--", "eval/independent/FROZEN.txt"
@@ -294,7 +297,7 @@ def main():
         }
 
     assert len(rows) == 20
-    assert sha256(QUESTIONS) == frozen_hash
+    assert file_hash(QUESTIONS) == frozen_hash
     check_frozen()
 
     with OUTPUT.open("w", encoding="utf-8-sig", newline="") as f:

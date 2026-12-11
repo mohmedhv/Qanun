@@ -1,6 +1,6 @@
 {
   "dataset": "eval\\independent\\questions.csv",
-  "dataset_sha256": "70f72e513df2b21d654e28ce64093673da48c151210967fbc3f0a2e2074bcf55",
+  "dataset_sha256": "88e97d9f8664d3de0c20e772453af9812c62d01565466162c8272a250fa6d278",
   "freeze_commit": "a13ec2782c71631ad6b1b15ae0709d788074d223",
   "evaluation_commit": "ea35473018ed7b66d0be81cd2cf6c25c482450ca",
   "evaluation_date": "2026-12-11",
@@ -47,5 +47,8 @@
       "answerable_abstentions": 3,
       "graph_only_results": 52
     }
-  }
+  },
+  "dataset_raw_sha256": "70f72e513df2b21d654e28ce64093673da48c151210967fbc3f0a2e2074bcf55",
+  "dataset_hash_definition": "SHA-256 with CRLF normalized to LF",
+  "metadata_correction": "Hash convention corrected; evaluation metrics unchanged."
 }
