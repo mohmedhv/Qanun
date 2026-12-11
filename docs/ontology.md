@@ -51,8 +51,10 @@ It also exports explicit `version_id`, `article_id`, `content`, validity and
 repeal fields. A small seeded lexical vocabulary currently recognizes the
 documented “salaire national minimum garanti” / “SNMG” wording as `concept:snmg`.
 Matching Article and Version nodes point to that Concept with `mentions` edges
-marked `lexical_match_unreviewed`. This is a starter extraction, not a complete
-legal-topic taxonomy; a human should review the seed and add other concepts.
+marked `lexical_match_unreviewed`. The Concept now has status `vocabulary_validated`. Article 2 of Décret exécutif
+15-59 explicitly pairs the full term with its acronym. This validates the
+two vocabulary forms. Each individual mention retains its lexical-match status.
+[JO 8/2015, p. 11](https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf#page=11)
 The independent six-edge sample is recorded in `data/week3/graph_edge_review.csv`.
 
 ## Evidence rules

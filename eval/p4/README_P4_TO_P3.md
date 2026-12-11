@@ -1,3 +1,5 @@
+**Mise à jour du 10 décembre 2026.** Q008, question non datée, vise désormais l’article 2 de l’ordonnance 97-03 (JO 3/1997, p. 7). L’article 22 de 1990 reste la référence historique dans `reference_audit_1990.csv`. La grille de seconde lecture est `week3_completion/independent_review_30.csv`, lignes Q001–Q020. Les résultats historiques ci-dessous décrivent le lot initial.
+
 > État actuel: les cinq contre-lectures demandées sont renseignées par Codex en assistance de FOUGHALI HOUSSEINE. Quatre références sont confirmées au texte original, Q008 nécessite une correction. Les quinze autres questions restent hors de cette revue de cinq références. L’ancienne colonne supplémentaire human_confirmation_status a été retirée. Le protocole reçu et ses états historiques sont conservés ci-dessous.
 
 # P4 → P3 | Questions, références et sign-off (25 novembre 2026)

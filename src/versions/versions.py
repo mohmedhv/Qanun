@@ -14,25 +14,11 @@ from datetime import date as calendar_date
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
+from .hierarchy import LEGAL_HIERARCHY
+
 # Chemin par défaut vers la base de données SQLite
 DEFAULT_DB_PATH = Path(__file__).resolve().parents[2] / "data" / "db" / "qanun.db"
 
-# Pyramide des normes algériennes (selon Cahier des charges Projet 1 Jurideazor, page 2)
-# Plus le chiffre est petit, plus le rang hiérarchique est élevé (1 = rang suprême).
-LEGAL_HIERARCHY: Dict[str, int] = {
-    "constitution": 1,
-    "loi": 2,
-    "ordonnance": 2,            # Même force juridique que la loi en droit algérien
-    "decret_legislatif": 3,     # Textes législatifs d'exception (1992-1996), assimilés décrets/lois
-    "decret_presidentiel": 3,
-    "decret_executif": 3,
-    "decret": 3,
-    "arrete_interministeriel": 4,
-    "arrete_ministeriel": 4,
-    "arrete": 4,
-    "circulaire": 5,            # Consigne interne sans valeur législative
-    "instruction": 5,
-}
 
 
 def _get_connection(db_path: Optional[Union[str, Path]] = None) -> sqlite3.Connection:
@@ -222,8 +208,8 @@ def rank_conflict(
     Applique la règle de droit « Lex superior derogat legi inferiori » selon la hiérarchie
     définie dans le cahier des charges officiel du module RCR (Page 2) :
     1. Constitution
-    2. Loi et Ordonnance (force juridique équivalente)
-    3. Décret (présidentiel, exécutif, législatif)
+    2. Loi, ordonnance et décret législatif de transition
+    3. Décret présidentiel ou exécutif
     4. Arrêté
     5. Circulaire / Instruction
 
@@ -280,8 +266,12 @@ def rank_conflict(
             prevailing = None
             winner = "equal"
             rule = "same_rank"
+            dates = dict(con.execute("SELECT text_id, date_signed FROM texts WHERE text_id IN (?, ?)",
+                                     (id_a, id_b))) if con is not None else {}
+            labels = [f"{tid} (signé le {dates[tid]})" if dates.get(tid) else tid
+                      for tid in (id_a, id_b)]
             explanation = (
-                f"Les textes '{id_a}' et '{id_b}' ont le même rang hiérarchique ({rank_a}). "
+                f"Les textes {labels[0]} et {labels[1]} ont le même rang hiérarchique ({rank_a}). "
                 "Le cahier des charges ne départage pas ces textes. Les deux références sont à examiner."
             )
 

@@ -29,7 +29,13 @@ def test_full_corpus_has_20_distinct_verified_ids_pending():
         questions=list(csv.DictReader(f))
     assert len(questions) >= 20
     assert len([q for q in questions if q['split']=='test']) >= 10
-    assert all(q['expected_cite_id'] in {d['cite_id'] for d in docs} for q in questions)
+    # The P2 chunk set covers Law 90-11. Q008 asks for the current rule in
+    # a separate ordonnance. Keep its official gold even outside this index.
+    base_ids = {d['cite_id'] for d in docs}
+    current_hours = next(q for q in questions if q['question_id'] == 'Q008')
+    assert current_hours['expected_cite_id'] == 'ordonnance-97-03-art-2'
+    assert current_hours['source_url'].endswith('/1997/F1997003.pdf#page=7')
+    assert {q['expected_cite_id'] for q in questions} - base_ids <= {current_hours['expected_cite_id']}
     with open('eval/p4/P4_P3_signoff_status.csv', encoding='utf-8-sig') as f:
         reviews = {row['question_id']: row for row in csv.DictReader(f)}
     assert set(reviews) == {q['question_id'] for q in questions}
@@ -102,9 +108,33 @@ def test_search_handoff_contract(monkeypatch):
     monkeypatch.setenv('JURIDEAZOR_SEARCH_METHOD','bm25')
     result=svc.search('Quelle est la durée légale hebdomadaire du travail ?', k=5)
     assert result
-    assert {'cite_id','score','number','text','source_url','version_id','valid_from','valid_to','version_verified','method'} <= result[0].keys()
-    assert result[0]['version_id'] is None
-    assert result[0]['version_verified'] is False
+
+    required = {
+        "cite_id", "score", "number", "text",
+        "source_url", "version_id", "valid_from",
+        "valid_to", "version_verified", "method"
+    }
+
+    for item in result:
+        assert required <= item.keys()
+        assert item["version_verified"] is False
+
+        if item["version_id"] is None:
+            assert item["version_status"] == "provisional_p2"
+        else:
+            with sqlite3.connect("data/db/qanun.db") as con:
+                row = con.execute(
+                    """
+                    SELECT article_number, article_id
+                    FROM versions
+                    WHERE version_id = ?
+                    """,
+                    (item["version_id"],)
+                ).fetchone()
+
+            assert row is not None
+            assert row[0] == item["number"]
+            assert row[1] == item["article_id"]
 
 
 def test_semantic_cache_detects_text_change_without_download(tmp_path):
