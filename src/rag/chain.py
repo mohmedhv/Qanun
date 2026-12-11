@@ -46,7 +46,7 @@ SINCE_RE = re.compile(r"\bdepuis\s+(?:le\s+)?((?:19|20)\d\d(?:-\d\d-\d\d)?)\b", 
 LOWER_NORM_RE = re.compile(r"d[ée]cret|arr[êe]t[ée]|circulaire|instruction", re.IGNORECASE)
 LOWER_RELATIONS = ("applies",)  # lower-ranked text -> article edges in the graph
 # Text type named in the question -> graph node types to check. A generic "décret" leaves out
-# décrets législatifs: their rank is under review (P3 ranks them 3, they had legislative force).
+# décrets législatifs: the corpus instruments 94-03 and 94-09 have legislative rank (see P3 hierarchy).
 NAMED_TYPES = [(re.compile(r"d[ée]cret[s]? ex[ée]cutif", re.I), {"decret-executif", "decret_executif"}),
                (re.compile(r"d[ée]cret[s]? l[ée]gislatif", re.I), {"decret-legislatif", "decret_legislatif"}),
                (re.compile(r"d[ée]cret[s]? pr[ée]sidentiel", re.I), {"decret-presidentiel", "decret_presidentiel"}),

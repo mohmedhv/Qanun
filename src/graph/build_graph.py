@@ -94,6 +94,8 @@ EXTERNAL = re.compile(r"^\W{0,3}(?:de|du|des)\s+(?:la\s+loi|l[’']ordonnance|l[
 CONCEPT_LEXICON = {
     "snmg": {
         "label": "Salaire national minimum garanti",
+        # Décret exécutif 15-59, art. 2, JO 8/2015, p. 11 pairs the two forms.
+        "vocabulary_source": "https://www.joradp.dz/FTP/jo-francais/2015/F2015008.pdf#page=11",
         "patterns": (re.compile(r"\bsalaire\s+national\s+minimum\s+garanti\b"), re.compile(r"\bsnmg\b")),
     },
 }
@@ -260,7 +262,8 @@ def build_graph(db_path=DB_PATH, evolution_path=EVOLUTION_PATH, report=None) -> 
             spec = CONCEPT_LEXICON[concept_id]
             concept_node = f"concept:{concept_id}"
             g.add_node(concept_node, entity="Concept", concept_id=concept_id, label=spec["label"],
-                       type="lexical_candidate", status="lexical_match_unreviewed", origin="seed vocabulary")
+                       type="lexical_concept", status="vocabulary_validated",
+                       source_url=spec["vocabulary_source"], origin="seed vocabulary")
             g.add_edge(node, concept_node, relation="mentions", source_url=attrs.get("source_url"),
                        status="lexical_match_unreviewed", origin=f"{attrs['entity'].lower()} content")
     apply_review(g)

@@ -30,12 +30,12 @@ def init_db(db_path: str | Path | None = None) -> Path:
             connection.execute("ALTER TABLE texts ADD COLUMN pdf_path TEXT")
         connection.execute(
             "UPDATE texts SET rank_level = CASE "
-            "WHEN lower(type) IN ('loi', 'ordonnance', 'law', 'ordinance') THEN 2 "
+            "WHEN lower(type) IN ('loi', 'ordonnance', 'law', 'ordinance', 'decret_legislatif', 'decret-legislatif') THEN 2 "
             "WHEN lower(type) LIKE 'decret%' OR lower(type) = 'decree' THEN 3 "
             "WHEN lower(type) IN ('arrete', 'order') THEN 4 "
             "WHEN lower(type) = 'circulaire' THEN 5 "
             "WHEN lower(type) = 'constitution' THEN 1 ELSE rank_level END "
-            "WHERE rank_level IS NULL OR lower(type) IN ('loi', 'ordonnance', 'law', 'ordinance')"
+            "WHERE rank_level IS NULL OR lower(type) IN ('loi', 'ordonnance', 'law', 'ordinance', 'decret_legislatif', 'decret-legislatif')"
         )
     return destination
 

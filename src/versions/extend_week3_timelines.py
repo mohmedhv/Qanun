@@ -139,7 +139,11 @@ def run():
 
     def original(number):
         row = articles[number]
-        return row["content"].strip()
+        content = row["content"].strip()
+        if number == "152":
+            # JO 17/1990, printed p. 500. Keep the P2 input intact.
+            content = replace_once(content, "accords collectif,", "accords collectifs,", "art. 152")
+        return content
 
     def operation(text_id, number):
         rows = [r for r in amendments if r["modifying_text_id"] == text_id and r["target_article"] == number]
@@ -184,11 +188,15 @@ def run():
 
     # Four 1996 modifications now have complete consolidated text in the timeline.
     op96 = {n: operation("ordonnance-96-21", n) for n in ("13", "31", "54", "97")}
+    # JO 43/1996, art. 8, p. 7. The earlier art. 54 keeps its original possessive.
+    family_leave = replace_once(op96["54"]["new_content"].strip(),
+                                "de l’un des descendants du travailleur", "de l’un de ses descendants",
+                                "art. 54 family leave")
     content96 = {
         "13": original("13") + "\n" + op96["13"]["new_content"].strip(),
         "31": original("31") + "\n" + op96["31"]["new_content"].strip().replace(
             "Dans ces cas, les représentants", "\nDans ces cas, les représentants"),
-        "54": "\n".join(split_paragraphs(original("54"))[:3] + [op96["54"]["new_content"].strip()] + split_paragraphs(original("54"))[4:]),
+        "54": "\n".join(split_paragraphs(original("54"))[:3] + [family_leave] + split_paragraphs(original("54"))[4:]),
         "97": original("97") + "\n" + op96["97"]["new_content"].strip(),
     }
     page96 = {"13": 7, "31": 7, "54": 7, "97": 8}
@@ -199,13 +207,13 @@ def run():
         from_url = source_for("ordonnance-96-21", number, page96[number])
         additions.extend([
             version(next_id, number, 1, content0, "1990-04-27", "1996-07-11", "replaced",
-                    "loi-90-11", articles[number]["source_url"] + "#page=" + {"13": "3", "31": "5", "54": "6", "97": "9"}[number]),
+                    "loi-90-11", articles[number]["source_url"] + "#page=" + {"13": "3", "31": "5", "54": "6", "97": "10"}[number]),
             version(next_id + 1, number, 2, content1, "1996-07-12", None, "in_force",
                     "ordonnance-96-21", from_url, "verifie_jo_officiel"),
         ])
         evidence.extend([
-            {"version_id": next_id, "article_number": number, "content_source_url": articles[number]["source_url"] + "#page=" + {"13": "3", "31": "5", "54": "6", "97": "9"}[number],
-             "content_printed_page": {"13": 489, "31": 491, "54": 492, "97": 495}[number],
+            {"version_id": next_id, "article_number": number, "content_source_url": articles[number]["source_url"] + "#page=" + {"13": "3", "31": "5", "54": "6", "97": "10"}[number],
+             "content_printed_page": {"13": "489-490", "31": 491, "54": 492, "97": 496}[number],
              "review_date": "2026-11-27", "reviewer": "Codex documentary reconstruction",
              "method": "Baseline text retained from the project article database and attributed to the official JO page; no independent second-person sign-off."},
             {"version_id": next_id + 1, "article_number": number, "modifying_text_id": "ordonnance-96-21",
@@ -243,7 +251,7 @@ def run():
             evidence.append({"version_id": next_id, "article_number": number,
                              "modifying_text_id": "ordonnance-96-21",
                              "content_source_url": source_for("ordonnance-96-21", number, 8),
-                             "content_printed_page": 8, "review_date": "2026-11-27",
+                             "content_printed_page": "8-9" if number == "146 bis" else 8, "review_date": "2026-11-27",
                              "reviewer": "Codex documentary reconstruction; independent human review pending",
                              "method": "Complete insertion text from the 1996 amendment is preserved as the baseline for the 2017 amendment.",
                              "independent_review_status": "pending"})
@@ -306,7 +314,7 @@ def run():
     write_json(EVIDENCE, evidence)
     REVIEW.parent.mkdir(parents=True, exist_ok=True)
     with REVIEW.open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(reviews[0]))
+        writer = csv.DictWriter(handle, fieldnames=list(reviews[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(reviews)
     print(f"Added {len(additions)} version rows; full wording reviews recorded: {len(reviews)}")

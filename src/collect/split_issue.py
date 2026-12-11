@@ -28,6 +28,7 @@ MONTHS = {
 }
 PREFIXES = {
     "loi": ("loi", 2, "loi"), "ordonnance": ("ordonnance", 2, "ordonnance"),
+    "decret legislatif": ("decret_legislatif", 2, "decret-legislatif"),
     "decret presidentiel": ("decret", 3, "decret-presidentiel"),
     "decret executif": ("decret", 3, "decret-executif"),
     "arrete": ("arrete", 4, "arrete"), "circulaire": ("circulaire", 5, "circulaire"),
