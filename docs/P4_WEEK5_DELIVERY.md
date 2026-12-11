@@ -1,8 +1,8 @@
 # Qanun — P4 Week 5 delivery checkpoint
 
-**Contributor:** Assia Dib (P4)  
-**Date:** 2026-12-11  
-**Branch:** `p4-week5`  
+**Contributor:** Assia Dib (P4)
+**Date:** 2026-12-11
+**Branch:** `p4-week5`
 **Status:** P4 implementation checkpoint validated on the contributor's Windows environment; cross-team integration and answer-level validation remain open.
 
 ## Delivered components
