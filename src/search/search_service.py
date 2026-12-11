@@ -233,6 +233,23 @@ def _dedupe(ranked, k):
     return result
 
 
+def _article_signals(ranked):
+    # Keep the best-ranked chunk per article.
+    # Missing signals are represented by None, not zero.
+    signals = {}
+
+    for doc, score in ranked or []:
+        cid = doc["cite_id"]
+
+        if cid not in signals:
+            signals[cid] = {
+                "rank": len(signals) + 1,
+                "score": float(score),
+            }
+
+    return signals
+
+
 def search(question: str, date=None, k: int = 5):
     """Search Law 90-11 and return article citations with P3 version metadata.
 
@@ -263,12 +280,21 @@ def search(question: str, date=None, k: int = 5):
     else:
         ranked = reciprocal_rank_fusion(rank_b, rank_e, k=len(docs))
 
+    bm25_signals = _article_signals(rank_b)
+    semantic_signals = _article_signals(rank_e)
+
     results = []
     for doc, score in _dedupe(ranked, k):
+        bm25_signal = bm25_signals.get(doc["cite_id"], {})
+        semantic_signal = semantic_signals.get(doc["cite_id"], {})
         results.append({
             'cite_id': doc['cite_id'], 'article_id': doc['article_id'],
             'number': doc['number'], 'text_id': doc['text_id'],
             'chunk_id': doc['chunk_id'], 'score': float(score), 'text': doc['text'],
+            'bm25_score': bm25_signal.get('score'),
+            'bm25_rank': bm25_signal.get('rank'),
+            'semantic_score': semantic_signal.get('score'),
+            'semantic_rank': semantic_signal.get('rank'),
             'source_url': doc.get('source_url'), 'version_id': doc.get('version_id'),
             'valid_from': doc.get('valid_from'), 'valid_to': doc.get('valid_to'),
             'version_status': doc.get('version_status', 'provisional_p2'),
