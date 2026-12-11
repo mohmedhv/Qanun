@@ -30,6 +30,13 @@ def hybrid_graph_rank(
     if not isinstance(k, int) or isinstance(k, bool) or k < 1:
         raise ValueError("k must be a positive integer")
 
+    hybrid_results = list(hybrid_results)
+
+    original_seed_ids = {
+        result_node_id(result)
+        for result in hybrid_results
+    }
+
     ranked = []
     seen = set()
 
@@ -50,6 +57,14 @@ def hybrid_graph_rank(
             node_id = result_node_id(candidate)
 
             if not node_id or node_id in seen:
+                continue
+
+            # A graph-only node must never suppress
+            # an original article containing legal text.
+            if (
+                candidate.get("graph_expanded")
+                and node_id in original_seed_ids
+            ):
                 continue
 
             seen.add(node_id)
