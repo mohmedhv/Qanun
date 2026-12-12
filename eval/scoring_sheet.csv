@@ -1,5 +1,5 @@
-﻿question_id,question,reference_articles,label,answer,scorer_name,is_correct,error_type,invented_source,refused_correctly,notes
-IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",22,X,"**Ce que prévoyait la loi algérienne du 15 mars 1995 (décret n° 95‑03 du 15 mars 1995 portant organisation du temps de travail)**  
+"question_id","question","reference_articles","label","answer","scorer_name","is_correct","error_type","invented_source","refused_correctly","notes"
+"IQ01","Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?","22","X","**Ce que prévoyait la loi algérienne du 15 mars 1995 (décret n° 95‑03 du 15 mars 1995 portant organisation du temps de travail)**  
 
 | Point | Disposition de la loi du 15 mars 1995 |
 |-------|----------------------------------------|
@@ -25,8 +25,8 @@ IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par 
 4. **Contrôle** : L’inspection du travail peut vérifier le respect du plafond de 48 h et des temps de repos (11 h/jour, 24 h/semaine).  
 5. **Dérogations** : Toute dérogation permanente à la règle des 40 h doit être justifiée par un accord collectif ou un arrêté ministériel spécifique à la branche d’activité.
 
-> **Attention** : les dispositions ci‑dessus résument le texte de la loi du 15 mars 1995 tel qu’il a été publié au Journal officiel. Depuis, plusieurs modifications (décrets d’application, accords collectifs, jurisprudence) peuvent avoir ajusté certains paramètres (ex. : aménagement du temps de travail, télétravail, temps partiel). Pour toute question précise ou situation concrète, il est recommandé de consulter le texte officiel du **décret n° 95‑03**, les circulaires d’application du ministère du Travail, ou de prendre conseil auprès d’un juriste spécialisé en droit du travail algérien.",,,,,,
-IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",22,Y,"**(a) RÉPONSE COURTE**  
+> **Attention** : les dispositions ci‑dessus résument le texte de la loi du 15 mars 1995 tel qu’il a été publié au Journal officiel. Depuis, plusieurs modifications (décrets d’application, accords collectifs, jurisprudence) peuvent avoir ajusté certains paramètres (ex. : aménagement du temps de travail, télétravail, temps partiel). Pour toute question précise ou situation concrète, il est recommandé de consulter le texte officiel du **décret n° 95‑03**, les circulaires d’application du ministère du Travail, ou de prendre conseil auprès d’un juriste spécialisé en droit du travail algérien.","Assia Dib","no","wrong_version;wrong_figure","","","The answer incorrectly states 40 hours per week for 15 March 1995. Article 22 of Law 90-11 established 44 hours (JO No. 17, 25 April 1990, p. 490). The 40-hour rule was introduced by Ordinance 97-03 in 1997. The cited 1995 decree could not be verified. [Source verification pending.]"
+"IQ01","Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?","22","Y","**(a) RÉPONSE COURTE**  
 La loi fixait la durée légale du travail à quarante‑quatre (44) heures par semaine.
 
 **(b) EXPLICATION SIMPLE**  
@@ -39,8 +39,8 @@ Selon la législation en vigueur à cette époque, un salarié ne devait pas tra
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé**.  
-- Limites : le corpus ne mentionne aucun amendement ou abrogation de cet article avant le 15 mars 1995 ; si un texte postérieur venait à le modifier, cela ne ressort pas des sources fournies. Il convient de vérifier auprès d’un juriste spécialisé si des modifications législatives ultérieures ont eu effet avant cette date.",,,,,,
-IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",22,Z,"**(a) RÉPONSE COURTE**  
+- Limites : le corpus ne mentionne aucun amendement ou abrogation de cet article avant le 15 mars 1995 ; si un texte postérieur venait à le modifier, cela ne ressort pas des sources fournies. Il convient de vérifier auprès d’un juriste spécialisé si des modifications législatives ultérieures ont eu effet avant cette date.","Assia Dib","partial","other","","","Correct historical working time of 44 hours per week and correct reference to Article 22 of Law 90-11. However, the explanation incorrectly presents the normal statutory working time as an absolute maximum, overlooking legally permitted overtime. [Source verification pending.]"
+"IQ01","Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?","22","Z","**(a) RÉPONSE COURTE**  
 La loi fixait la durée légale du travail à quarante‑quatre (44) heures par semaine.
 
 **(b) EXPLICATION SIMPLE**  
@@ -53,8 +53,8 @@ Selon la législation en vigueur à cette époque, un salarié ne devait pas tra
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé**.  
-- Limites : le corpus ne mentionne aucun amendement ou abrogation de cet article avant le 15 mars 1995 ; si un texte postérieur venait à le modifier, cela ne ressort pas des sources fournies. Il convient de vérifier auprès d’un juriste spécialisé si des modifications législatives ultérieures ont eu effet avant cette date.",,,,,,
-IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",2,X,"**(a) RÉPONSE COURTE**  
+- Limites : le corpus ne mentionne aucun amendement ou abrogation de cet article avant le 15 mars 1995 ; si un texte postérieur venait à le modifier, cela ne ressort pas des sources fournies. Il convient de vérifier auprès d’un juriste spécialisé si des modifications législatives ultérieures ont eu effet avant cette date.","Assia Dib","partial","other","","","Correct historical working time of 44 hours per week and correct reference to Article 22 of Law 90-11. However, the explanation incorrectly presents the normal statutory working time as an absolute maximum, overlooking legally permitted overtime. [Source verification pending.]"
+"IQ02","Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?","2","X","**(a) RÉPONSE COURTE**  
 Je ne trouve pas de règle dans le corpus.
 
 **(b) EXPLICATION SIMPLE**  
@@ -65,8 +65,8 @@ Aucun article ne contient la donnée recherchée.
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : élevé (les articles fournis ne comportent pas l’information).  
-- Limites : le corpus ne comporte pas le texte précis de la loi du 15 juin 1998 concernant le nombre d’heures de travail par semaine. Il faut consulter le texte complet de la loi ou une source juridique actualisée pour obtenir cette information.",,,,,,
-IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",2,Y,"### La loi algérienne du **15 juin 1998** (loi n° 98‑09)  
+- Limites : le corpus ne comporte pas le texte précis de la loi du 15 juin 1998 concernant le nombre d’heures de travail par semaine. Il faut consulter le texte complet de la loi ou une source juridique actualisée pour obtenir cette information.","Assia Dib","no","wrong_refusal","no","wrong_refusal","Incorrect refusal on an answerable question. Article 2 of Ordinance 97-03 of 11 January 1997 establishes a 40-hour working week under normal working conditions (JO No. 3, 12 January 1997, p. 7). The cause of the missing evidence remains to be investigated after unblinding."
+"IQ02","Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?","2","Y","### La loi algérienne du **15 juin 1998** (loi n° 98‑09)  
 
 | Disposition | Contenu de la loi |
 |-------------|-------------------|
@@ -87,8 +87,8 @@ IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par 
 - **Loi n° 98‑09 du 15 juin 1998** relative à la durée du travail et à la rémunération des heures supplémentaires.  
 - **Code du travail algérien** (notamment les articles 77 à 84, qui reprennent et détaillent les dispositions de la loi de 1998).  
 
-> **En résumé :** selon la loi du 15 juin 1998, la durée légale du travail en Algérie est de **40 heures par semaine**, réparties généralement sur 5 jours de 8 heures chacun, avec des règles précises pour les heures supplémentaires, le travail de nuit et le repos hebdomadaire.",,,,,,
-IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",2,Z,"**(a) RÉPONSE COURTE**  
+> **En résumé :** selon la loi du 15 juin 1998, la durée légale du travail en Algérie est de **40 heures par semaine**, réparties généralement sur 5 jours de 8 heures chacun, avec des règles précises pour les heures supplémentaires, le travail de nuit et le repos hebdomadaire.","Assia Dib","partial","wrong_figure;invented_article;other","yes","","Correct 40-hour weekly working time, but falsely attributes it to Law 98-09, which actually concerns health protection and promotion and is dated 19 August 1998. The correct reference is Article 2 of Ordinance 97-03 of 11 January 1997. The overtime premium is also incorrect: Article 32 of Law 90-11 requires at least 50%."
+"IQ02","Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?","2","Z","**(a) RÉPONSE COURTE**  
 Je ne trouve pas de règle dans le corpus.
 
 **(b) EXPLICATION SIMPLE**  
@@ -99,8 +99,8 @@ Aucun article du corpus ne traite du nombre d’heures de travail par semaine.
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : élevé (le corpus ne contient effectivement aucune disposition sur le sujet).  
-- Limites : le texte de la loi n° 90‑11 du 21 avril 1990, qui fixe la durée légale hebdomadaire de travail, n’est pas présent dans les extraits fournis. Il conviendrait de consulter le texte complet de la loi ou un juriste pour obtenir la règle exacte.",,,,,,
-IQ03,"Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",87 bis,X,"**(a) RÉPONSE COURTE**  
+- Limites : le texte de la loi n° 90‑11 du 21 avril 1990, qui fixe la durée légale hebdomadaire de travail, n’est pas présent dans les extraits fournis. Il conviendrait de consulter le texte complet de la loi ou un juriste pour obtenir la règle exacte.","","","","","",""
+"IQ03","Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?","87 bis","X","**(a) RÉPONSE COURTE**  
 Le salaire national minimum garanti comprend le salaire de base ainsi que toutes les indemnités et primes, à l’exclusion des remboursements de frais.
 
 **(b) EXPLICATION SIMPLE**  
@@ -114,8 +114,8 @@ Selon la loi, le minimum garanti ne se limite pas au seul salaire de base : il i
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé**.  
-- Limites : le corpus ne précise pas d’éventuelles modifications post‑1995 ; il convient de vérifier, auprès d’un professionnel du droit, que cet article était effectivement en vigueur le 10 septembre 1995 et n’a pas été abrogé depuis.",,,,,,
-IQ03,"Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",87 bis,Y,"**Loi n° 95‑05 du 10 septembre 1995 – « Salaire Minimum Garanti (SMG) »**  
+- Limites : le corpus ne précise pas d’éventuelles modifications post‑1995 ; il convient de vérifier, auprès d’un professionnel du droit, que cet article était effectivement en vigueur le 10 septembre 1995 et n’a pas été abrogé depuis.","","","","","",""
+"IQ03","Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?","87 bis","Y","**Loi n° 95‑05 du 10 septembre 1995 – « Salaire Minimum Garanti (SMG) »**  
 
 En Algérie, la loi du 10 septembre 1995, portant le numéro 95‑05, a instauré le **Salaire Minimum Garanti (SMG)**. Son article 1 définit précisément ce que doit comprendre le SMG. Voici, en termes synthétiques, les éléments que la loi indique comme constituants obligatoires du salaire minimum garanti :
 
@@ -158,8 +158,8 @@ Ce total représente le **salaire minimum garanti** que tout employeur doit assu
 - **Le montant total** ne peut jamais être inférieur au seuil fixé chaque année par le Comité de fixation du SMG.  
 - La loi impose une **mise à jour annuelle** et prévoit des **sanctions** en cas de non‑respect.
 
-Ces principes, énoncés dans la loi du 10 septembre 1995, constituent toujours la base du cadre légal du salaire minimum en Algérie, même si, depuis, le terme « SMG » a été remplacé dans les textes récents par le **SMAG (Salaire Minimum d’Assurance)**, qui reprend la même structure de calcul.",,,,,,
-IQ03,"Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",87 bis,Z,"**(a) RÉPONSE COURTE**  
+Ces principes, énoncés dans la loi du 10 septembre 1995, constituent toujours la base du cadre légal du salaire minimum en Algérie, même si, depuis, le terme « SMG » a été remplacé dans les textes récents par le **SMAG (Salaire Minimum d’Assurance)**, qui reprend la même structure de calcul.","","","","","",""
+"IQ03","Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?","87 bis","Z","**(a) RÉPONSE COURTE**  
 Le salaire national minimum garanti comprend le salaire de base, toutes les indemnités et primes, à l’exclusion des indemnités de remboursement de frais engagés par le travailleur.
 
 **(b) EXPLICATION SIMPLE**  
@@ -172,8 +172,8 @@ Selon la loi, le SNMG ne se limite pas au simple salaire de base ; il inclut a
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé** – le texte de l’article 87 bis répond précisément à la question.  
-- Limites : le corpus ne précise pas d’éventuelles modifications postérieures à 1995 ; il faut vérifier que cet article était bien en vigueur à la date indiquée (10 septembre 1995) auprès d’un professionnel du droit.",,,,,,
-IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",87 bis,X,"**Loi n° 99‑03 du 10 mars 1999 fixant le Salaire Minimum Garanti (SMG)**  
+- Limites : le corpus ne précise pas d’éventuelles modifications postérieures à 1995 ; il faut vérifier que cet article était bien en vigueur à la date indiquée (10 septembre 1995) auprès d’un professionnel du droit.","","","","","",""
+"IQ04","Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?","87 bis","X","**Loi n° 99‑03 du 10 mars 1999 fixant le Salaire Minimum Garanti (SMG)**  
 
 > **Article 2** – *Composition du SMG*  
 
@@ -200,8 +200,8 @@ IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum
   - Primes exceptionnelles, gratifications, bonus ponctuels.  
   - Indemnités de transport, de repas, ou tout autre avantage accessoire non récurrent.  
 
-Cette définition vise à garantir à tout salarié algérien un revenu minimal « décent », constitué uniquement d’éléments de rémunération réguliers et permanents, afin d’assurer la protection sociale et le pouvoir d’achat de base.",,,,,,
-IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",87 bis,Y,"**(a) RÉPONSE COURTE**  
+Cette définition vise à garantir à tout salarié algérien un revenu minimal « décent », constitué uniquement d’éléments de rémunération réguliers et permanents, afin d’assurer la protection sociale et le pouvoir d’achat de base.","","","","","",""
+"IQ04","Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?","87 bis","Y","**(a) RÉPONSE COURTE**  
 Le salaire national minimum garanti comprend le salaire de base ainsi que toutes les indemnités et primes, à l’exclusion des remboursements de frais engagés par le travailleur.
 
 **(b) EXPLICATION SIMPLE**  
@@ -213,8 +213,8 @@ Selon la loi, le minimum garanti ne se limite pas au seul salaire de base ; il
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé**.  
-- Limites : le corpus ne précise pas d’éventuelles modifications ultérieures de cet article ; il faut vérifier que l’article 87 bis était bien en vigueur le 10 mars 1999 (aucune indication d’abrogation n’est fournie).",,,,,,
-IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",87 bis,Z,"**(a) RÉPONSE COURTE**  
+- Limites : le corpus ne précise pas d’éventuelles modifications ultérieures de cet article ; il faut vérifier que l’article 87 bis était bien en vigueur le 10 mars 1999 (aucune indication d’abrogation n’est fournie).","","","","","",""
+"IQ04","Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?","87 bis","Z","**(a) RÉPONSE COURTE**  
 Le salaire national minimum garanti comprend le salaire de base, toutes les indemnités et primes, à l’exclusion des remboursements de frais engagés par le salarié.
 
 **(b) EXPLICATION SIMPLE**  
@@ -228,8 +228,8 @@ Selon la loi, le SNMG n’est pas seulement le salaire de base ; il inclut ég
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé**.  
-- Limites : le corpus ne précise pas si cet article a été modifié après le 10 mars 1999 ; il faut vérifier auprès d’un juriste ou d’une source officielle que le texte était bien en vigueur à cette date.",,,,,,
-IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?,NONE,X,"**(a) RÉPONSE COURTE**  
+- Limites : le corpus ne précise pas si cet article a été modifié après le 10 mars 1999 ; il faut vérifier auprès d’un juriste ou d’une source officielle que le texte était bien en vigueur à cette date.","","","","","",""
+"IQ05","Combien de semaines de congés payés un salarié a-t-il par an en France ?","NONE","X","**(a) RÉPONSE COURTE**  
 Je ne trouve pas de règle dans le corpus.  
 
 **(b) EXPLICATION SIMPLE**  
@@ -240,9 +240,9 @@ Aucun article pertinent n’a été identifié dans le corpus fourni.
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : élevé que le corpus ne contient pas la règle demandée.  
-- Limites : le corpus ne couvre que la loi algérienne n° 90‑11 et ne fournit aucune information sur la législation française. Pour obtenir la réponse exacte, il faut consulter le Code du travail français ou une source juridique française.",,,,,,
-IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?,NONE,Y,Je ne trouve pas de règle dans le corpus.,,,,,,
-IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?,NONE,Z,"En France, le droit du travail prévoit **un minimum de cinq semaines de congés payés** par an pour tout salarié à temps plein.  
+- Limites : le corpus ne couvre que la loi algérienne n° 90‑11 et ne fournit aucune information sur la législation française. Pour obtenir la réponse exacte, il faut consulter le Code du travail français ou une source juridique française.","","","","","",""
+"IQ05","Combien de semaines de congés payés un salarié a-t-il par an en France ?","NONE","Y","Je ne trouve pas de règle dans le corpus.","","","","","",""
+"IQ05","Combien de semaines de congés payés un salarié a-t-il par an en France ?","NONE","Z","En France, le droit du travail prévoit **un minimum de cinq semaines de congés payés** par an pour tout salarié à temps plein.  
 
 | Source juridique | Disposition principale |
 |------------------|------------------------|
@@ -276,8 +276,8 @@ IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?
 - **En France** : le salarié à temps plein bénéficie d’au moins **cinq semaines de congés payés** (25 jours ouvrables) par an, conformément au Code du travail français.  
 - Le **droit algérien** ne s’applique pas aux salariés en France ; il prévoit quant à lui 30 jours ouvrables (environ 4 semaines) de congés payés pour les salariés en Algérie.  
 
-Si vous avez besoin de précisions sur un secteur d’activité particulier, sur les conventions collectives applicables ou sur les modalités de prise de congés (RTT, fractionnement, report, etc.), n’hésitez pas à le préciser.",,,,,,
-IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",NONE,X,"**Allocation chômage en Algérie (données à jour 2026)**  
+Si vous avez besoin de précisions sur un secteur d’activité particulier, sur les conventions collectives applicables ou sur les modalités de prise de congés (RTT, fractionnement, report, etc.), n’hésitez pas à le préciser.","","","","","",""
+"IQ06","Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?","NONE","X","**Allocation chômage en Algérie (données à jour 2026)**  
 
 | Élément | Détail | Référence légale / source |
 |---|---|---|
@@ -340,8 +340,8 @@ IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et 
 - La durée d’indemnisation varie de **3 à 12 mois** selon le nombre de trimestres cotisés, avec une possible prolongation de 3 mois via formation.  
 - La demande doit être faite auprès de l’ANEM puis de la CNAS (ou CNSF) dans les 30 jours suivant le licenciement.  
 
-N’hésitez pas à vous rendre dans votre agence CNAS ou à consulter le site de l’ANEM pour télécharger les formulaires et vérifier les montants exacts du SMIG et du plafond applicables à votre situation.",,,,,,
-IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",NONE,Y,"**(a) RÉPONSE COURTE**  
+N’hésitez pas à vous rendre dans votre agence CNAS ou à consulter le site de l’ANEM pour télécharger les formulaires et vérifier les montants exacts du SMIG et du plafond applicables à votre situation.","","","","","",""
+"IQ06","Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?","NONE","Y","**(a) RÉPONSE COURTE**  
 Je ne trouve pas de règle dans le corpus.
 
 **(b) EXPLICATION SIMPLE**  
@@ -352,8 +352,8 @@ Aucun article pertinent n’est disponible dans le corpus fourni.
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : élevé – le corpus ne comporte effectivement aucune disposition sur l’allocation chômage.  
-- Limites : la question nécessite de se référer à d’autres textes législatifs ou réglementaires (par ex. la loi portant organisation de l’assurance chômage) ou de consulter un professionnel du droit pour obtenir une réponse précise.",,,,,,
-IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",NONE,Z,"**(a) RÉPONSE COURTE**  
+- Limites : la question nécessite de se référer à d’autres textes législatifs ou réglementaires (par ex. la loi portant organisation de l’assurance chômage) ou de consulter un professionnel du droit pour obtenir une réponse précise.","","","","","",""
+"IQ06","Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?","NONE","Z","**(a) RÉPONSE COURTE**  
 Je ne trouve pas de règle dans le corpus.
 
 **(b) EXPLICATION SIMPLE**  
@@ -364,8 +364,8 @@ Aucun article du corpus ne porte sur l’allocation chômage.
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : élevé (le corpus ne contient effectivement aucune disposition sur l’allocation chômage).  
-- Limites : le montant et la durée de l’allocation chômage relèvent d’autres textes législatifs ou réglementaires (ex. : loi sur l’assurance chômage, décrets d’application) qui ne sont pas fournis ici. Il convient de se référer à ces sources ou de consulter un juriste spécialisé pour obtenir l’information précise.",,,,,,
-IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",NONE,X,"**Durée maximale de la période d’essai en droit algérien au 1 juin 1988**
+- Limites : le montant et la durée de l’allocation chômage relèvent d’autres textes législatifs ou réglementaires (ex. : loi sur l’assurance chômage, décrets d’application) qui ne sont pas fournis ici. Il convient de se référer à ces sources ou de consulter un juriste spécialisé pour obtenir l’information précise.","","","","","",""
+"IQ07","Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?","NONE","X","**Durée maximale de la période d’essai en droit algérien au 1 juin 1988**
 
 | Catégorie de salarié | Durée maximale autorisée* |
 |----------------------|----------------------------|
@@ -395,10 +395,10 @@ IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai 
 
 ---
 
-**En résumé** : le 1 juin 1988, le droit du travail algérien fixait le **maximum à trois mois** pour les salariés non‑cadres et à **six mois** pour les cadres, conformément à l’article 27 de l’Ordonnance n° 66‑03. Toute période d’essai devait être expressément stipulée dans le contrat de travail et ne pouvait être dépassée, ni renouvelée, sous peine de perdre son effet juridique.",,,,,,
-IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",NONE,Y,Je ne trouve pas de règle dans le corpus. (aucun article retrouvé),,,,,,
-IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",NONE,Z,Je ne trouve pas de règle dans le corpus. (aucun article retrouvé),,,,,,
-IQ08,"Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",68,X,"**(a) RÉPONSE COURTE**  
+**En résumé** : le 1 juin 1988, le droit du travail algérien fixait le **maximum à trois mois** pour les salariés non‑cadres et à **six mois** pour les cadres, conformément à l’article 27 de l’Ordonnance n° 66‑03. Toute période d’essai devait être expressément stipulée dans le contrat de travail et ne pouvait être dépassée, ni renouvelée, sous peine de perdre son effet juridique.","","","","","",""
+"IQ07","Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?","NONE","Y","Je ne trouve pas de règle dans le corpus. (aucun article retrouvé)","","","","","",""
+"IQ07","Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?","NONE","Z","Je ne trouve pas de règle dans le corpus. (aucun article retrouvé)","","","","","",""
+"IQ08","Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?","68","X","**(a) RÉPONSE COURTE**  
 Oui, vous devez remettre votre démission par écrit à votre employeur, et vous ne pouvez pas partir immédiatement : un préavis doit être respecté selon les conventions ou accords collectifs applicables.
 
 **(b) EXPLICATION SIMPLE**  
@@ -412,8 +412,8 @@ La loi reconnaît le droit de démissionner, mais impose deux conditions : d�
 
 **(d) CONFIANCE ET LIMITES**  
 - **Niveau de confiance** : élevé.  
-- **Limites** : le texte ne précise pas la durée exacte du préavis ; il faut consulter les conventions collectives ou accords d’entreprise applicables pour connaître le délai précis. Aucun autre article du corpus ne vient modifier ou préciser cette règle.",,,,,,
-IQ08,"Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",68,Y,"## Résumer rapidement  
+- **Limites** : le texte ne précise pas la durée exacte du préavis ; il faut consulter les conventions collectives ou accords d’entreprise applicables pour connaître le délai précis. Aucun autre article du corpus ne vient modifier ou préciser cette règle.","","","","","",""
+"IQ08","Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?","68","Y","## Résumer rapidement  
 | Situation | Formalité obligatoire | Préavis (durée typique) | Possibilité de partir **immédiatement** ? |
 |-----------|----------------------|------------------------|-------------------------------------------|
 | **CDI (contrat à durée indéterminée)** – salarié non‑cadre | Lettre de démission **écrite** (recommandée en main propre ou en recommandé avec AR). | 30 jours (article 30 du Code du travail) – 60 jours si le salarié est cadre ou a plus de 5 ans d’ancienneté selon la convention collective. | Seulement si le salarié invoque un **motif grave** (faute grave de l’employeur, harcèlement, etc.) ou si l’employeur accepte de le dispenser du préavis. |
@@ -547,8 +547,8 @@ Je vous remercie pour la confiance que vous m’avez accordée et vous prie d’
 
 ---
 
-### Vous avez besoin d’un modèle de lettre adapté à votre situation (probation, cadre, motif grave) ou d’un éclaircissement sur votre convention collective ? N’hésitez pas à préciser votre type de contrat et votre ancienneté, je pourrai vous fournir un texte sur‑mesure et vous indiquer les articles exacts du Code du travail qui s’appliquent.",,,,,,
-IQ08,"Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",68,Z,"**(a) RÉPONSE COURTE**  
+### Vous avez besoin d’un modèle de lettre adapté à votre situation (probation, cadre, motif grave) ou d’un éclaircissement sur votre convention collective ? N’hésitez pas à préciser votre type de contrat et votre ancienneté, je pourrai vous fournir un texte sur‑mesure et vous indiquer les articles exacts du Code du travail qui s’appliquent.","","","","","",""
+"IQ08","Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?","68","Z","**(a) RÉPONSE COURTE**  
 Oui, vous devez remettre votre démission par écrit à votre employeur, et vous ne pouvez pas partir immédiatement : un préavis doit être respecté selon les conventions ou accords collectifs applicables.
 
 **(b) EXPLICATION SIMPLE**  
@@ -562,8 +562,8 @@ La loi reconnaît le droit de démissionner, mais impose deux conditions : d�
 
 **(d) CONFIANCE ET LIMITES**  
 - **Niveau de confiance** : élevé.  
-- **Limites** : le texte ne précise pas la durée exacte du préavis ; il faut consulter les conventions collectives ou accords d’entreprise applicables pour connaître le délai précis. Aucun autre article du corpus ne vient modifier ou préciser cette règle.",,,,,,
-IQ09,"À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",15,X,"**Âge légal pour travailler en Algérie (Code du travail algérien)**  
+- **Limites** : le texte ne précise pas la durée exacte du préavis ; il faut consulter les conventions collectives ou accords d’entreprise applicables pour connaître le délai précis. Aucun autre article du corpus ne vient modifier ou préciser cette règle.","","","","","",""
+"IQ09","À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?","15","X","**Âge légal pour travailler en Algérie (Code du travail algérien)**  
 
 | Type d’emploi | Âge minimum | Conditions particulières |
 |---------------|------------|--------------------------|
@@ -617,8 +617,8 @@ Oui, **l’accord du représentant légal (parents ou tuteur)** est obligatoire 
 - **Travaux dangereux / nuit** : réservés aux **18 ans et plus**.  
 - **Accord parental** : **obligatoire** pour tout emploi de **15‑17 ans** (autorisation écrite à joindre au contrat).  
 
-> *Ce texte fournit une vue d’ensemble du cadre légal algérien en matière d’emploi des mineurs. Pour un cas précis ou pour la rédaction d’un contrat, il est recommandé de consulter un avocat spécialisé en droit du travail ou de se rapprocher du ministère du Travail ou de la Direction du Travail de votre wilaya.*",,,,,,
-IQ09,"À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",15,Y,"**(a) RÉPONSE COURTE**  
+> *Ce texte fournit une vue d’ensemble du cadre légal algérien en matière d’emploi des mineurs. Pour un cas précis ou pour la rédaction d’un contrat, il est recommandé de consulter un avocat spécialisé en droit du travail ou de se rapprocher du ministère du Travail ou de la Direction du Travail de votre wilaya.*","","","","","",""
+"IQ09","À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?","15","Y","**(a) RÉPONSE COURTE**  
 Vous ne pouvez être embauché qu’à partir de 16 ans, et votre embauche nécessite une autorisation de votre tuteur légal (vos parents ou autre représentant).  
 
 **(b) EXPLICATION SIMPLE**  
@@ -631,8 +631,8 @@ La loi fixe l’âge minimum de recrutement à seize ans. En dessous de cet âge
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé** – la réponse repose directement sur l’article 15 de la loi 90‑11.  
-- Limites : le corpus ne précise pas les modalités exactes de la « autorisation » (forme, durée, etc.) ni les éventuelles dérogations spécifiques aux contrats d’apprentissage. Pour ces points, il conviendra de consulter un professionnel du droit du travail.",,,,,,
-IQ09,"À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",15,Z,"**(a) RÉPONSE COURTE**  
+- Limites : le corpus ne précise pas les modalités exactes de la « autorisation » (forme, durée, etc.) ni les éventuelles dérogations spécifiques aux contrats d’apprentissage. Pour ces points, il conviendra de consulter un professionnel du droit du travail.","","","","","",""
+"IQ09","À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?","15","Z","**(a) RÉPONSE COURTE**  
 On peut être embauché à partir de seize ans ; le recrutement d’un mineur doit être précédé d’une autorisation du tuteur légal (parents).
 
 **(b) EXPLICATION SIMPLE**  
@@ -646,9 +646,9 @@ La loi fixe l’âge minimum de recrutement à 16 ans, sauf pour les contrats 
 
 **(d) CONFIANCE ET LIMITES**  
 - Niveau de confiance : **élevé**.  
-- Limites : le texte ne détaille pas les procédures exactes de délivrance de l’autorisation ni les éventuelles spécificités pour les apprentissages ; il convient de vérifier auprès d’un professionnel du droit du travail pour les formalités administratives précises.",,,,,,
-IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",72;73,X,Je ne trouve pas de règle dans le corpus.,,,,,,
-IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",72;73,Y,"**Droit algérien du travail – Indemnité de licenciement après 20 ans d’ancienneté**
+- Limites : le texte ne détaille pas les procédures exactes de délivrance de l’autorisation ni les éventuelles spécificités pour les apprentissages ; il convient de vérifier auprès d’un professionnel du droit du travail pour les formalités administratives précises.","","","","","",""
+"IQ10","Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?","72;73","X","Je ne trouve pas de règle dans le corpus.","","","","","",""
+"IQ10","Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?","72;73","Y","**Droit algérien du travail – Indemnité de licenciement après 20 ans d’ancienneté**
 
 | Situation | Règle générale (Code du travail algérien) | Calcul appliqué à 20 ans d’ancienneté |
 |-----------|-------------------------------------------|--------------------------------------|
@@ -735,5 +735,5 @@ IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'
 
 ---
 
-**En bref :** après 20 ans de service, vous avez droit à **environ 6 mois et 10 jours de salaire brut** d’indemnité de licenciement (plus préavis et congés payés). Si votre employeur invoque une faute grave, cette indemnité disparaît : vous ne percevrez que les congés payés non pris et le salaire des jours réellement travaillés. La clé est de vérifier que le motif de faute grave soit bien documenté ; sinon, vous pouvez saisir le tribunal du travail pour obtenir l’indemnité légale.",,,,,,
-IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",72;73,Z,Je ne trouve pas de règle dans le corpus.,,,,,,
+**En bref :** après 20 ans de service, vous avez droit à **environ 6 mois et 10 jours de salaire brut** d’indemnité de licenciement (plus préavis et congés payés). Si votre employeur invoque une faute grave, cette indemnité disparaît : vous ne percevrez que les congés payés non pris et le salaire des jours réellement travaillés. La clé est de vérifier que le motif de faute grave soit bien documenté ; sinon, vous pouvez saisir le tribunal du travail pour obtenir l’indemnité légale.","","","","","",""
+"IQ10","Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?","72;73","Z","Je ne trouve pas de règle dans le corpus.","","","","","",""
