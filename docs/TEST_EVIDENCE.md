@@ -1,9 +1,9 @@
 # Current full-suite result — 12 December 2026
 
-- Commit tested: `7d451fd` (`7d451fd1da4ba9fb9c5acf10803761e6e8fd7b78`)
+- Commit tested: `d1015e0` (`d1015e0437d179bdd5bc539eb28b47a67dd88b64`, merged `main` including P4 Week 5)
 - Environment: Windows, Python 3.11.9, project virtual environment
-- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-final2 -p no:cacheprovider`
-- Result: **224 passed, 0 failed** in 5.51 seconds.
+- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-postmerge -p no:cacheprovider`
+- Result: **367 passed, 0 failed** in 15.83 seconds.
 
 The dated validation notes below are historical results from earlier commits.
 
