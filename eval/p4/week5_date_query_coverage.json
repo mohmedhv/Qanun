@@ -1,0 +1,319 @@
+{
+  "protocol": "date_query_coverage_audit_v1",
+  "date": "2026-12-11",
+  "summary": {
+    "total": 10,
+    "index_size": 23,
+    "labeled": 10,
+    "any_covered": 0,
+    "fully_covered": 0,
+    "missing_all": 10,
+    "partially_covered": 0,
+    "no_expected_reference": 0,
+    "ranking_assessment": "not_measurable_no_covered_questions",
+    "automatic_adoption": false,
+    "original": {
+      "raw_any_hit_at_5": 0.0,
+      "covered_any_hit_at_5": null,
+      "fully_covered_full_hit_at_5": null,
+      "covered_mrr_at_5": null,
+      "handoffs": 5,
+      "unexpected_handoffs": 5,
+      "uncovered_unexpected_handoffs": 5
+    },
+    "variant": {
+      "raw_any_hit_at_5": 0.0,
+      "covered_any_hit_at_5": null,
+      "fully_covered_full_hit_at_5": null,
+      "covered_mrr_at_5": null,
+      "handoffs": 6,
+      "unexpected_handoffs": 6,
+      "uncovered_unexpected_handoffs": 6
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "Q001",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-2"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-2"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      }
+    },
+    {
+      "question_id": "Q002",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-5"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-5"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      }
+    },
+    {
+      "question_id": "Q003",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-7"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-7"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      }
+    },
+    {
+      "question_id": "Q004",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-8"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-8"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      }
+    },
+    {
+      "question_id": "Q005",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-10"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-10"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      }
+    },
+    {
+      "question_id": "Q006",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-11"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-11"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      }
+    },
+    {
+      "question_id": "Q007",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-15"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-15"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      }
+    },
+    {
+      "question_id": "Q008",
+      "coverage": "missing",
+      "expected": [
+        "ordonnance-97-03-art-2"
+      ],
+      "available": [],
+      "missing": [
+        "ordonnance-97-03-art-2"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      }
+    },
+    {
+      "question_id": "Q009",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-27"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-27"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": true,
+        "unexpected_handoff": true,
+        "status": "ready_for_p5_review"
+      }
+    },
+    {
+      "question_id": "Q010",
+      "coverage": "missing",
+      "expected": [
+        "loi-90-11-art-32"
+      ],
+      "available": [],
+      "missing": [
+        "loi-90-11-art-32"
+      ],
+      "original": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      },
+      "variant": {
+        "any_hit": false,
+        "full_hit": false,
+        "matching_rank": null,
+        "handoff": false,
+        "unexpected_handoff": false,
+        "status": "review_required"
+      }
+    }
+  ],
+  "limitations": "Index membership is not legal applicability. Labels were artificially dated and not revalidated. No independent accuracy or final answer grading.",
+  "llm_calls": 0,
+  "protected_inputs_unchanged": true,
+  "input_sha256": {
+    "eval/p4/questions.csv": "eef78df19f6dc2cd11457e85af1f176241ba8d560bd0f1e22fe98e33fd93cc7d",
+    "eval/independent/questions.csv": "70f72e513df2b21d654e28ce64093673da48c151210967fbc3f0a2e2074bcf55",
+    "eval/independent/FROZEN.txt": "62406979152dd98c2dff0998d0e876633d1b606a4cfc368f577ecdbeaf2d6d0f",
+    "data/db/qanun.db": "fed541effdf6dc501d0fbaeab0a4bb9b1a1f73f955110a30b891e657aff106d7",
+    "data/graph/nodes.csv": "bfb1878a811524d64780c05b6d8dc3a48395d404fed4b52eeb32f1d538773505",
+    "data/graph/edges.csv": "3120e9c3203f185bc169f4ed8dd7475f30a68044c6597cc4b947cdbd5528851a",
+    "data/interim/chunks.json": "cf9382a2385ba5bc2428e646e131a330db5fe0906442d99718145b7e8cb3c40a"
+  },
+  "original_report_sha256": "c362ac78088656be0db4b515de67b9cd4074e097457065ba385c9ce42fc945b1"
+}

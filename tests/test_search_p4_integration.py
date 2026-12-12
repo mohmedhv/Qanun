@@ -29,7 +29,13 @@ def test_full_corpus_has_20_ids_and_reference_signoffs_match_audit():
         questions=list(csv.DictReader(f))
     assert len(questions) >= 20
     assert len([q for q in questions if q['split']=='test']) >= 10
-    assert all(q['expected_cite_id'] in {d['cite_id'] for d in docs} for q in questions)
+    # The P2 chunk set covers Law 90-11. Q008 asks for the current rule in
+    # a separate ordonnance. Keep its official gold even outside this index.
+    base_ids = {d['cite_id'] for d in docs}
+    current_hours = next(q for q in questions if q['question_id'] == 'Q008')
+    assert current_hours['expected_cite_id'] == 'ordonnance-97-03-art-2'
+    assert current_hours['source_url'].endswith('/1997/F1997003.pdf#page=7')
+    assert {q['expected_cite_id'] for q in questions} - base_ids <= {current_hours['expected_cite_id']}
     with open('eval/p4/P4_P3_signoff_status.csv', encoding='utf-8-sig') as f:
         reviews = {row['question_id']: row for row in csv.DictReader(f)}
     with open('eval/p4/P4_P3_legal_references_20.csv', encoding='utf-8-sig') as f:
