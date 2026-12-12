@@ -22,6 +22,20 @@ def public_chain(d, provenance):
     out = {k:d[k] for k in keys if k in d}
     out["provenance"] = provenance
     out["answer_approved"] = False
+    model_step = next((step for step in d.get("trace", []) if step.get("step") == "4 model"), None)
+    if provenance.startswith("saved historical"):
+        kind = "saved"
+    elif model_step is None and d.get("refused") and d.get("api_calls") == 0:
+        kind = "rules"
+    elif d.get("answer") is None:
+        kind = "dry_run"
+    elif model_step and d.get("api_calls") == 1 and model_step.get("input", {}).get("cached") is False:
+        kind = "provider"
+    elif model_step and d.get("api_calls") == 0 and model_step.get("input", {}).get("cached") is True:
+        kind = "cache"
+    else:
+        kind = "unknown"
+    out["execution_kind"] = kind
     return out
 
 def comparison(root):
