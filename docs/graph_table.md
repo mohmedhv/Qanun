@@ -9,8 +9,9 @@
 | Relation | Verification status | Count |
 |---|---|---:|
 | adds | verifie_jo_officiel | 21 |
-| applies | verifie_copie_publiee | 8 |
-| applies | verifie_index_jo | 13 |
+| applies | rejete_revue | 10 |
+| applies | verifie_copie_publiee | 7 |
+| applies | verifie_index_jo | 4 |
 | belongs_to | structural | 178 |
 | belongs_to | verifie_jo_officiel | 32 |
 | cites | verifie_texte_loi | 20 |

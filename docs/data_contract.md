@@ -118,8 +118,8 @@ La commande d'ensemble est `python -m src.common.build_all`. Elle sauvegarde d'a
 |---|---|---|---|
 | `belongs_to` | Article → Text ; Version → Article | tables `articles` et `versions` | `structural` ou statut de la version |
 | `modifies`, `repeals`, `adds` | Text → Article ; liens Text → Text conservés | table `relations` | statut de `amendment_verification` (le plus faible si plusieurs dispositions), ou `summary_link` pour Text → Text |
-| `applies` | décret → Article | lignes « Textes d'application » de `evolution_blocks.json` | `portal_listed_unverified` |
-| `cites` | Article → Article | expression régulière sur le contenu des articles | `regex_to_check` |
+| `applies` | décret → Article | lignes « Textes d'application » de `evolution_blocks.json` | `verifie_index_jo` (4) / `verifie_copie_publiee` (7) / `rejete_revue` (10) après contrôle manuel P2 et recoupement, 2026-12-11 |
+| `cites` | Article → Article | expression régulière sur le contenu des articles | `verifie_texte_loi` (20) après lecture manuelle P2, 2026-12-04 |
 
 **Contrôles d'intégrité** (affichés à chaque exécution) : aucune arête ne pointe vers un nœud absent ; chaque arête `modifies`, `repeals` ou `adds` a une source et un statut ; décompte par type de nœud et d'arête.
 
@@ -128,8 +128,9 @@ La commande d'ensemble est `python -m src.common.build_all`. Elle sauvegarde d'a
 | Relation | Statut de vérification | Nombre |
 |---|---|---:|
 | adds | verifie_jo_officiel | 21 |
-| applies | verifie_copie_publiee | 8 |
-| applies | verifie_index_jo | 13 |
+| applies | rejete_revue | 10 |
+| applies | verifie_copie_publiee | 7 |
+| applies | verifie_index_jo | 4 |
 | belongs_to | structural | 178 |
 | belongs_to | verifie_jo_officiel | 32 |
 | cites | verifie_texte_loi | 20 |
@@ -139,11 +140,13 @@ La commande d'ensemble est `python -m src.common.build_all`. Elle sauvegarde d'a
 | repeals | verifie_jo_officiel | 7 |
 | **Total** | | **345** |
 
-**Réconciliation des chiffres.** Ils remplacent 220 nœuds / 298 arêtes (10 versions) et 225 / 300 (15 versions, paragraphe P3 du 27/11 ci-dessous, désormais dépassé) ; 295 arêtes correspondait à une première version du script, avant la correction du lien entre chaque version et son article. De 220/298 à 263/345 : +42 nœuds Version (10 → 52), +1 nœud Concept, +42 arêtes `belongs_to` et +5 arêtes `mentions`. Les statuts « vérifiées dans le JO » (32 + 51 + 21 + 7 = 111), `applies` (21), `cites` (20) et `mentions` (5) totalisent 157 ; les 188 arêtes restantes n'ont pas de vérification juridique : 178 `belongs_to` structurelles et 10 liens `modifies` Text → Text de synthèse (`summary_link`).
+**Chiffres actuels.** Le nombre de nœuds et d'arêtes et le tableau relation × statut ne sont plus recopiés dans ce contrat : ils sont dans [graph_summary.md](graph_summary.md), généré par `python -m src.graph.graph_table` à partir de `data/graph/nodes.csv` et `edges.csv`. Les anciennes valeurs (220/298, 225/300, 295) sont remplacées ; voir l'historique git.
 
 **Limites connues :**
 - 21 nœuds Article (par exemple 87 bis, 56 bis 1) n'existent pas dans les 158 articles de base : ils sont créés par des textes modificatifs, statut `created_by_amendment`.
-- 20 décrets d'application sont ajoutés comme nœuds Text à partir des listes du portail (date et numéro du JO lus dans la source) ; l'URL du JO est dérivée du numéro. Les 21 arêtes `applies` ont été contrôlées en semaine 4 : 13 par l'index `jo-ref-index.json` (`verifie_index_jo`), 8 (décrets d'avant 2002) sur la copie du portail seulement (`verifie_copie_publiee`). La pertinence de chaque décret pour l'article n'est pas évaluée.
+- 20 décrets d'application sont ajoutés comme nœuds Text à partir des listes du portail (date et numéro du JO lus dans la source) ; l'URL du JO est dérivée du numéro. Les 21 arêtes `applies` ont été contrôlées (semaine 4, puis recoupement du 11/12) : 4 par l'index `jo-ref-index.json` (`verifie_index_jo`), 7 sur la copie du portail seulement (`verifie_copie_publiee`, décrets d'avant 2002), et 10 rejetées (`rejete_revue`) : ces décrets (fonds spéciaux, crédits bonifiés, échange d'informations fiscales, décret législatif 94-03) figurent dans le bloc d'évolution de l'art. 87 bis, sous l'art. 90 de la loi 14-10, et ne s'appliquent pas à l'art. 87 (SNMG). Les arêtes rejetées restent dans le CSV mais ne sont servies ni par `queries.py` ni par `chain.py`.
 - `cites` : 20 arêtes, toutes relues en contexte à la main en semaine 4 (`verifie_texte_loi`). « articles 38 à 52 » (art. 145) n'enregistre que les deux extrémités. Les renvois vers une autre loi (par exemple « articles 1 à 179 … de la loi n° 78-12 » dans l'art. 157) sont écartés.
 
-P3 Week 3 local integration (27/11/2026): five additional historical versions produce 15 Version nodes and 225 total nodes / 300 edges when rebuilt. CSV temporal-field omissions and three missing Version ownership edges remain recorded in [P3_GRAPH_REVIEW.md](P3_GRAPH_REVIEW.md). SQLite and the P3 temporal API retain the complete version fields.
+Historique de l'intégration P3 (semaine 3) : voir [P3_GRAPH_REVIEW.md](P3_GRAPH_REVIEW.md). Les chiffres à jour sont dans [graph_summary.md](graph_summary.md).
+
+Semaine 4 et recoupement du 11/12/2026 : les 41 relations `cites` (20) et `applies` (21) ont été contrôlées à la main par P2 (`data/week4/graph_edge_review_week4.csv` : verdict, preuve, relecteur, date). Aucune relation ne reste en `regex_to_check` ni en `portal_listed_unverified`. Total inchangé : 263 nœuds, 345 relations. Un recoupement automatisé (Claude Sonnet 5.5, assistant d'IA, pas un membre de l'équipe) donne un accord de 31/41 (76 %) ; les 10 désaccords (tous des `applies`) ont été tranchés par Ikram. Les décrets d'avant 2002 retenus sont contrôlés sur la copie du portail, pas encore sur le scan du JO. La relecture par un second membre humain reste à faire.
