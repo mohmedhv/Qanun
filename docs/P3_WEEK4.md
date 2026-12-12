@@ -83,7 +83,7 @@ The 14 other records are 73-4, 31, 141, 142, 143, 143 bis, 144, 145, 146, 147, 1
 
 Date review uses the project's Alger convention under Civil Code Article 4. The four publication-to-effective-date pairs used in these reconstructions are 1990-04-25 → 1990-04-27, 1991-12-25 → 1991-12-27, 1996-07-10 → 1996-07-12 and 2017-12-28 → 2017-12-30. Article 99 has no separate commencement clause in the text checked. The convention is geographically scoped to Alger. [JORADP guide, Article 4](https://www.joradp.dz/TRV/F2024G02.pdf#page=6)
 
-**Independent human review remains BLOCKED.** All 19 independent statuses are pending. A team member other than the author should compare the listed sources and versions, then record their actual name, review date, agreement and any note in the Week 4 CSV. Coverage is 0/19. The agreement rate is undefined until at least one row is reviewed. Subsequent source corrections should be traced to the reviewed version and explicitly recorded.
+**Independent review recorded on 11 December 2026.** The signed ledger records Hiouel Mohamed as reviewer on all 19 wordings, with 19 agreements. The P4 sign-off ledger records 20 confirmed references. The Week 5 page-anchor correction for article 73-4 postdates that review. [P4 sign-off ledger](../eval/p4/P4_P3_signoff_status.csv)
 
 ## Mohamed’s ten independent questions
 

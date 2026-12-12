@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 from src.versions.audit_amendments import audit
+from src.versions.load_versions import INITIAL_SOURCES, read
 from src.versions.rebuild_db import rebuild
 from src.versions.versions import rank_conflict
 
@@ -26,7 +27,8 @@ class RebuildAndAuditTests(unittest.TestCase):
             self.assertEqual(con.execute('select count(*) from texts').fetchone()[0],11)
             self.assertEqual(con.execute('select count(*) from relations').fetchone()[0],89)
             seed = json.loads((Path(__file__).resolve().parents[1] / 'data/version_seed/p3_seed.json').read_text(encoding='utf-8'))
-            self.assertEqual(con.execute('select count(*) from versions').fetchone()[0], len(seed['versions']))
+            expected_ids = [v['version_id'] for v in seed['versions'] + read(INITIAL_SOURCES)]
+            self.assertCountEqual((r[0] for r in con.execute('SELECT version_id FROM versions')), expected_ids)
             self.assertEqual(con.execute('select count(*) from versions where article_number = ? and valid_to IS NULL',('72',)).fetchone()[0],0)
             self.assertEqual(con.execute('select count(*) from versions where article_number = ? and valid_to IS NULL',('87 bis',)).fetchone()[0],0)
             con.close()

@@ -27,6 +27,18 @@ def unsupported_request():
 
 def _reviewed_wording(row, instrument):
     """Match the reviewed article, version, interval and exact stored text."""
+    if row["version_number"] == 1:
+        from .load_versions import INITIAL_SOURCES, initial_version, read
+        for source in read(INITIAL_SOURCES):
+            if (row["text_id"], row["article_number"]) != (source["text_id"], source["article_number"]):
+                continue
+            approved = initial_version(source)
+            if (any(row[k] != approved[k] for k in approved if k != "paragraphs")
+                    or row["paragraphs"] != source["paragraphs"]):
+                return {"status": "review_outdated", "quote": False, "citations": []}
+            wording = dict(text_id=instrument, provision="Art. " + row["article_number"],
+                           printed_page=source["printed_page"], source_url=source["source_url"])
+            return dict(status="VERIFIED", quote=True, citations=[wording, source["commencement"]])
     if row["text_id"] != "loi-90-11":
         return None
     path = Path(__file__).resolve().parents[2] / "data/week4/wording_review.csv"

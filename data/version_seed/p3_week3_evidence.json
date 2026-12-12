@@ -1,5 +1,24 @@
 [
   {
+    "version_id": 3,
+    "article_number": "72",
+    "content_source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=8",
+    "content_printed_page": 494,
+    "repeal_source_url": "https://www.joradp.dz/FTP/Jo-Francais/1994/F1994034.pdf#page=6",
+    "repeal_printed_page": 6,
+    "repeal_provisions": [
+      "Art. 35",
+      "Art. 36"
+    ],
+    "valid_from_basis": "JO 17 of 1990-04-25, Article 158. One clear day for Alger under Civil Code Article 4.",
+    "repeal_date_basis": "Article 35 expressly repeals Article 72. Article 36 provides for publication. JO 34 published 1994-06-01. The intervening clear day in Alger was June 2.",
+    "date_rule_source": "https://www.joradp.dz/TRV/F2024G02.pdf#page=6",
+    "review_date": "2026-12-12",
+    "reviewer": "Codex, documentary check",
+    "content_pdf_sha256": "b7c60b8cee3d5a6ca2ef1e3df2e0263d9da823196220ed8597da4e6132d101d1",
+    "repeal_pdf_sha256": "c3915cdc1e8eb4e2d72cc509f7d4c074e91669787e592394647283ac32ba2e3c"
+  },
+  {
     "version_id": 6,
     "article_number": "87 bis",
     "correction": true,
@@ -121,8 +140,8 @@
     "version_id": 18,
     "article_number": "73-4",
     "modifying_text_id": "loi-91-29",
-    "content_source_url": "https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=4",
-    "content_printed_page": "2167-2168",
+    "content_source_url": "https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=8",
+    "content_printed_page": "2168",
     "valid_from_basis": "JO n°68 published 1991-12-25; one clear day in Alger is 1991-12-26, effective 1991-12-27 under Civil Code article 4.",
     "date_rule_source": "https://www.joradp.dz/TRV/F2024G02.pdf#page=6",
     "review_date": "2026-11-27",

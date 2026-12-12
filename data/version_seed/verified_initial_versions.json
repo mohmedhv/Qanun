@@ -1,0 +1,58 @@
+[
+  {
+    "version_id": 55,
+    "text_id": "loi-90-11",
+    "article_number": "15",
+    "valid_from": "1990-04-27",
+    "paragraphs": [
+      "L’âge minimum requis pour un recrutement ne peut en aucun cas être inférieur à seize ans, sauf dans le cadre de contrats d’apprentissage établis conformément à la législation et la réglementation en vigueur.",
+      "Le travailleur mineur ne peut être recruté que sur présentation d’une autorisation établie par son tuteur légal.",
+      "Le travailleur mineur ne peut être employé à des travaux dangereux, insalubres et nuisibles à sa santé ou préjudiciables à sa moralité."
+    ],
+    "printed_page": "490",
+    "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4",
+    "commencement": {
+      "text_id": "code-civil",
+      "provision": "Art. 4 (application à Alger)",
+      "printed_page": "5",
+      "source_url": "https://www.joradp.dz/TRV/F2024G02.pdf#page=6"
+    }
+  },
+  {
+    "version_id": 56,
+    "text_id": "loi-90-11",
+    "article_number": "68",
+    "valid_from": "1990-04-27",
+    "paragraphs": [
+      "La démission est un droit reconnu au travailleur.",
+      "Le travailleur qui manifeste la volonté de rompre la relation de travail avec l’organisme employeur, présente à celui-ci sa démission par écrit.",
+      "Il quitte son poste de travail après une période de préavis dans les conditions fixées par les conventions ou accords collectifs."
+    ],
+    "printed_page": "493",
+    "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=7",
+    "commencement": {
+      "text_id": "code-civil",
+      "provision": "Art. 4 (application à Alger)",
+      "printed_page": "5",
+      "source_url": "https://www.joradp.dz/TRV/F2024G02.pdf#page=6"
+    }
+  },
+  {
+    "version_id": 57,
+    "text_id": "ordonnance-97-03",
+    "article_number": "2",
+    "valid_from": "1997-03-12",
+    "paragraphs": [
+      "La durée légale hebdomadaire du travail est fixée à quarante (40) heures dans les conditions normales de travail.",
+      "Elle est répartie au minimum sur cinq (5) jours ouvrables."
+    ],
+    "printed_page": "7",
+    "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1997/F1997003.pdf#page=7",
+    "commencement": {
+      "text_id": "ordonnance-97-03",
+      "provision": "Art. 9",
+      "printed_page": "7",
+      "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1997/F1997003.pdf#page=7"
+    }
+  }
+]

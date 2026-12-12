@@ -7,7 +7,7 @@ Date: 2026-12-12
 - P2 final PR #24 integrated at bf84f84.
 - Jurideazor final web interface integrated.
 - P3 ledgers record 19/19 wording reviews and 20/20 reference checks; the project lead confirmed the strict confidence cap on 2026-12-12.
-- Supplemental Article 2 of Ordinance 97-03 and Article 73-4 text/chunks are in the reproducible source/build path; P3 still needs to decide Article 2's version interval.
+- Supplemental Article 2 of Ordinance 97-03 and Article 73-4 text/chunks are in the reproducible source/build path; P3 now documents the Article 2 interval from 1997-03-12. See the [Week 5 temporal handoff](P3_WEEK5_TEMPORAL.md) for the other coverage fixes and frozen evaluation results.
 - Full regression suite on commit `92e2d96`: 398 passed, 0 failed, 1 Starlette deprecation warning. Full details: `docs/TEST_EVIDENCE.md`.
 - Frozen evaluation questions preserved.
 
