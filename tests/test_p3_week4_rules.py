@@ -25,7 +25,7 @@ def test_article_73_4_boundaries(day, status, version_id):
     assert bool(facts.get("wording")) == (version_id is not None)
     source = facts["citations"][0]
     assert source["text_id"] == ("ordonnance-96-21" if version_id == 12 else "loi-91-29")
-    assert source["printed_page"] == ("7" if version_id == 12 else "2167-2168")
+    assert source["printed_page"] == ("7" if version_id == 12 else "2168")
 
 
 @pytest.mark.parametrize("number", ["22", "23", "24", "25", "26"])

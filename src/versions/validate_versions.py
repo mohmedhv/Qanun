@@ -84,15 +84,20 @@ def validate_versions() -> int:
         problems.append("relation_evidence_mismatch")
 
     # 4. Vérification des articles versionnés (au moins 3)
-    art_numbers = [r[0] for r in cur.execute("SELECT DISTINCT article_number FROM versions").fetchall()]
-    tracked_count = len(art_numbers)
+    article_keys = [tuple(r) for r in cur.execute("SELECT DISTINCT text_id, article_number FROM versions")]
+    tracked_count = len(article_keys)
     if tracked_count >= MIN_TRACKED_ARTICLES:
-        print(f"OK      Nombre d'articles suivis = {tracked_count} (minimum requis : {MIN_TRACKED_ARTICLES}) -> {art_numbers}")
+        print(f"OK      Nombre d'articles suivis = {tracked_count} (minimum requis : {MIN_TRACKED_ARTICLES}) -> {article_keys}")
     else:
         print(f"ANOMALY Nombre d'articles suivis insuffisant : {tracked_count} < {MIN_TRACKED_ARTICLES}")
         problems.append("insufficient_tracked_articles")
 
     # 5. Vérification de l'absence de contenu vide ou fictif
+    for row in cur.execute("""
+        SELECT version_id, article_id FROM versions
+        WHERE article_id != text_id || '-art-' || replace(article_number, ' ', '-')
+    """):
+        problems.append(f"version_article_identity_mismatch: {row['version_id']} {row['article_id']}")
     rows = cur.execute("SELECT version_id, article_number, version_number, content FROM versions").fetchall()
     empty_content = [f"Art {r['article_number']} v{r['version_number']}" for r in rows if not r["content"] or len(r["content"].strip()) < 15]
     if not empty_content:
@@ -103,11 +108,11 @@ def validate_versions() -> int:
 
     # 6. Vérification de la règle de validité temporelle : valid_to = next_valid_from - 1 jour
     date_problems = []
-    for art in art_numbers:
+    for owner, art in article_keys:
         v_rows = cur.execute(
             "SELECT version_number, valid_from, valid_to, status, repeal_date "
-            "FROM versions WHERE article_number = ? ORDER BY version_number ASC",
-            (art,),
+            "FROM versions WHERE text_id = ? AND article_number = ? ORDER BY version_number ASC",
+            (owner, art),
         ).fetchall()
 
         for i in range(len(v_rows)):
@@ -185,7 +190,7 @@ def validate_versions() -> int:
         expected_timeline[article] = [("1990-04-27", "2017-12-29"), ("2017-12-30", None)]
     for article, expected_rows in expected_timeline.items():
         actual_rows = cur.execute(
-            "SELECT valid_from, valid_to FROM versions WHERE article_number = ? ORDER BY version_number",
+            "SELECT valid_from, valid_to FROM versions WHERE text_id='loi-90-11' AND article_number = ? ORDER BY version_number",
             (article,),
         ).fetchall()
         actual = [(r["valid_from"], r["valid_to"]) for r in actual_rows]
@@ -235,7 +240,7 @@ def validate_versions() -> int:
         problems.append(f"amendment_inventory_error: {e}")
         print(f"ANOMALY Impossible de valider l'inventaire des amendements : {e}")
 
-    from src.versions.load_versions import verification_rows
+    from src.versions.load_versions import INITIAL_SOURCES, initial_version, verification_rows
     try:
         expected_reviews = verification_rows()
         actual_reviews = [dict(row) for row in con.execute("SELECT * FROM amendment_verification ORDER BY csv_row")]
@@ -244,9 +249,19 @@ def validate_versions() -> int:
         seed_versions = {r['version_id']: r for r in read(SEED)['versions']}
         evidence_path = PROJECT_ROOT / 'data/version_seed/p3_week3_evidence.json'
         evidence = {r['version_id']: r for r in read(evidence_path)}
+        initial = {v["version_id"]: v for v in map(initial_version, read(INITIAL_SOURCES))}
+        for version in initial.values():
+            stored = con.execute("SELECT * FROM versions WHERE version_id=?", (version["version_id"],)).fetchone()
+            parent = con.execute("SELECT content FROM articles WHERE article_id=? AND text_id=? AND number=?",
+                                 (version["article_id"], version["text_id"], version["article_number"])).fetchone()
+            if not stored or any(stored[k] != v for k, v in version.items()) or not parent or parent[0] != version["content"]:
+                problems.append(f"initial_version_or_parent_mismatch: {version['article_id']}")
         status_mismatch = []
         for row in con.execute('SELECT * FROM versions'):
-            expected_status = source_status.get((row['modifying_text_id'], row['article_number']))
+            if row["version_id"] in initial:
+                continue  # All fields were checked against the documented initial version.
+            expected_status = (source_status.get((row["modifying_text_id"], row["article_number"]))
+                               if row["text_id"] == "loi-90-11" else None)
             if expected_status is None and row['verification_status'] is not None:
                 proof = evidence.get(row['version_id'], {})
                 seed_version = seed_versions.get(row['version_id'], {})
@@ -271,15 +286,20 @@ def validate_versions() -> int:
     # 7. Vérification du comportement des articles abrogés (ne reviennent jamais comme actuels)
     from src.versions.versions import get_version
     repeal_problems = []
-    repealed_arts = [r[0] for r in cur.execute("SELECT DISTINCT article_number FROM versions WHERE status = 'repealed'").fetchall()]
-    for r_art in repealed_arts:
-        v_actuel = get_version("loi-90-11", r_art)
-        if v_actuel is not None:
-            repeal_problems.append(f"Article abrogé '{r_art}' retourné comme en vigueur aujourd'hui !")
-        # Vérifier aussi à une date postérieure à l'abrogation
-        v_post = get_version("loi-90-11", r_art, "2026-01-01")
-        if v_post is not None:
-            repeal_problems.append(f"Article abrogé '{r_art}' retourné comme en vigueur en 2026 !")
+    repealed_arts = []
+    for row in cur.execute("""
+        SELECT v.*, a.status AS article_status, a.valid_to AS article_end FROM versions v
+        LEFT JOIN articles a ON a.article_id=v.article_id
+        WHERE v.status='repealed' AND v.repeal_date <= date('now')
+          AND NOT EXISTS (SELECT 1 FROM versions later WHERE later.article_id=v.article_id
+                          AND later.valid_from>v.valid_from AND later.valid_from<=date('now'))
+    """):
+        key = (row["text_id"], row["article_number"])
+        repealed_arts.append(key)
+        if get_version(*key) is not None or get_version(*key, row["repeal_date"]) is not None:
+            repeal_problems.append(f"Repealed article returned as applicable: {key}")
+        if row["article_status"] is not None and (row["article_status"], row["article_end"]) != ("repealed", row["valid_to"]):
+            repeal_problems.append(f"Article projection disagrees with documented repeal: {key}")
 
     if not repeal_problems:
         print(f"OK      Garantie absolue : aucun article abrogé ({repealed_arts}) n'est retourné comme actuel.")

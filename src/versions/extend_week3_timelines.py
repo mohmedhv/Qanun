@@ -68,7 +68,7 @@ def version(version_id, number, number_in_chain, content, valid_from, valid_to,
 
 
 def source_for(text_id, number, printed_page):
-    base = {"loi-91-29": (JO_1991, "#page=4"),
+    base = {"loi-91-29": (JO_1991, f"#page={printed_page - 2160}"),
             "ordonnance-96-21": (JO_1996, f"#page={printed_page}"),
             "loi-17-11": (JO_2017, f"#page={printed_page}")}
     url, fragment = base[text_id]
@@ -169,11 +169,11 @@ def run():
             row["valid_to"] = None
             row["status"] = "in_force"
     additions.append(version(18, "73-4", 1, article_73_4_1991, "1991-12-27", "1996-07-11",
-                             "replaced", "loi-91-29", source_for("loi-91-29", "73-4", 2167),
+                             "replaced", "loi-91-29", source_for("loi-91-29", "73-4", 2168),
                              "verifie_jo_officiel"))
     evidence.append({
         "version_id": 18, "article_number": "73-4", "modifying_text_id": "loi-91-29",
-        "content_source_url": source_for("loi-91-29", "73-4", 2167), "content_printed_page": "2167-2168",
+        "content_source_url": source_for("loi-91-29", "73-4", 2168), "content_printed_page": "2168",
         "valid_from_basis": "JO n°68 published 1991-12-25; one clear day in Alger is 1991-12-26, effective 1991-12-27 under Civil Code article 4.",
         "date_rule_source": DATE_RULE, "review_date": "2026-11-27",
         "reviewer": "Codex documentary reconstruction; independent human review pending",
@@ -182,8 +182,8 @@ def run():
     })
     reviews.append({"modifying_text_id": "loi-91-29", "target_article": "73-4", "provision": "Art. 3",
                     "version_ids": "18", "full_wording_status": "reconstructed_from_official_insertion",
-                    "official_source_url": source_for("loi-91-29", "73-4", 2167),
-                    "source_pages": "2167-2168", "independent_review_status": "pending",
+                    "official_source_url": source_for("loi-91-29", "73-4", 2168),
+                    "source_pages": "2168", "independent_review_status": "pending",
                     "note": "The former 1991 wording is now stored separately from the 1996 amended text."})
 
     # Four 1996 modifications now have complete consolidated text in the timeline.

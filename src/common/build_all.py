@@ -53,8 +53,9 @@ def _run_p3_loader() -> tuple[bool, str]:
 def main() -> int:
     steps: list[tuple[str, Callable[[], tuple[bool, str]]]] = [
         ("build_db", _build_db),
-        ("chunks", lambda: _run_module("src.structuring.chunks")),
         ("P3 versions loader", _run_p3_loader),
+        ("supplemental articles", lambda: _run_module("src.structuring.supplemental_articles")),
+        ("chunks", lambda: _run_module("src.structuring.chunks")),
         ("src.structuring.validate", lambda: _run_module("src.structuring.validate")),
         ("src.versions.validate_versions", lambda: _run_module("src.versions.validate_versions")),
     ]
