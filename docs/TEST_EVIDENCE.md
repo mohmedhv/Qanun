@@ -1,9 +1,9 @@
 # Current full-suite result — 12 December 2026
 
-- Commit tested: `9603065` (`960306563ad29a5b63fb56e72c209733b46e6c6a`)
+- Commit tested: `7d451fd` (`7d451fd1da4ba9fb9c5acf10803761e6e8fd7b78`)
 - Environment: Windows, Python 3.11.9, project virtual environment
-- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-final -p no:cacheprovider`
-- Result: **223 passed, 0 failed** in 6.46 seconds.
+- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-final2 -p no:cacheprovider`
+- Result: **224 passed, 0 failed** in 5.51 seconds.
 
 The dated validation notes below are historical results from earlier commits.
 
