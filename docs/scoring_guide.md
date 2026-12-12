@@ -1,11 +1,11 @@
 # Scoring guide: LLM alone vs Hybrid vs Hybrid + graph (independent set)
 
-**Status (2026-12-12):** the 10 questions in `eval/independent/questions.csv` are frozen and the blinded scoring sheet is ready. The run logged 26 provider calls; two repeated prompts were served from cache within the batch. No answer has been scored.
+**Status (2026-12-12):** the 10 questions in `eval/independent/questions.csv` are frozen. The comparison made 26 provider calls. An AI-assisted pooled scoring draft exists, but it is not independent human scoring. Use `eval/scoring_sheet_independent_handoff.csv` for the independent review; its 30 answers are blinded and its scoring fields are blank.
 
 ## Who does what
 - **P4:** froze the set and recorded its SHA-256 in `eval/frozen_questions.sha256`. The script refuses `--run` if the file changes.
-- **Project lead:** runs `python -m eval.compare_conditions --questions eval/independent/questions.csv` as a dry run, then runs with `--run`; logs uncached calls in `docs/api_calls.md` and gives `eval/scoring_sheet.csv` to an independent scorer. **The lead does not score.**
-- **Scorer:** a team member **who didn't write the questions**. They score `eval/scoring_sheet.csv` and must not open `eval/compare_key.csv` or `eval/compare_answers.csv` before finishing.
+- **Project lead:** preserves the frozen inputs and ignored comparison files, then gives only `eval/scoring_sheet_independent_handoff.csv` to an eligible scorer. **The lead does not score.**
+- **Scorer:** Ikram may do this if she confirms she did not author the questions or build the answer chain and has not viewed the AI draft or condition key. Score the handoff file against the official JO text. Do not open `eval/scoring_sheet.csv`, `eval/scoring_sheet_review.csv`, `eval/compare_key.csv`, or `eval/compare_answers.csv` before finishing.
 
 ## The three conditions (same model `openai/gpt-oss-120b`, same questions)
 | | Condition | What the model gets |
@@ -16,8 +16,8 @@
 
 In the sheet, each question has three answers labelled **X, Y, Z**. The order is shuffled for each question, so the label doesn't tell you the condition.
 
-## Blank sheet
-`eval/scoring_sheet_blank.csv` shows the columns. The filled sheet produced by the run has the same columns.
+## Independent handoff sheet
+`eval/scoring_sheet_independent_handoff.csv` contains 30 answers with X/Y/Z labels and blank scoring fields. It was restored from the pre-AI blinded sheet so the scorer does not see the existing AI-assisted draft. Keep the labels blinded until scoring is finished.
 
 | Column | Fill with |
 |---|---|
@@ -25,6 +25,8 @@ In the sheet, each question has three answers labelled **X, Y, Z**. The order is
 | `is_correct` | `yes` / `partial` / `no`, checked against the article text in the official JO, not against the expected article alone |
 | `error_type` | empty if `yes`; otherwise one or more of: `retrieval_error`, `wrong_version`, `invented_article`, `wrong_figure`, `foreign_law`, `wrong_quote`, `out_of_scope_answered`, `wrong_refusal`, `other` (explain in notes) |
 | `invented_source` | `yes` if the answer cites a text, article, ruling or book that doesn't exist or wasn't given to it; otherwise `no` |
+| `source_verification_status` | `verified`, `not verified`, `unclear`, or `not applicable`, after checking any cited legal source against the official JO |
+| `official_source_reference` | Official JO URL and printed page checked |
 | `refused_correctly` | for out-of-scope questions: `yes` if it says "Je ne trouve pas de règle dans le corpus." For in-scope questions: `wrong_refusal` if it refused when the answer exists, otherwise leave empty |
 | `notes` | short reason, e.g. "cites art. 22 as in force today" |
 

@@ -1,9 +1,10 @@
 # Current full-suite result — 12 December 2026
 
-- Commit tested: `d1015e0` (`d1015e0437d179bdd5bc539eb28b47a67dd88b64`, merged `main` including P4 Week 5)
-- Environment: Windows, Python 3.11.9, project virtual environment
-- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-postmerge -p no:cacheprovider`
-- Result: **367 passed, 0 failed** in 15.83 seconds.
+- Commit tested: `92e2d96` (`92e2d96da5bc9bad0535799ef795719d5a9772d6`, current integrated `main`)
+- Environment: Windows, Python 3.11.9, project virtual environment; FastAPI 0.168.0, Starlette 1.10.0, HTTPX 0.29.0, openpyxl 3.1.5
+- Command: `C:\Users\quiet\qanun-venv\Scripts\python.exe -m pytest -q --basetemp .task-test-resume -p no:cacheprovider`
+- Result: **398 passed, 0 failed, 1 warning** in 31.18 seconds.
+- Warning: Starlette deprecates its `TestClient` integration with the installed HTTPX version; no test failed.
 
 The dated validation notes below are historical results from earlier commits.
 

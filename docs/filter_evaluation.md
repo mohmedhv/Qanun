@@ -4,7 +4,9 @@
 
 The 32 labels are a Codex-assisted first pass and need independent human verification before these figures are treated as gold-standard results. “Relevant” means the operative provisions regulate work/employment, labor relations, or worker social insurance; a mention of the labor ministry in a budget-transfer decree is not enough. The `yes` labels are Law 90-11 and the two social-security instruments (`decret-executif-26-258` and `decret-executif-26-257`).
 
-The requested eight-issue enriched sample could not be assembled from the local corpus. Only JO issues F2026052–F2026057 are present, and after removing overlap with the 30-row random sample only two records remained. Both are labeled `no`, so the enriched sample has no positive examples and its precision/recall are `n/a`. A teammate still needs to re-check five labels using `eval/filter_recheck_5.csv`; the metrics below are preliminary.
+The requested eight-issue enriched sample could not be assembled from the local corpus. Only JO issues F2026052–F2026057 are present, and after removing overlap with the 30-row random sample only two records remained. Both are labeled `no`, so the enriched sample has no positive examples and its precision/recall are `n/a`.
+
+An AI-assisted review of five rows recorded 4/5 agreement; decree 26-268 is the borderline disagreement. This is not independent human verification. Use `eval/filter_recheck_5_human_handoff.csv` for a fresh review; it omits the initial and AI labels and leaves space for an official source reference. The reviewer should read the full text, not only the 300-character excerpt. The metrics below remain preliminary until a human reviewer completes the handoff and the disagreement is adjudicated.
 
 Labeled texts: 32
 Relevant texts: 3
