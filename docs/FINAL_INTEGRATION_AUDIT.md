@@ -1,0 +1,39 @@
+# Final integration audit — Jurideazor
+
+## Scope and source
+Reviewed the uploaded Git archive of main (`349363cc24d769f7ff564b2f30099015d5c2bf42`), not other remote branches or a subsequent main. Professor's December 12 instructions prioritize demonstrating existing functionality, disclosure of AI assistance, repository/code/data/README and contribution history, no secrets, and a 15-minute live defence. Week 6 report, autonomous agent, mandatory real-tool integration and new legal features were cancelled. This overlay integrates existing functions; it does not extend legal scope.
+
+## Verified in the review environment
+- SQLite integrity_check = ok; foreign_key_check returned no violations.
+- 11 texts, 160 base article records (158 original Law 90-11, 1 inserted article 73-4 and 1 provision of Ordinance 97-03), 162 chunks, 89 relations, 52 versions covering 30 tracked articles, 79 amendment verification records. Graph summary: 263 nodes / 345 edges; relation verification varies.
+- Archive before overlay: 367 collected, 367 passed with BM25 diagnostic environment. Archived team report also records 367 passed at `d1015e0` on Windows.
+- After overlay: 383 passed (367 original + 12 UI contract tests + 4 corpus/demo integration tests). Offline environment; no actual E5 encoder or provider calls. No tests removed. JavaScript syntax passes.
+- Actual local FastAPI TestClient responses: greeting, article 73 version ID 2, article 73-4 on 1996-07-11 version ID 18, foreign-law refusal; each returned HTTP 200 and 0 model calls. Existing P5 chain refusal returned one step and 0 calls; dated question produced a real four-step dry-run with BM25, no cached answer. Saved cases/comparison and SQLite library/version/relations endpoints returned 200.
+- `eval.independent.validate_questions --check-frozen`: unchanged since freeze. The database, data manifests, retrieval code, threshold, frozen files and existing answer/evaluation artifacts are unchanged byte-for-byte relative to archive.
+- Archive scan: no `.env`, real `config.yaml`, or cache/llm files; no matches for common Groq, Gemini, GitHub, OpenAI-style secret or private-key patterns. Not a proof of secret-free entire Git history. Review staged files and GitHub secret scanning separately; never share keys.
+
+## Findings by workstream
+| Area | Evidence | Status / limitation |
+|---|---|---|
+| P1 collection | scripts, archive index, extracted texts, filter evaluation, OCR sample evidence | Filter sample 32 labels / 3 positives; threshold 3 precision .50, recall .667, preliminary AI-assisted annotations. Enriched sample has only 2 negatives; 5-label independent check not complete in this archive. Raw PDFs ignored, do not claim full corpus collection verified. |
+| P2 structure and graph | article/chunk manifests, SQL, graph CSV, tests | Original 158 preserved; 2 curated supplements. Graph contains 263 nodes/345 edges per stored summary; not all relations documentary-verified. Full text for every instrument not present. |
+| P3 versioning | 52 version records, 30 tracked articles, 79 amendment records, 19 recorded wording reviews | Explicit version/date/repeal checks pass. Ordinance 97-03 Article 2 has no version row; do not invent its interval. Original validation expected 158 total rows and failed after supplements. Inventory-aware repair now verifies original and curated supplemental records, including identities/content and supplemental source URLs/pages. The separate generic numbering validator should be run scoped: `python -m src.structure.validate_articles --text loi-90-11 --expect 159`; unscoped run correctly flags incomplete Ordinance coverage (Article 1 absent). |
+| P4 retrieval | BM25/E5/RRF/graph, evidence policy, frozen regression, PR #23 merged as shown by prior local Git output | Post-ingestion 5/7 Hit@5, 3/7 expected source-backed, 1/7 matching handoff, 1 unexpected, 5/7 answerable no handoff, 0/3 NONE false handoff. Conservative threshold retained. Equal ranking and incomplete temporal coverage documented, not solved. |
+| P5 answer/trace | `src/rag/chain.py`, four saved cases in `eval/chains`, `eval/rag_pipeline.py`, citation verifier | Existing rules/graph/retrieval/model/check chain implemented. Saved examples from Dec 4, not current live results. Chain returns text even when checks fail and uses limited number/quote checks; not claim-level legal approval. P4 evidence gate and P5 chain remain separate. Live provider calls not tested here. |
+| Evaluation | `eval/baseline_llm_alone.csv`, `eval/rag_answers.csv`, `eval/scoring_sheet.csv`, P4 reports | Historical 10-question hand-scored result: LLM alone 0 correct /4 partial /6 wrong, RAG 4 correct /2 partial /4 wrong. Independent 10 questions x 3 conditions = 30 answer rows, zero scored in archive; not 30 distinct fully evaluated RAG questions. Independent scorer must complete blind scoring before decoding. No new accuracy claims. |
+| Model | config/example, `docs/api_calls.md`, `docs/scoring_guide.md` | Repo says teacher-approved Groq `openai/gpt-oss-120b`, 61 logged calls. Original CDC specified Gemini; confirm later authorization with team/teacher. No provider replacement. |
+| UI | Jurideazor overlay | History (local opt-in), P4 evidence, library, versions, relations, P4 evaluation, existing P5 saved and live cache/dry-run presentation, historical side-by-side comparisons. Final live integration/visual checks on team PC still required. |
+
+## Before submission
+1. Check latest origin/main and open PRs; do not merge unrelated old branches. Preserve existing UI checkpoint, synchronize current branch, apply overlay, test. Get review from team before merging UI PR.
+2. Ensure current teacher-approved model/config and local E5 weights are available; do a deliberate public legal question live if authorized. Test exact lookup, historical lookup, out-of-scope refusal, saved cases, citations, comparison and evaluation rerun. Record real results and limits. No API calls were made by this audit.
+3. Complete independent blind scoring with a qualified teammate; show pending status if not complete. Keep comparison key separate. Preserve frozen question inputs. Check final README/AI usage and all five members' commits with Git (archive cannot prove full history).
+4. Submit Week 5 report and Git repository before 12:00 on Dec 12, 2026. Submit slides before defence. Do not spend remaining time on optional new features.
+
+## Patch boundary
+Only existing `README.md`, `docs/AI_USAGE.md`, `src/structuring/validate.py`, `src/versions/validate_versions.py` modified; added inventory checker and Jurideazor UI/docs/tests. The old Streamlit scaffold `src/ui/app.py` is not used. No direct remote edits or merge performed. UI uses existing P5 chain as research demonstration, not a new legal reasoning model.
+
+## December 12 delivery update
+The newly uploaded archive has the same base commit 349363cc24d769f7ff564b2f30099015d5c2bf42. Current UI history files were compared with the overlay; existing history retained. P2 PR #24 is not merged in this snapshot. The separate evaluation branch `eval/final-human-review` was pushed at fa0b204. Its AI-assisted draft has 10 yes, 10 partial, 10 no; 19 source flags pending, IQ10 unresolved. Five filter labels: 4 agree, one borderline disagreement. Original key and answer files are Git-ignored and absent locally according to the user's terminal. No per-condition metrics can be certified without them.
+
+Current archive verification: 15 UI/integration tests passed; one live-chain test deselected because rank_bm25 is unavailable in this runtime. JavaScript syntax check, both inventory/version validators, and frozen-question check passed. Full suite and E5/live provider not rerun here. Previous 383-pass result above is historical, not a claim about this new overlay.

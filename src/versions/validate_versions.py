@@ -289,12 +289,14 @@ def validate_versions() -> int:
         problems += repeal_problems
 
     # 8. Vérification de la non-régression sur le corpus d'articles (158 articles originaux)
-    art_count = cur.execute("SELECT COUNT(*) FROM articles").fetchone()[0]
-    if art_count == 158:
-        print("OK      Corpus initial des articles préservé (158 articles conformes).")
+    from src.structuring.article_inventory import check_inventory
+    inventory_errors, original_count, supplemental_count = check_inventory(con)
+    if inventory_errors:
+        for issue in inventory_errors:
+            print("ANOMALY", issue)
+        problems.extend(inventory_errors)
     else:
-        print(f"ANOMALY Altération de la table articles : {art_count} articles au lieu de 158.")
-        problems.append("corrupted_articles_count")
+        print(f"OK      Corpus initial préservé : {original_count} articles originaux + {supplemental_count} compléments documentés.")
 
     # 9. Bilan final
     con.close()

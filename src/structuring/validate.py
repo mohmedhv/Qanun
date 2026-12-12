@@ -1,5 +1,5 @@
 """Step 4 - Validate the corpus. Prints OK / ANOMALY lines. Exit code 1 if any anomaly.
-Usage:  python src/structuring/validate.py
+Usage:  python -m src.structuring.validate
 """
 import sqlite3
 import sys
@@ -10,9 +10,14 @@ EXPECTED = 158
 
 
 def main() -> int:
+    from src.structuring.article_inventory import check_inventory
     con = sqlite3.connect(DB)
-    rows = con.execute("SELECT sort_key, number, content, parent_title FROM articles ORDER BY sort_key").fetchall()
-    problems = []
+    rows = con.execute("SELECT sort_key, number, content, parent_title FROM articles WHERE text_id='loi-90-11' AND suffix IS NULL ORDER BY sort_key").fetchall()
+    problems, original_count, supplement_count = check_inventory(con)
+    print(f"Inventory: {original_count} original + {supplement_count} supplemental articles")
+    for issue in problems:
+        print("ANOMALY", issue)
+    con.close()
 
     count = len(rows)
     print(f"{'OK     ' if count == EXPECTED else 'ANOMALY'} article count = {count} (expected {EXPECTED})")

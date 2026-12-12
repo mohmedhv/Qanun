@@ -1,0 +1,1 @@
+"""Local Jurideazor demonstration interface."""
