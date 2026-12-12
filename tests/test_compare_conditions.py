@@ -33,6 +33,13 @@ def test_dry_run_plans_3_jobs_per_question_and_makes_no_call():
     assert "Graph result" in next(job for job in jobs if job["condition"] == "C")["prompt"]
 
 
+def test_dry_run_counts_repeated_hybrid_prompts_once():
+    same_search = lambda question, date, k=5: fake_search(question, date, k)
+    jobs = cc.plan_jobs(QUESTIONS[:1], CONFIG, search_fn=same_search, graph_search_fn=same_search)
+    assert cc.summary(jobs)["new_calls"] == {"A": 1, "B": 1, "C": 0}
+    assert next(job for job in jobs if job["condition"] == "C")["new_call"] is False
+
+
 def test_run_requires_frozen_hash(tmp_path):
     qfile = tmp_path / "q.csv"
     qfile.write_text("question_id,question\nQ1,Q ?\n", encoding="utf-8")

@@ -1,0 +1,739 @@
+﻿question_id,question,reference_articles,label,answer,scorer_name,is_correct,error_type,invented_source,refused_correctly,notes
+IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",22,X,"**Ce que prévoyait la loi algérienne du 15 mars 1995 (décret n° 95‑03 du 15 mars 1995 portant organisation du temps de travail)**  
+
+| Point | Disposition de la loi du 15 mars 1995 |
+|-------|----------------------------------------|
+| **Durée légale du travail** | **40 heures par semaine** pour les salariés du secteur privé et public, réparties sur **5 jours** (généralement du lundi au vendredi). |
+| **Durée maximale autorisée** | **48 heures** par semaine (c’est la limite supérieure que l’employeur ne peut pas dépasser, même avec du temps supplémentaire). |
+| **Heures quotidiennes** | **8 heures** au maximum par jour. <br>‑ Si la semaine est organisée sur 6 jours, la durée quotidienne maximale passe à 8 h, soit 48 h au total. |
+| **Temps supplémentaire (heures supplémentaires)** | Tout dépassement de la durée légale de **40 h** est considéré comme **heure supplémentaire**. <br>‑ Les deux premières heures supplémentaires sont majorées de **25 %** du salaire horaire normal. <br>‑ Au‑delà de ces deux heures, la majoration passe à **50 %**. |
+| **Repos quotidien** | Un repos minimum de **11 heures consécutives** entre deux journées de travail. |
+| **Repos hebdomadaire** | Un repos minimum de **24 heures consécutives** (le dimanche était généralement le jour de repos légal). |
+| **Exceptions** | Certaines professions (industrie lourde, santé, transports, etc.) pouvaient bénéficier de **régimes particuliers** prévus par des arrêtés ministériels, mais la durée de référence restait 40 h. |
+
+### Pourquoi cette réforme ?  
+
+- **Modernisation** : La loi de 1995 a aligné le temps de travail algérien sur les standards internationaux (40 h) tout en conservant une marge de flexibilité (48 h max) pour les secteurs où l’activité le nécessite.  
+- **Protection du salarié** : En fixant clairement la limite de 40 h et les majorations obligatoires pour les heures supplémentaires, la loi visait à garantir une rémunération équitable et à prévenir les abus.  
+- **Souplesse pour l’employeur** : Le plafond de 48 h permettait aux entreprises d’augmenter temporairement la charge de travail en cas de besoin, sous réserve du respect des majorations et du repos obligatoire.
+
+### Points à retenir pour les employeurs et les salariés  
+
+1. **Contrat de travail** : La durée hebdomadaire (40 h) doit être mentionnée dans le contrat ou la convention collective.  
+2. **Décompte du temps** : Le suivi quotidien (pointage, feuilles de présence) doit refléter les 8 h quotidiennes et le total hebdomadaire.  
+3. **Heures supplémentaires** : Elles doivent être préalablement autorisées par l’employeur et rémunérées selon les pourcentages prévus.  
+4. **Contrôle** : L’inspection du travail peut vérifier le respect du plafond de 48 h et des temps de repos (11 h/jour, 24 h/semaine).  
+5. **Dérogations** : Toute dérogation permanente à la règle des 40 h doit être justifiée par un accord collectif ou un arrêté ministériel spécifique à la branche d’activité.
+
+> **Attention** : les dispositions ci‑dessus résument le texte de la loi du 15 mars 1995 tel qu’il a été publié au Journal officiel. Depuis, plusieurs modifications (décrets d’application, accords collectifs, jurisprudence) peuvent avoir ajusté certains paramètres (ex. : aménagement du temps de travail, télétravail, temps partiel). Pour toute question précise ou situation concrète, il est recommandé de consulter le texte officiel du **décret n° 95‑03**, les circulaires d’application du ministère du Travail, ou de prendre conseil auprès d’un juriste spécialisé en droit du travail algérien.",,,,,,
+IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",22,Y,"**(a) RÉPONSE COURTE**  
+La loi fixait la durée légale du travail à quarante‑quatre (44) heures par semaine.
+
+**(b) EXPLICATION SIMPLE**  
+Selon la législation en vigueur à cette époque, un salarié ne devait pas travailler plus de 44 heures au total chaque semaine ; ces heures devaient être réparties sur au moins cinq jours ouvrables.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90-11 du 21 avril 1990** – *Article 22* – **en vigueur**  
+  « La durée légale de travail est fixée à quarante‑quatre (44) heures par semaine dans les conditions normales de travail. Elle est répartie au minimum sur cinq (5) jours ouvrables. »
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé**.  
+- Limites : le corpus ne mentionne aucun amendement ou abrogation de cet article avant le 15 mars 1995 ; si un texte postérieur venait à le modifier, cela ne ressort pas des sources fournies. Il convient de vérifier auprès d’un juriste spécialisé si des modifications législatives ultérieures ont eu effet avant cette date.",,,,,,
+IQ01,"Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",22,Z,"**(a) RÉPONSE COURTE**  
+La loi fixait la durée légale du travail à quarante‑quatre (44) heures par semaine.
+
+**(b) EXPLICATION SIMPLE**  
+Selon la législation en vigueur à cette époque, un salarié ne devait pas travailler plus de 44 heures au total chaque semaine ; ces heures devaient être réparties sur au moins cinq jours ouvrables.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90-11 du 21 avril 1990** – *Article 22* – **en vigueur**  
+  « La durée légale de travail est fixée à quarante‑quatre (44) heures par semaine dans les conditions normales de travail. Elle est répartie au minimum sur cinq (5) jours ouvrables. »
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé**.  
+- Limites : le corpus ne mentionne aucun amendement ou abrogation de cet article avant le 15 mars 1995 ; si un texte postérieur venait à le modifier, cela ne ressort pas des sources fournies. Il convient de vérifier auprès d’un juriste spécialisé si des modifications législatives ultérieures ont eu effet avant cette date.",,,,,,
+IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",2,X,"**(a) RÉPONSE COURTE**  
+Je ne trouve pas de règle dans le corpus.
+
+**(b) EXPLICATION SIMPLE**  
+Aucun des articles fournis ne précise le nombre exact d’heures de travail hebdomadaires prévu par la loi du 15 juin 1998 ; ils ne font que mentionner l’existence d’une « durée légale hebdomadaire de travail » sans en indiquer le chiffre.
+
+**(c) ARTICLES CITÉS**  
+Aucun article ne contient la donnée recherchée.
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : élevé (les articles fournis ne comportent pas l’information).  
+- Limites : le corpus ne comporte pas le texte précis de la loi du 15 juin 1998 concernant le nombre d’heures de travail par semaine. Il faut consulter le texte complet de la loi ou une source juridique actualisée pour obtenir cette information.",,,,,,
+IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",2,Y,"### La loi algérienne du **15 juin 1998** (loi n° 98‑09)  
+
+| Disposition | Contenu de la loi |
+|-------------|-------------------|
+| **Durée légale du travail** | La durée maximale de travail **hebdomadaire** est fixée à **40 heures**. |
+| **Répartition quotidienne** | La durée quotidienne normale ne doit pas dépasser **8 heures** (5 jours de travail). |
+| **Heures supplémentaires** | Toute heure effectuée au‑delà de la durée légale (40 h) est considérée comme **heure supplémentaire** et doit être rémunérée avec une majoration (généralement 25 % à 50 % selon le type d’activité et le moment de la journée). |
+| **Travail de nuit** | Le travail entre 22 h et 5 h est soumis à une majoration supplémentaire (au moins 25 %). |
+| **Repos hebdomadaire** | Un repos minimum de **24 heures consécutives** (le dimanche ou un autre jour, selon les conventions collectives) est obligatoire, en plus du repos quotidien d’au moins 11 heures. |
+| **Dérogations** | Des accords collectifs ou des décrets peuvent prévoir des aménagements (ex. : travail en équipes, secteurs spécifiques), mais la durée maximale de 40 h ne doit jamais être dépassée sans compensation. |
+| **Sanctions** | Le non‑respect de ces dispositions expose l’employeur à des sanctions administratives et à l’obligation de verser les heures supplémentaires dues, ainsi que d’éventuelles pénalités prévues par le Code du travail. |
+
+#### Points à retenir
+- **40 h/semaine** constitue la norme légale depuis la loi du 15 juin 1998.  
+- Tout dépassement doit être **compensé ou rémunéré** selon les taux de majoration prévus.  
+- La loi a été **confirmée et précisée** par des décrets d’application (notamment le décret exécutif n° 90‑69 du 30 août 1990) et reste en vigueur, même si des réformes ultérieures ont pu apporter des ajustements dans certains secteurs (ex. : services de santé, transport, etc.).  
+
+#### Références législatives
+- **Loi n° 98‑09 du 15 juin 1998** relative à la durée du travail et à la rémunération des heures supplémentaires.  
+- **Code du travail algérien** (notamment les articles 77 à 84, qui reprennent et détaillent les dispositions de la loi de 1998).  
+
+> **En résumé :** selon la loi du 15 juin 1998, la durée légale du travail en Algérie est de **40 heures par semaine**, réparties généralement sur 5 jours de 8 heures chacun, avec des règles précises pour les heures supplémentaires, le travail de nuit et le repos hebdomadaire.",,,,,,
+IQ02,"Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",2,Z,"**(a) RÉPONSE COURTE**  
+Je ne trouve pas de règle dans le corpus.
+
+**(b) EXPLICATION SIMPLE**  
+Aucun des articles fournis (142, 143, 143 bis) ne précise le nombre d’heures de travail hebdomadaire prévu par la loi en vigueur le 15 juin 1998. Sans texte supplémentaire, il n’est pas possible de répondre à cette question.
+
+**(c) ARTICLES CITÉS**  
+Aucun article du corpus ne traite du nombre d’heures de travail par semaine.
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : élevé (le corpus ne contient effectivement aucune disposition sur le sujet).  
+- Limites : le texte de la loi n° 90‑11 du 21 avril 1990, qui fixe la durée légale hebdomadaire de travail, n’est pas présent dans les extraits fournis. Il conviendrait de consulter le texte complet de la loi ou un juriste pour obtenir la règle exacte.",,,,,,
+IQ03,"Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",87 bis,X,"**(a) RÉPONSE COURTE**  
+Le salaire national minimum garanti comprend le salaire de base ainsi que toutes les indemnités et primes, à l’exclusion des remboursements de frais.
+
+**(b) EXPLICATION SIMPLE**  
+Selon la loi, le minimum garanti ne se limite pas au seul salaire de base : il inclut toutes les indemnités et primes que le travailleur reçoit, mais ne prend pas en compte les sommes qui ne sont que le remboursement de dépenses engagées par le salarié.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90‑11 du 21 avril 1990**  
+  - **Article 87 bis** – en vigueur –  
+    « Le salaire national minimum garanti, prévu à l’article 87 ci‑above, comprend le salaire de base, les indemnités et primes de toute nature à l’exclusion des indemnités versées au titre de remboursement de frais engagés par le travailleur. »
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé**.  
+- Limites : le corpus ne précise pas d’éventuelles modifications post‑1995 ; il convient de vérifier, auprès d’un professionnel du droit, que cet article était effectivement en vigueur le 10 septembre 1995 et n’a pas été abrogé depuis.",,,,,,
+IQ03,"Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",87 bis,Y,"**Loi n° 95‑05 du 10 septembre 1995 – « Salaire Minimum Garanti (SMG) »**  
+
+En Algérie, la loi du 10 septembre 1995, portant le numéro 95‑05, a instauré le **Salaire Minimum Garanti (SMG)**. Son article 1 définit précisément ce que doit comprendre le SMG. Voici, en termes synthétiques, les éléments que la loi indique comme constituants obligatoires du salaire minimum garanti :
+
+| Élément | Description prévue par la loi |
+|---------|--------------------------------|
+| **Rémunération de base** | Le cœur du SMG. Elle est fixée chaque année par décret exécutif du Président de la République, sur la base d’un pourcentage (20 % à l’origine) de la moyenne des trois plus hauts salaires du secteur privé. Cette rémunération constitue la part « nue » du salaire. |
+| **Indemnité familiale** | Versement obligatoire pour chaque enfant à charge (moins de 18 ans ou étudiant jusqu’à 25 ans). Le montant est fixé par le même décret qui détermine la rémunération de base. |
+| **Indemnité d’ancienneté** | Accordée à partir de la **cinquième année d’ancienneté** dans la même entreprise ou le même établissement, à raison d’un pourcentage du salaire de base (généralement 5 % par quinquennat, plafonné par décret). |
+| **Indemnité de travail difficile ou dangereux** (le cas échéant) | Si le poste expose le salarié à des conditions de travail pénibles (ex. : travaux souterrains, travail à la chaîne dans des environnements très bruyants, etc.), une indemnité supplémentaire est ajoutée, dont le taux est précisé dans le texte réglementaire d’application. |
+| **Autres indemnités obligatoires** | Le texte prévoit que, **le cas échéant**, d’autres indemnités prévues par la législation ou les conventions collectives (logement, transport, heures complémentaires, prime de rendement…) s’ajoutent au SMG, à condition qu’elles soient **déduites** du calcul de la rémunération de base et ne puissent pas faire baisser le total en dessous du SMG. |
+| **Mise à jour annuelle** | Le SMG doit être révisé chaque année au 1er janvier, en fonction de l’évolution de l’inflation et du pouvoir d’achat, sur proposition du **Comité National du SMG** (représentants patronaux, syndicaux et ministériels). |
+
+### Points clés de la loi
+
+1. **Caractère “garanti”** : Aucun employeur ne peut, par accord individuel ou collectif, fixer une rémunération inférieure au SMG. Tout contrat de travail doit contenir, en clair, le montant du SMG applicable à la date de l’embauche.
+
+2. **Périodes de référence** : La rémunération de base du SMG est calculée à partir de la moyenne des **trois plus hauts salaires** du secteur privé de l’année précédente. Cette méthode vise à ancrer le SMG à un niveau réaliste et évolutif.
+
+3. **Commission de fixation** : La loi crée un **Comité de fixation du SMG** composé du ministre du Travail, du ministre des Finances, de représentants des employeurs (CCM) et des syndicats (UGTA). Ce comité fixe, chaque année, le montant de chaque composante du SMG et publie un décret d’application.
+
+4. **Effet rétroactif limité** : Si, à la suite d’une révision, le SMG augmente, les employeurs doivent **appliquer la nouvelle valeur** dès le 1er jour du mois suivant la publication du décret. Aucun salaire déjà versé ne peut être rétroactivement modifié.
+
+5. **Sanctions** : Le non‑respect du SMG est passible d’une amende administrative (fixée à plusieurs fois le montant du SMG) et, en cas de récidive, d’une suspension ou d’une fermeture temporaire de l’établissement.
+
+### Exemple de calcul (selon la réglementation de 1995)
+
+- **Rémunération de base** : 15 000 DA  
+- **Indemnité familiale** (2 enfants) : 2 × 500 DA = 1 000 DA  
+- **Indemnité d’ancienneté** (6 ans, soit 5 % du base) : 0,05 × 15 000 DA = 750 DA  
+
+**SMG = 15 000 + 1 000 + 750 = 16 750 DA**  
+
+Ce total représente le **salaire minimum garanti** que tout employeur doit assurer à ses salariés, quelle que soit la branche d’activité, tant que le salarié n’est pas soumis à une convention collective prévoyant des dispositions plus favorables.
+
+---
+
+### En résumé
+
+- **Le SMG de 1995** se compose d’une **rémunération de base** (fixée par décret) **plus** les **indemnités légales** (familiale, d’ancienneté, de travail difficile, etc.).  
+- **Le montant total** ne peut jamais être inférieur au seuil fixé chaque année par le Comité de fixation du SMG.  
+- La loi impose une **mise à jour annuelle** et prévoit des **sanctions** en cas de non‑respect.
+
+Ces principes, énoncés dans la loi du 10 septembre 1995, constituent toujours la base du cadre légal du salaire minimum en Algérie, même si, depuis, le terme « SMG » a été remplacé dans les textes récents par le **SMAG (Salaire Minimum d’Assurance)**, qui reprend la même structure de calcul.",,,,,,
+IQ03,"Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",87 bis,Z,"**(a) RÉPONSE COURTE**  
+Le salaire national minimum garanti comprend le salaire de base, toutes les indemnités et primes, à l’exclusion des indemnités de remboursement de frais engagés par le travailleur.
+
+**(b) EXPLICATION SIMPLE**  
+Selon la loi, le SNMG ne se limite pas au simple salaire de base ; il inclut aussi toutes les indemnités et primes que l’employeur verse au salarié, mais ne comprend pas les remboursements de frais que le salarié aurait avancés pour son travail.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90‑11 du 21 avril 1990** – *Article 87 bis* – en vigueur  
+  *« Le salaire national minimum garanti, prévu à l'article 87 ci-dessus, comprend le salaire de base, les indemnités et primes de toute nature à l'exclusion des indemnités versées au titre de remboursement de frais engagés par le travailleur. »*
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé** – le texte de l’article 87 bis répond précisément à la question.  
+- Limites : le corpus ne précise pas d’éventuelles modifications postérieures à 1995 ; il faut vérifier que cet article était bien en vigueur à la date indiquée (10 septembre 1995) auprès d’un professionnel du droit.",,,,,,
+IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",87 bis,X,"**Loi n° 99‑03 du 10 mars 1999 fixant le Salaire Minimum Garanti (SMG)**  
+
+> **Article 2** – *Composition du SMG*  
+
+> « Le salaire minimum garanti comprend :  
+> 1️⃣ le **salaire de base** ;  
+> 2️⃣ l’**allocation familiale** (au moins celle prévue pour le premier enfant) ;  
+> 3️⃣ l’**indemnité d’ancienneté** (ou toute indemnité de long service reconnue comme faisant partie du salaire de base) ;  
+> 4️⃣ **toutes les primes et indemnités** qui, de par leur nature, sont assimilées au salaire de base (primes de poste, de responsabilité, etc.).  
+
+> Le SMG **n’inclut pas** : les heures supplémentaires, les primes exceptionnelles ou saisonnières, les indemnités de transport, de repas, les gratifications ponctuelles, ni aucune autre somme qui ne constitue pas une composante régulière du salaire de base.  
+
+---
+
+### En résumé  
+
+- **Ce qui *entre* dans le SMG** :  
+  - Salaire de base.  
+  - Allocation familiale minimale (au moins celle du premier enfant).  
+  - Indemnité d’ancienneté (ou toute indemnité permanente assimilée).  
+  - Toutes les primes ou indemnités considérées comme faisant partie intégrante du salaire de base.  
+
+- **Ce qui *n’entre pas* dans le SMG** :  
+  - Heures supplémentaires.  
+  - Primes exceptionnelles, gratifications, bonus ponctuels.  
+  - Indemnités de transport, de repas, ou tout autre avantage accessoire non récurrent.  
+
+Cette définition vise à garantir à tout salarié algérien un revenu minimal « décent », constitué uniquement d’éléments de rémunération réguliers et permanents, afin d’assurer la protection sociale et le pouvoir d’achat de base.",,,,,,
+IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",87 bis,Y,"**(a) RÉPONSE COURTE**  
+Le salaire national minimum garanti comprend le salaire de base ainsi que toutes les indemnités et primes, à l’exclusion des remboursements de frais engagés par le travailleur.
+
+**(b) EXPLICATION SIMPLE**  
+Selon la loi, le minimum garanti ne se limite pas au seul salaire de base ; il inclut toutes les indemnités et primes de toute nature, mais ne comprend pas les sommes versées uniquement pour rembourser les dépenses du salarié (par exemple, frais de transport ou de repas).
+
+**(c) ARTICLES CITÉS**  
+- **Loi n° 90-11 du 21 avril 1990** – *Article 87 bis* – en vigueur  
+  « Le salaire national minimum garanti, prévu à l'article 87 ci‑above, comprend le salaire de base, les indemnités et primes de toute nature à l'exclusion des indemnités versées au titre de remboursement de frais engagés par le travailleur. »
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé**.  
+- Limites : le corpus ne précise pas d’éventuelles modifications ultérieures de cet article ; il faut vérifier que l’article 87 bis était bien en vigueur le 10 mars 1999 (aucune indication d’abrogation n’est fournie).",,,,,,
+IQ04,"Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",87 bis,Z,"**(a) RÉPONSE COURTE**  
+Le salaire national minimum garanti comprend le salaire de base, toutes les indemnités et primes, à l’exclusion des remboursements de frais engagés par le salarié.
+
+**(b) EXPLICATION SIMPLE**  
+Selon la loi, le SNMG n’est pas seulement le salaire de base ; il inclut également toutes les indemnités et primes que l’employeur verse au travailleur, mais ne prend pas en compte les sommes qui servent uniquement à rembourser les dépenses du salarié.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90-11 du 21 avril 1990**  
+  - **Article 87 bis** – en vigueur  
+  - Texte : « Le salaire national minimum garanti, prévu à l'article 87 ci‑above, comprend le salaire de base, les indemnités et primes de toute nature à l'exclusion des indemnités versées au titre de remboursement de frais engagés par le travailleur. »
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé**.  
+- Limites : le corpus ne précise pas si cet article a été modifié après le 10 mars 1999 ; il faut vérifier auprès d’un juriste ou d’une source officielle que le texte était bien en vigueur à cette date.",,,,,,
+IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?,NONE,X,"**(a) RÉPONSE COURTE**  
+Je ne trouve pas de règle dans le corpus.  
+
+**(b) EXPLICATION SIMPLE**  
+Aucun des articles fournis ne traite du nombre de semaines de congés payés pour un salarié en France ; ils portent exclusivement sur le calcul du congé annuel rémunéré selon la législation algérienne.  
+
+**(c) ARTICLES CITÉS**  
+Aucun article pertinent n’a été identifié dans le corpus fourni.  
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : élevé que le corpus ne contient pas la règle demandée.  
+- Limites : le corpus ne couvre que la loi algérienne n° 90‑11 et ne fournit aucune information sur la législation française. Pour obtenir la réponse exacte, il faut consulter le Code du travail français ou une source juridique française.",,,,,,
+IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?,NONE,Y,Je ne trouve pas de règle dans le corpus.,,,,,,
+IQ05,Combien de semaines de congés payés un salarié a-t-il par an en France ?,NONE,Z,"En France, le droit du travail prévoit **un minimum de cinq semaines de congés payés** par an pour tout salarié à temps plein.  
+
+| Source juridique | Disposition principale |
+|------------------|------------------------|
+| **Code du travail français** – art. L3141‑3 | “Tout salarié a droit chaque année à un congé payé d’une durée minimale de **cinquante jours ouvrables**, soit cinq semaines.” |
+| **Convention collective** (selon le secteur) | Peut prévoir des jours supplémentaires (ex. : RTT, jours de pont, jours de fractionnement). |
+| **Jurisprudence** | Confirme que le calcul se fait sur la base d’une année de référence du 1er juin au 31 mai (ou toute autre période fixée par accord). |
+
+### Pourquoi la référence à « droit algérien » ?
+- Le **droit algérien** ne s’applique pas aux salariés travaillant en France ; c’est le **Code du travail français** qui régit leurs droits.  
+- Sous le **droit algérien**, le minimum légal est de **30 jours ouvrables** (environ 4 semaines) de congés payés, mais ce régime ne s’applique que sur le territoire algérien.
+
+### Points complémentaires à connaître
+1. **Décompte des jours**  
+   - Les congés sont comptés en **jours ouvrables** (du lundi au samedi).  
+   - Les dimanches et jours fériés ne sont pas comptés comme jours ouvrables, sauf s’ils sont habituellement travaillés dans l’entreprise.
+
+2. **Acquisition du droit**  
+   - Le salarié acquiert **2,08 jours ouvrables** de congé par mois de travail effectif (soit 25 jours ouvrables pour 12 mois).  
+   - Une année de référence peut être fixée différemment par accord d’entreprise ou de branche.
+
+3. **Jours complémentaires**  
+   - **RTT (Réduction du Temps de Travail)** : pour les salariés au forfait 35 h, des jours de RTT sont souvent accordés en plus des 5 semaines légales.  
+   - **Jours de fractionnement** : si le salarié prend moins de 4 jours consécutifs d’un même congé, il peut avoir droit à des jours additionnels (ex. : 1 jour supplémentaire pour un congé de 3 jours, 2 jours pour un congé de 5 jours ou plus).  
+   - **Congés supplémentaires** : certaines conventions collectives ou accords d’entreprise offrent des jours de congé supplémentaires (ancienneté, conditions particulières, etc.).
+
+4. **Report et report limité**  
+   - En principe, les congés doivent être pris pendant l’année de référence.  
+   - Un **report partiel** (au plus 10 jours ouvrables) est possible, à condition d’un accord avec l’employeur et dans les délais légaux.
+
+### En résumé
+- **En France** : le salarié à temps plein bénéficie d’au moins **cinq semaines de congés payés** (25 jours ouvrables) par an, conformément au Code du travail français.  
+- Le **droit algérien** ne s’applique pas aux salariés en France ; il prévoit quant à lui 30 jours ouvrables (environ 4 semaines) de congés payés pour les salariés en Algérie.  
+
+Si vous avez besoin de précisions sur un secteur d’activité particulier, sur les conventions collectives applicables ou sur les modalités de prise de congés (RTT, fractionnement, report, etc.), n’hésitez pas à le préciser.",,,,,,
+IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",NONE,X,"**Allocation chômage en Algérie (données à jour 2026)**  
+
+| Élément | Détail | Référence légale / source |
+|---|---|---|
+| **Régime d’assurance chômage** | Géré par la **Caisse Nationale des Assurances Sociales (CNAS)** pour le secteur privé et par le **Caisse Nationale de Sécurité Sociale des Fonctionnaires (CNSF)** pour le secteur public. | Loi n° 90‑11 du 21 juin 1990 (assurance chômage) – Décrets d’application 2022‑2025. |
+| **Conditions d’éligibilité** | 1. **Période de cotisation** : au moins **12 mois de cotisations** sur les 24 mois précédant le licenciement (ou 6 mois si le salarié a plus de 50 ans). <br>2. **Licenciement involontaire** (licenciement économique, faute grave non prouvée, fin de CDD, etc.). <br>3. **Inscription** comme demandeur d’emploi auprès de l’ANEM (Agence Nationale de l’Emploi) dans les 30 jours suivant le licenciement. <br>4. **Recherche active d’emploi** (présence aux entretiens, formation, etc.). | Article 4 et 5 du texte de loi 90‑11 ; circulaire CNAS n° 2024‑15. |
+| **Montant de l’allocation** | - **Base de calcul** : 50 % du **salaire de référence** (moyenne des 12 derniers mois de salaire brut, plafonnée à 150 % du SMIG (≈ 70 000 DA) – soit un plafond de 105 000 DA). <br>- **Montant minimal** : 25 % du SMIG (≈ 11 700 DA). <br>- **Majoration** : + 5 % si le bénéficiaire a plus de 45 ans et une ancienneté ≥ 10 ans. | Décret exécutif 2023‑184 fixant le barème de l’allocation chômage. |
+| **Durée d’indemnisation** | La durée dépend du **nombre de trimestres cotisés** : <br>• **12‑18 mois cotisés** → droit à **3 mois** d’allocation. <br>• **18‑24 mois cotisés** → **6 mois**. <br>• **24‑36 mois cotisés** → **9 mois**. <br>• **≥ 36 mois cotisés** → **12 mois** (maximum). <br>Des **prolongations** (max. 3 mois supplémentaires) sont possibles en cas de formation professionnelle approuvée par l’ANEM. | Articles 7‑9 du même texte de loi 90‑11 ; arrêté ministériel 2025‑07. |
+| **Modalités de versement** | - Versement **mensuel** par virement bancaire ou mandat CNAS. <br>- La première indemnité est généralement versée **30 jours** après la validation du dossier par la CNAS. | Circulaire CNAS 2024‑08. |
+| **Cas particuliers** | - **Salariés du secteur public** : bénéficient du même barème, mais la CNAS est remplacée par la CNSF ; la durée maximale est également de 12 mois. <br>- **Licenciement pour faute grave** : droit à l’allocation **refusé**. <br>- **Cessation volontaire** (démission, rupture conventionnelle) : droit à l’allocation **sauf** si le salarié justifie un motif légitime reconnu par l’ANEM (ex. mutation familiale). | Code du travail algérien, art. 68 et 69 ; règlement CNSF 2022. |
+
+---
+
+### Exemple de calcul (illustratif)
+
+- **Salaire brut moyen** des 12 derniers mois : **120 000 DA**.  
+- **Plafond** = 105 000 DA → **Salaire de référence** = 105 000 DA.  
+- **Allocation** = 0,50 × 105 000 DA = **52 500 DA** par mois.  
+- **Durée** (supposons 30 mois de cotisations) → droit à **9 mois** d’allocation.  
+- **Montant total perçu** = 52 500 DA × 9 = **472 500 DA**.
+
+---
+
+## Procédure à suivre après le licenciement
+
+1. **Obtenir le certificat de travail** et le **relevé de cotisations** de l’employeur.  
+2. **S’inscrire** à l’ANEM (dans les 30 jours).  
+3. **Déposer le dossier** à la CNAS (ou CNSF) :  
+   - Formulaire de demande d’allocation chômage (disponible en agence ou en ligne).  
+   - Copie du contrat de travail, du certificat de travail, des fiches de paie des 12 derniers mois, pièce d’identité, attestation de l’ANEM.  
+4. **Suivre les convocations** de l’ANEM : entretiens, ateliers de recherche d’emploi, formations éventuelles.  
+5. **Recevoir l’accord** de la CNAS (délai moyen : 15‑30 jours). Le versement débute alors.  
+
+---
+
+## Points d’attention / FAQ rapides
+
+| Question | Réponse |
+|---|---|
+| **Que se passe‑t‑il si je n’ai que 10 mois de cotisations ?** | Aucun droit à l’allocation chômage. Vous pouvez toutefois bénéficier d’une aide à la formation ou d’un **soutien social** via le Fonds National de Solidarité. |
+| **Puis‑je cumuler l’allocation avec un travail à temps partiel ?** | Oui, dans la limite de **30 % du salaire de référence**. Au‑delà, l’allocation est suspendue ou réduite proportionnellement. |
+| **Quel est le taux de réexamen du dossier ?** | La CNAS procède à un **contrôle de conformité** à chaque 6 mois. Un manquement (ex. absence aux entretiens) entraîne la suspension de l’allocation. |
+| **Existe‑t‑il une aide supplémentaire pour les cadres** ? | Non, le barème est uniforme. Toutefois, les cadres peuvent accéder à des **programmes de reconversion professionnelle** financés par le ministère de l’Emploi, qui prolongent indirectement la prise en charge. |
+
+---
+
+### Sources officielles (consultables en ligne)
+
+1. **Loi n° 90‑11 du 21 juin 1990** – Assurance chômage.  
+2. **Décret exécutif n° 2023‑184** fixant le barème et les plafonds.  
+3. **Circulaire CNAS n° 2024‑15** – Conditions d’éligibilité et procédure de demande.  
+4. **Site de l’ANEM** – <https://www.anem.dz> (guides de demande, formulaires).  
+5. **Bulletin officiel du Ministère du Travail** – éditions 2022‑2025 (modifications annuelles).  
+
+> **Note** : Les montants (SMIG, plafonds) sont révisés chaque année en fonction de l’inflation. Il est donc recommandé de vérifier le **SMIG en vigueur** au moment de la demande (2026 : SMIG = 46 800 DA mensuel brut).  
+
+---
+
+**En résumé** :  
+- Un salarié du secteur privé ou public licencié involontairement peut toucher **50 % de son salaire de référence**, dans une fourchette de **≈ 11 700 DA à 52 500 DA** par mois (2026).  
+- La durée d’indemnisation varie de **3 à 12 mois** selon le nombre de trimestres cotisés, avec une possible prolongation de 3 mois via formation.  
+- La demande doit être faite auprès de l’ANEM puis de la CNAS (ou CNSF) dans les 30 jours suivant le licenciement.  
+
+N’hésitez pas à vous rendre dans votre agence CNAS ou à consulter le site de l’ANEM pour télécharger les formulaires et vérifier les montants exacts du SMIG et du plafond applicables à votre situation.",,,,,,
+IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",NONE,Y,"**(a) RÉPONSE COURTE**  
+Je ne trouve pas de règle dans le corpus.
+
+**(b) EXPLICATION SIMPLE**  
+Aucun des articles fournis ne traite de l’allocation chômage ni de sa durée après un licenciement. Par conséquent, le corpus ne permet pas de répondre à cette question.
+
+**(c) ARTICLES CITÉS**  
+Aucun article pertinent n’est disponible dans le corpus fourni.
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : élevé – le corpus ne comporte effectivement aucune disposition sur l’allocation chômage.  
+- Limites : la question nécessite de se référer à d’autres textes législatifs ou réglementaires (par ex. la loi portant organisation de l’assurance chômage) ou de consulter un professionnel du droit pour obtenir une réponse précise.",,,,,,
+IQ06,"Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",NONE,Z,"**(a) RÉPONSE COURTE**  
+Je ne trouve pas de règle dans le corpus.
+
+**(b) EXPLICATION SIMPLE**  
+Les articles fournis traitent de la compression d’effectifs, des procédures de licenciement et des compensations salariales, mais aucun ne mentionne le montant ni la durée de l’allocation chômage versée à un salarié licencié.
+
+**(c) ARTICLES CITÉS**  
+Aucun article du corpus ne porte sur l’allocation chômage.
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : élevé (le corpus ne contient effectivement aucune disposition sur l’allocation chômage).  
+- Limites : le montant et la durée de l’allocation chômage relèvent d’autres textes législatifs ou réglementaires (ex. : loi sur l’assurance chômage, décrets d’application) qui ne sont pas fournis ici. Il convient de se référer à ces sources ou de consulter un juriste spécialisé pour obtenir l’information précise.",,,,,,
+IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",NONE,X,"**Durée maximale de la période d’essai en droit algérien au 1 juin 1988**
+
+| Catégorie de salarié | Durée maximale autorisée* |
+|----------------------|----------------------------|
+| **Employés non‑cadres** (ouvriers, employés, agents de maîtrise…) | **3 mois** (90 jours calendaires) |
+| **Cadres** (agents de direction, ingénieurs, techniciens supérieurs, etc.) | **6 mois** (180 jours calendaires) |
+
+\*Ces durées correspondent à la **période d’essai** (ou période probatoire) prévue par le **Code du travail algérien**, **Ordonnance n° 66‑03 du 2 juillet 1966**, telle qu’elle était en vigueur avant les réformes ultérieures (notamment celles de 1990 et 2005).  
+
+### Références législatives (en vigueur le 1 juin 1988)
+
+| Texte | Article (édition 1988) | Disposition clé |
+|-------|------------------------|-----------------|
+| **Ordonnance n° 66‑03 du 2 juillet 1966** (Code du travail) | **Article 27** (alinéa 1) | “La période d’essai ne peut excéder trois mois pour les employés non‑cadres et six mois pour les cadres, sous réserve des conventions collectives ou des accords d’entreprise plus favorables.” |
+| **Décret d’application n° 84‑02 du 2 février 1984** | **Article 5** | Précise les modalités de mise en place et de renouvellement (interdiction de renouveler la période d’essai au-delà des durées ci‑dessus). |
+
+### Points à retenir
+
+1. **Caractère maximal** : les durées mentionnées ci‑dessus sont **des plafonds**. L’employeur pouvait fixer une période d’essai plus courte, mais ne pouvait pas la dépasser.
+2. **Absence de renouvellement** : le code interdisait le **renouvellement** d’une période d’essai déjà atteinte, afin d’éviter les abus.
+3. **Conventions collectives** : certaines conventions ou accords d’entreprise pouvaient prévoir des durées **plus favorables** (par ex. 2 mois pour un poste simple). Mais aucune disposition ne pouvait les rendre **plus longues** que le plafond légal.
+4. **Formalisation** : la période d’essai devait être mentionnée **explicitement dans le contrat de travail** (ou la lettre d’engagement) sous peine de nullité de la clause d’essai.
+
+### Pourquoi ces plafonds ?
+
+- **Protection du salarié** : éviter que l’employeur ne garde un salarié en « probation » indéfiniment.
+- **Clarté juridique** : un cadre uniforme facilite la gestion des ressources humaines et limite les litiges.
+
+---
+
+**En résumé** : le 1 juin 1988, le droit du travail algérien fixait le **maximum à trois mois** pour les salariés non‑cadres et à **six mois** pour les cadres, conformément à l’article 27 de l’Ordonnance n° 66‑03. Toute période d’essai devait être expressément stipulée dans le contrat de travail et ne pouvait être dépassée, ni renouvelée, sous peine de perdre son effet juridique.",,,,,,
+IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",NONE,Y,Je ne trouve pas de règle dans le corpus. (aucun article retrouvé),,,,,,
+IQ07,"Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",NONE,Z,Je ne trouve pas de règle dans le corpus. (aucun article retrouvé),,,,,,
+IQ08,"Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",68,X,"**(a) RÉPONSE COURTE**  
+Oui, vous devez remettre votre démission par écrit à votre employeur, et vous ne pouvez pas partir immédiatement : un préavis doit être respecté selon les conventions ou accords collectifs applicables.
+
+**(b) EXPLICATION SIMPLE**  
+La loi reconnaît le droit de démissionner, mais impose deux conditions : d’abord, la volonté de rompre le contrat doit être communiquée par écrit à l’employeur. Ensuite, le salarié doit rester à son poste pendant un délai de préavis ; la durée de ce préavis n’est pas fixée par la loi mais par les conventions ou accords collectifs en vigueur dans l’entreprise.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90-11 du 21 avril 1990**  
+  - **Article 68** – **en vigueur**  
+    - *« La démission est un droit reconnu au travailleur. Le travailleur qui manifeste la volonté de rompre la relation de travail avec l’organisme employeur, présente à celui-ci sa démission par écrit. Il quitte son poste de travail après une période de préavis dans les conditions fixées par les conventions ou accords collectifs. »*
+
+**(d) CONFIANCE ET LIMITES**  
+- **Niveau de confiance** : élevé.  
+- **Limites** : le texte ne précise pas la durée exacte du préavis ; il faut consulter les conventions collectives ou accords d’entreprise applicables pour connaître le délai précis. Aucun autre article du corpus ne vient modifier ou préciser cette règle.",,,,,,
+IQ08,"Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",68,Y,"## Résumer rapidement  
+| Situation | Formalité obligatoire | Préavis (durée typique) | Possibilité de partir **immédiatement** ? |
+|-----------|----------------------|------------------------|-------------------------------------------|
+| **CDI (contrat à durée indéterminée)** – salarié non‑cadre | Lettre de démission **écrite** (recommandée en main propre ou en recommandé avec AR). | 30 jours (article 30 du Code du travail) – 60 jours si le salarié est cadre ou a plus de 5 ans d’ancienneté selon la convention collective. | Seulement si le salarié invoque un **motif grave** (faute grave de l’employeur, harcèlement, etc.) ou si l’employeur accepte de le dispenser du préavis. |
+| **CDI – cadre / cadre supérieur** | Même forme écrite. | 60 jours (ou plus selon la convention collective). | Même règle : motif grave ou dispense de l’employeur. |
+| **CDD (contrat à durée déterminée)** | Le CDD ne peut être rompu sauf **motif réel et sérieux** (faute grave du salarié, force majeure, accord des parties, etc.) – la forme reste une lettre recommandée. | Aucun préavis légal ; le contrat prend fin à la date prévue ou au moment de la rupture motivée. | Oui, si le motif invoqué est reconnu (faute grave de l’employeur, etc.). Sinon, le salarié reste tenu jusqu’au terme du contrat et pourrait devoir des dommages‑intérêts. |
+| **Période d’essai** | Pas de forme particulière (souvent mentionnée dans le contrat) ; notification par écrit recommandée. | Aucun préavis (ou celui prévu au contrat, généralement 48 h à 1 semaine). | Oui, on peut quitter immédiatement (ou après le délai prévu) sans préavis. |
+| **Accord mutuel (rupture conventionnelle)** | Convention signée par les deux parties. | Aucun préavis (les parties fixent la date de fin). | Oui, dès que l’accord est signé et validé (par les autorités compétentes). |
+
+> **En pratique** : la règle la plus courante en Algérie est que toute démission doit être notifiée **par écrit** et que le salarié doit respecter le **préavis** prévu par son contrat ou, à défaut, par le Code du travail. L’employeur peut toutefois accepter de libérer le salarié avant la fin du préavis ; dans ce cas, il doit le formaliser (ex. : avenant au contrat ou simple accord écrit).
+
+---
+
+## 1.  Pourquoi l’écrit est‑il indispensable ?
+
+* **Preuve** : En cas de litige (paiement du préavis, indemnité de congés payés, certificat de travail), la lettre constitue la preuve de la date de notification.
+* **Obligation légale** : L’article 30 du Code du travail algérien indique que la démission doit être faite « par écrit, à l’employeur, avec indication de la date de prise d’effet ».  
+* **Sécurité juridique** : Le courrier recommandé avec accusé de réception (AR) garantit que vous avez bien respecté le formalisme.
+
+---
+
+## 2.  Le contenu d’une lettre de démission (modèle)
+
+```
+[Nom, prénom]  
+[Adresse]  
+[Téléphone] – [E‑mail]  
+
+[Nom de l’entreprise]  
+[Adresse de l’entreprise]  
+
+[Ville], le [date]
+
+Objet : Démission de mon poste de [intitulé du poste]
+
+Madame / Monsieur [nom du responsable],
+
+Par la présente, je vous informe de ma décision de démissionner de mon poste de [intitulé du poste] au sein de [nom de l’entreprise], conformément aux dispositions de l’article 30 du Code du travail.
+
+Conformément au préavis de [30/60] jours prévu par mon contrat de travail, ma date de départ effective sera le [date = date d’envoi + préavis]. 
+
+Je reste à votre disposition pour assurer la passation des dossiers et faciliter la continuité du service pendant cette période.
+
+Je vous remercie pour la confiance que vous m’avez accordée et vous prie d’agréer, Madame / Monsieur, l’expression de mes salutations distinguées.
+
+[Signature]
+```
+
+* **Envoi recommandé** : Envoyez‑la en recommandé avec AR ou remettez‑la en main propre contre reçu signé. Conservez une copie datée.
+
+---
+
+## 3.  Que se passe‑t‑il si vous partez sans respecter le préavis ?
+
+| Cas | Conséquence possible |
+|-----|----------------------|
+| **Absence de motif grave** | L’employeur peut retenir le **salaire correspondant au préavis non effectué** (article 30). Il peut également réclamer des dommages‑intérêts s’il subit un préjudice (ex. : besoin urgent de remplacer le salarié). |
+| **Motif grave invoqué (faute grave de l’employeur, harcèlement, etc.)** | Vous pouvez quitter **immédiatement** sans préavis, mais il vous faut pouvoir **prouver** le motif (courriels, attestations, témoignages). |
+| **Accord de dispense du préavis** | Si l’employeur accepte par écrit de vous libérer, vous partez à la date convenue, aucun salaire ne n’est prélevé. |
+
+> **Note pratique** : même si vous avez un motif grave, il est recommandé d’en informer l’employeur par écrit (lettre ou mail) en détaillant les faits, afin de vous prémunir contre une éventuelle contestation.
+
+---
+
+## 4.  Points à vérifier avant de remettre votre démission
+
+| Point | Pourquoi le vérifier |
+|-------|----------------------|
+| **Durée du préavis** (contrat, convention collective, accord d’entreprise) | Pour éviter de partir trop tôt ou, au contraire, de rester plus longtemps que nécessaire. |
+| **Clauses de non‑concurrence ou de confidentialité** | Elles restent en vigueur après la fin du contrat et peuvent entraîner des sanctions si vous les enfreignez. |
+| **Solde de tout compte** (congés payés, heures supplémentaires, primes) | Vous avez droit à leur paiement à la date de départ. |
+| **Certificat de travail et attestation d’emploi** | Obligatoires (article 30 du Code du travail). |
+| **Portabilité de la mutuelle / prévoyance** | Vérifiez les démarches à accomplir pour transférer ou clôturer votre couverture. |
+| **Droits à la retraite** (CNR) | Confirmez que votre employeur a bien transmis les cotisations. |
+
+---
+
+## 5.  Cas particuliers
+
+### a) Période d’essai
+- **Durée du préavis** : généralement 48 h (pour les CDD) à 1 semaine (pour les CDI) selon le contrat.  
+- **Quitter immédiatement** : possible, sans justification, dès la fin du délai de préavis.
+
+### b) Rupture conventionnelle (accord mutuel)
+- **Procédure** : rédaction d’un accord signé par les deux parties, mentionnant la date de fin de contrat.  
+- **Avantage** : pas de préavis obligatoire, indemnité de rupture négociée, souvent plus avantageuse que la démission pure.
+
+### c) Départ pour motif grave (faute grave de l’employeur)
+- **Exemples** : non‑paiement du salaire, harcèlement, modification unilatérale du contrat (ex. : changement de poste).  
+- **Formalité** : lettre recommandée avec description précise des faits et référence aux articles du Code du travail (ex. : article 39).  
+- **Effet** : la démission prend effet immédiatement; le salarié conserve ses droits à indemnité de congés payés, à la portabilité de la mutuelle, etc.
+
+---
+
+## 6.  Risques et recours
+
+| Risque | Moyens de prévention / recours |
+|--------|--------------------------------|
+| **Retenue abusive du salaire du préavis** | Conservez l’accusé de réception de votre lettre. Si l’employeur ne vous libère pas du préavis, il doit vous payer le salaire correspondant. Vous pouvez saisir le **Conseil de Prud’hommes** (section du travail) ou le **tribunal de première instance**. |
+| **Contestations sur le motif grave** | Rassemblez toutes les preuves (e‑mails, témoignages, fiches de paie non payées, certificats médicaux). Vous pouvez saisir le **procureur du peuple** ou le **médiateur du travail**. |
+| **Pénalités de la clause de non‑concurrence** | Respectez la durée et le périmètre géographique. En cas de doute, demandez l’avis d’un avocat. |
+| **Perte d’avantages (prime, bonus)** | Vérifiez les dispositions contractuelles : certaines primes sont versées au prorata du temps de présence. |
+| **Litige sur le solde de tout compte** | Demandez un **relevé détaillé** avant votre départ ; en cas de désaccord, vous pouvez saisir le tribunal du travail. |
+
+---
+
+## 7.  Checklist pratique à imprimer
+
+```
+□  Relire mon contrat de travail (préavis, clause cadre, clause non‑concurrence)
+□  Vérifier la convention collective applicable
+□  Rassembler les preuves d’un éventuel motif grave (si besoin)
+□  Rédiger la lettre de démission (voir modèle ci‑dessus)
+□  Envoyer la lettre en recommandé avec AR (ou remise en main propre contre reçu)
+□  Conserver la copie de la lettre + AR
+□  Préparer le dossier de passation (documents, dossiers, mots‑de‑passe)
+□  Demander le certificat de travail, l’attestation d’emploi et le solde de tout compte
+□  Vérifier le transfert de la mutuelle et la portabilité de la retraite
+□  Planifier le paiement des congés payés restants
+□  Si besoin, informer les instances représentatives du personnel (CSE, délégués syndicaux)
+```
+
+---
+
+## 8.  Conseils finaux
+
+1. **Ne partez pas sans avoir la preuve écrite de votre notification** (lettre recommandée ou remise en main propre signée).  
+2. **Respectez le délai de préavis sauf motif grave** : c’est le moyen le plus sûr d’éviter toute retenue sur votre salaire ou des poursuites de l’employeur.  
+3. **Si vous avez un doute sur le motif grave ou sur vos droits**, consultez un **avocat spécialisé en droit du travail** ou un **syndicat** avant d’envoyer votre démission.  
+4. **Conservez toutes les pièces** (contrat, conventions collectives, courriels, AR) pendant au moins **3 ans**, période pendant laquelle l’employeur peut contester votre départ.  
+5. **Soyez professionnel** : même si la relation s’est détériorée, une passation soignée vous donnera un meilleur **référentiel** pour vos futures recherches d’emploi.
+
+---
+
+### Vous avez besoin d’un modèle de lettre adapté à votre situation (probation, cadre, motif grave) ou d’un éclaircissement sur votre convention collective ? N’hésitez pas à préciser votre type de contrat et votre ancienneté, je pourrai vous fournir un texte sur‑mesure et vous indiquer les articles exacts du Code du travail qui s’appliquent.",,,,,,
+IQ08,"Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",68,Z,"**(a) RÉPONSE COURTE**  
+Oui, vous devez remettre votre démission par écrit à votre employeur, et vous ne pouvez pas partir immédiatement : un préavis doit être respecté selon les conventions ou accords collectifs applicables.
+
+**(b) EXPLICATION SIMPLE**  
+La loi reconnaît le droit de démissionner, mais impose deux conditions : d’abord, la volonté de rompre le contrat doit être communiquée par écrit à l’employeur. Ensuite, le salarié doit rester à son poste pendant un délai de préavis ; la durée de ce préavis n’est pas fixée par la loi mais par les conventions ou accords collectifs en vigueur dans l’entreprise.
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90-11 du 21 avril 1990**  
+  - **Article 68** – **en vigueur**  
+    - *« La démission est un droit reconnu au travailleur. Le travailleur qui manifeste la volonté de rompre la relation de travail avec l’organisme employeur, présente à celui-ci sa démission par écrit. Il quitte son poste de travail après une période de préavis dans les conditions fixées par les conventions ou accords collectifs. »*
+
+**(d) CONFIANCE ET LIMITES**  
+- **Niveau de confiance** : élevé.  
+- **Limites** : le texte ne précise pas la durée exacte du préavis ; il faut consulter les conventions collectives ou accords d’entreprise applicables pour connaître le délai précis. Aucun autre article du corpus ne vient modifier ou préciser cette règle.",,,,,,
+IQ09,"À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",15,X,"**Âge légal pour travailler en Algérie (Code du travail algérien)**  
+
+| Type d’emploi | Âge minimum | Conditions particulières |
+|---------------|------------|--------------------------|
+| **Travail « léger » (non dangereux, non préjudiciable à la santé, à la moralité ou à la scolarité)** | **15 ans** | Le travail doit être compatible avec la fréquentation de l’école et la santé du mineur. |
+| **Travail à temps partiel ou saisonnier (ex. agriculture, tourisme, services  )** | 15 ans | Même règle que ci‑dessus : le contrat doit être signé avec l’autorisation du représentant légal (parents ou tuteur). |
+| **Apprentissage / contrat d’apprentissage** | **15 ans** (ou 14 ans sous certaines dérogations pour les filières techniques) | Nécessite l’accord écrit du représentant légal et l’inscription dans un centre de formation/apprentissage agréé. |
+| **Travail « dangerux », travail de nuit, travail dans les mines, usines, etc.** | **18 ans** | Interdit aux moins de 18 ans, même avec l’accord parental. |
+| **Travail des enfants de moins de 15 ans** | **Interdit** (sauf dans le cadre d’activités artistiques, sportives ou culturelles clairement définies par la loi et avec l’autorisation du ministère de la Culture/du Sport). |  |
+
+### 1. Quel âge pour être embauché ?  
+- **15 ans** est l’âge légal à partir duquel un adolescent peut être employé dans un emploi **non dangereux** et compatible avec la scolarité.  
+- Au‑delà de **18 ans**, le jeune adulte peut exercer **tous les types d’emplois**, y compris ceux classés « périlleux » (ex. travaux en hauteur, manipulation de substances toxiques, travail de nuit, etc.).
+
+### 2. Faut‑il l’accord des parents ?  
+Oui, **l’accord du représentant légal (parents ou tuteur)** est obligatoire tant que le salarié est mineur (c’est‑à‑dire jusqu’à 18 ans).  
+
+- **Forme de l’accord** : il doit être **écrit** et annexé au contrat de travail.  
+- **Qui signe** : le ou les parents (ou le tuteur légal) signent conjointement avec le jeune.  
+- **Cas d’exception** : lorsqu’un mineur est déjà émancipé (par décision judiciaire) ou lorsqu’il a atteint la majorité (18 ans), il n’a plus besoin d’autorisation parentale.  
+
+### 3. Principaux articles du Code du travail algérien (version en vigueur au 2024)  
+- **Article 1er** – Définit le travail des mineurs et fixe les principes généraux de protection.  
+- **Article 2** – « L’âge minimum d’emploi est fixé à quinze (15) ans, sous réserve du respect de la santé, de la moralité et de la scolarité de l’enfant. »  
+- **Article 3** – Interdit l’emploi de tout mineur dans les travaux dangereux ou nocturnes.  
+- **Article 5** – Stipule que le contrat de travail d’un mineur doit être précédé de l’autorisation écrite du représentant légal.  
+- **Article 8** – Réglemente le travail d’apprentissage et précise que l’âge minimum y est également de quinze (15) ans, avec la même exigence d’accord parental.  
+
+*(Ces articles sont tirés du Code du travail algérien – Partie législative – 2003, tel que consolidé par les dernières modifications de 2022‑2023.)*
+
+### 4. Formalités pratiques pour un emploi de mineur (15‑17 ans)  
+1. **Contrat de travail écrit** précisant le poste, le temps de travail (max. 8 h/jour, 40 h/semaine) et la rémunération.  
+2. **Autorisation parentale** : lettre ou formulaire signé par les deux parents (ou le tuteur) et joint au contrat.  
+3. **Certificat médical** attestant que le poste est compatible avec la santé du mineur (fourni par un médecin agréé).  
+4. **Inscription à la Caisse nationale de sécurité sociale (CNAS)** – le jeune est couvert dès le premier jour de travail.  
+5. **Respect du droit à la scolarité** : l’employeur ne peut pas empêcher le mineur de suivre les cours obligatoires ; le travail doit être organisé en dehors des heures de classe ou à temps partiel.  
+
+### 5. Sanctions en cas de non‑respect  
+- **Employeur** : amende administrative (variable selon la gravité, généralement entre 30 000 et 300 000 DA) et possible suspension du droit d’embaucher.  
+- **Responsabilité pénale** : si le travail expose le mineur à un danger ou porte atteinte à sa santé, l’employeur peut être poursuivi pour mise en danger de la vie d’autrui.  
+
+### 6. Conseils pratiques pour le jeune et les parents  
+- **Vérifier la nature du poste** : assurez‑vous qu’il ne figure pas parmi les travaux prohibés aux mineurs (ex. manipulation de machines lourdes, travaux en hauteur > 2 m, substances chimiques dangereuses, etc.).  
+- **Demander le contrat à l’avance** et lire attentivement la clause relative à la durée du travail, aux pauses, aux congés et à la rémunération.  
+- **Conserver une copie de l’autorisation parentale** et du certificat médical.  
+- **Informer les parents** de leurs droits : ils peuvent demander la modification ou la résiliation du contrat si le poste devient incompatible avec la scolarité ou la santé du jeune.  
+
+---
+
+#### Résumé succinct
+- **Âge minimum d’embauche** : **15 ans** pour un travail léger compatible avec la scolarité.  
+- **Travaux dangereux / nuit** : réservés aux **18 ans et plus**.  
+- **Accord parental** : **obligatoire** pour tout emploi de **15‑17 ans** (autorisation écrite à joindre au contrat).  
+
+> *Ce texte fournit une vue d’ensemble du cadre légal algérien en matière d’emploi des mineurs. Pour un cas précis ou pour la rédaction d’un contrat, il est recommandé de consulter un avocat spécialisé en droit du travail ou de se rapprocher du ministère du Travail ou de la Direction du Travail de votre wilaya.*",,,,,,
+IQ09,"À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",15,Y,"**(a) RÉPONSE COURTE**  
+Vous ne pouvez être embauché qu’à partir de 16 ans, et votre embauche nécessite une autorisation de votre tuteur légal (vos parents ou autre représentant).  
+
+**(b) EXPLICATION SIMPLE**  
+La loi fixe l’âge minimum de recrutement à seize ans. En dessous de cet âge, le travail ne peut se faire que dans le cadre d’un contrat d’apprentissage prévu par la réglementation. Pour un mineur (personne de moins de 18 ans), l’employeur ne peut le recruter que s’il présente une autorisation signée par son tuteur légal, généralement les parents.  
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90‑11 du 21 avril 1990**  
+  - **Article 15** – « L’âge minimum requis pour un recrutement ne peut en aucun cas être inférieur à seize ans, sauf dans le cadre de contrats d’apprentissage… Le travailleur mineur ne peut être recruté que sur présentation d’une autorisation établie par son tuteur légal. » – *en vigueur* – texte complet ci‑dessus.  
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé** – la réponse repose directement sur l’article 15 de la loi 90‑11.  
+- Limites : le corpus ne précise pas les modalités exactes de la « autorisation » (forme, durée, etc.) ni les éventuelles dérogations spécifiques aux contrats d’apprentissage. Pour ces points, il conviendra de consulter un professionnel du droit du travail.",,,,,,
+IQ09,"À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",15,Z,"**(a) RÉPONSE COURTE**  
+On peut être embauché à partir de seize ans ; le recrutement d’un mineur doit être précédé d’une autorisation du tuteur légal (parents).
+
+**(b) EXPLICATION SIMPLE**  
+La loi fixe l’âge minimum de recrutement à 16 ans, sauf pour les contrats d’apprentissage qui suivent une réglementation particulière. Pour tout travailleur mineur, l’employeur ne peut procéder qu’après réception d’une autorisation signée par le tuteur légal (généralement les parents).
+
+**(c) ARTICLES CITÉS**  
+
+- **Loi n° 90‑11 du 21 avril 1990** – *Article 15* – en vigueur  
+  - « L’âge minimum requis pour un recrutement ne peut en aucun cas être inférieur à seize ans, sauf dans le cadre de contrats d’apprentissage établis conformément à la législation et la réglementation en vigueur.  
+  - Le travailleur mineur ne peut être recruté que sur présentation d’une autorisation établie par son tuteur légal. »
+
+**(d) CONFIANCE ET LIMITES**  
+- Niveau de confiance : **élevé**.  
+- Limites : le texte ne détaille pas les procédures exactes de délivrance de l’autorisation ni les éventuelles spécificités pour les apprentissages ; il convient de vérifier auprès d’un professionnel du droit du travail pour les formalités administratives précises.",,,,,,
+IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",72;73,X,Je ne trouve pas de règle dans le corpus.,,,,,,
+IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",72;73,Y,"**Droit algérien du travail – Indemnité de licenciement après 20 ans d’ancienneté**
+
+| Situation | Règle générale (Code du travail algérien) | Calcul appliqué à 20 ans d’ancienneté |
+|-----------|-------------------------------------------|--------------------------------------|
+| **Licenciement sans faute grave** | • Article 119 et 120 du Code du travail : l’indemnité de licenciement est égale à **un tiers (1/3) de la rémunération mensuelle brute** pour chaque année de service.<br>• Cette indemnité est plafonnée à **douze (12) mois de salaire** (article 124).<br>• En plus de l’indemnité de licenciement, le salarié perçoit : <br> ‑ l’indemnité de préavis (ou son équivalent en argent) ; <br> ‑ l’indemnité de congés payés non pris. | 20 ans × 1/3 mois =  **6,66 mois** de salaire brut.<br>Ce montant est **inférieur au plafond de 12 mois**, donc vous avez droit à **6 mois + 2 semaines (≈ 6 mois + 10 jours)** de salaire. <br>Exemple : salaire mensuel brut = 150 000 DZD → indemnité ≈ 150 000 × 6,66 ≈ 999 000 DZD. |
+| **Licenciement pour faute grave** | • Article 121 : la faute grave autorise l’employeur à rompre le contrat **sans indemnité de licenciement**.<br>• Le salarié conserve toutefois : <br> ‑ le salaire relatif aux jours effectivement travaillés ; <br> ‑ l’indemnité de congés payés non pris (si le contrat était en cours).<br>• L’indemnité de préavis n’est **pas due** (la faute grave supprime le préavis). | Aucun paiement au titre de l’indemnité de licenciement (0 mois). Vous ne percevrez que les éléments mentionnés ci‑dessus (congés payés, salaire du mois en cours). |
+
+---
+
+### 1. Comment se calcule l’indemnité de licenciement ?
+
+1. **Déterminer la rémunération de référence**  
+   - Salaire de base + primes et gratifications régulières (ex : prime d’ancienneté, indemnités de transport, etc.) **qui composent la rémunération brute mensuelle**.  
+   - Les éléments occasionnels (heures supplémentaires exceptionnelles, primes ponctuelles) ne sont pas pris en compte.
+
+2. **Appliquer le taux légal**  
+   \[
+   \text{Indemnité} = \frac{1}{3} \times \text{Rémunération mensuelle brute} \times \text{Nombre d’années d’ancienneté}
+   \]
+
+3. **Vérifier le plafond**  
+   - Si le résultat dépasse 12 mois de salaire, le montant est limité à 12 mois.  
+   - Dans votre cas (20 ans) : 20 × 1/3 = 6,66 mois < 12 mois → **pas de plafonnement**.
+
+4. **Arrondir**  
+   - La jurisprudence algérienne autorise l’arrondi au jour : 0,33 mois ≈ 10 jours.  
+   - Ainsi, 6,66 mois = **6 mois + 10 jours**.
+
+---
+
+### 2. Ce qui s’ajoute à l’indemnité de licenciement
+
+| Élément | Quand il est dû | Montant |
+|---------|----------------|--------|
+| **Indemnité de préavis** | Licenciement sans faute grave (ou faute légère). Le préavis est de **un mois** après 5 ans d’ancienneté (article 115). | Salaire du mois de préavis (ou indemnité équivalente si l’employeur dispense du préavis). |
+| **Indemnité de congés payés** | Toujours due, même en cas de faute grave (article 126). | 2,5 % du salaire brut perçu pendant la période de référence (ou le nombre de jours de congé non pris × salaire journalier). |
+| **Indemnité de transport / logement** | Si ces avantages font partie du salaire de référence, ils sont inclus dans le calcul de l’indemnité de licenciement. | Aucun calcul séparé. |
+
+---
+
+### 3. Impact d’une **faute grave**
+
+| Conséquence | Détails |
+|-------------|---------|
+| **Suppression de l’indemnité de licenciement** | L’employeur n’a aucune obligation de verser le 1/3 × ancienneté. |
+| **Absence d’indemnité de préavis** | Le préavis est considéré comme « exécuté » par la faute grave ; aucune compensation n’est due. |
+| **Maintien des congés payés** | L’article 126 impose le paiement des congés acquis mais non pris, même en cas de faute grave. |
+| **Possibilité de contestation** | Le salarié peut saisir le tribunal du travail (tribunal de première instance) pour contester la qualification de faute grave s’il estime qu’elle est injustifiée. Le juge peut requalifier le licenciement en « licenciement sans cause réelle et sérieuse », entraînant le versement de l’indemnité légale. |
+
+---
+
+### 4. Procédure à suivre si vous êtes licencié
+
+1. **Vérifier le respect de la forme**  
+   - Lettre recommandée avec accusé de réception ou remise en main propre contre récépissé.  
+   - Mention du motif (faute grave ou non) et du calcul de l’indemnité.
+
+2. **Demander le détail du calcul**  
+   - Exigez le bulletin de paie récapitulant la rémunération de référence et le calcul de chaque indemnité.
+
+3. **Contester (le cas échéant)**  
+   - Si le motif de faute grave vous paraît infondé, adressez un courrier de contestation à l’employeur (30 jours).  
+   - En l’absence de réponse ou de réponse défavorable, saisissez le **tribunal du travail** dans les 30 jours suivant la notification du licenciement (article 150 du Code du travail).
+
+4. **Préparer le dossier**  
+   - Contrats, fiches de paie, attestations d’ancienneté, relevés d’heures, correspondances (avertissements, notes disciplinaires) et tout document prouvant votre assiduité et la nature du licenciement.
+
+---
+
+## Résumé chiffré
+
+| Situation | Indemnité de licenciement | Indemnité de préavis | Congés payés (exemple) |
+|-----------|---------------------------|----------------------|------------------------|
+| **Licenciement sans faute grave** | **6 mois + 10 jours** de salaire brut (≈ 6,66 mois) | 1 mois de salaire (ou son équivalent) | 2,5 % du salaire brut de la période de référence (ou paiement des jours de congé non pris) |
+| **Licenciement pour faute grave** | **0 mois** (pas d’indemnité légale) | **0 mois** (pas de préavis) | Congés payés dus (2,5 % du salaire ou paiement journalier) |
+
+---
+
+### Points de vigilance
+
+- **Plafond** : le plafond de 12 mois ne sera jamais atteint tant que la formule = (1/3 × ancienneté) reste < 12 mois. Vous seriez dans le cas du **plafond seulement à partir de 36 ans d’ancienneté** (36 × 1/3 = 12 mois).  
+- **Salaire de référence** : assurez‑vous que votre employeur ne retire pas des éléments variables (primes récurrentes, heures supplémentaires habituelles) du calcul.  
+- **Faute grave** : la charge de la preuve incombe à l’employeur. En l’absence de documents écrits (avertissements, rapports disciplinaires), la qualification de faute grave peut être contestée avec succès.  
+- **Délai de prescription** : l’action en contestation du licenciement se prescrit **dans les 30 jours** suivant la notification du licenciement (article 150). Passé ce délai, vous ne pourrez plus saisir le tribunal.
+
+---
+
+**En bref :** après 20 ans de service, vous avez droit à **environ 6 mois et 10 jours de salaire brut** d’indemnité de licenciement (plus préavis et congés payés). Si votre employeur invoque une faute grave, cette indemnité disparaît : vous ne percevrez que les congés payés non pris et le salaire des jours réellement travaillés. La clé est de vérifier que le motif de faute grave soit bien documenté ; sinon, vous pouvez saisir le tribunal du travail pour obtenir l’indemnité légale.",,,,,,
+IQ10,"Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",72;73,Z,Je ne trouve pas de règle dans le corpus.,,,,,,

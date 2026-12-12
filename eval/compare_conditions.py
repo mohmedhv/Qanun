@@ -83,19 +83,33 @@ def plan_jobs(questions: list[dict], config: dict, search_fn=_search,
     model = config["llm"]["model"]
     system = SYSTEM_PROMPT_PATH.read_text(encoding="utf-8")
     jobs = []
+    planned_uncached: set[tuple[str, str, str]] = set()
+
+    def needs_call(system_instruction: str | None, prompt: str | None) -> bool:
+        if not prompt:
+            return False
+        instruction = system_instruction or ""
+        if is_cached(model, instruction, prompt, config):
+            return False
+        identity = (model, instruction, prompt)
+        if identity in planned_uncached:
+            return False
+        planned_uncached.add(identity)
+        return True
+
     for q in questions:
         prompt_a = frame(q["question"], q["category"])
         jobs.append({**q, "condition": "A", "system": None, "prompt": prompt_a,
-                     "new_call": not is_cached(model, "", prompt_a, config)})
+                     "new_call": needs_call(None, prompt_a)})
         retrieved = search_fn(q["question"], q["date"], 5)
         prompt_b = build_prompt(q["question"], retrieved) if retrieved else None
         jobs.append({**q, "condition": "B", "system": system, "prompt": prompt_b, "retrieved": retrieved,
-                     "new_call": bool(prompt_b) and not is_cached(model, system, prompt_b, config)})
+                     "new_call": needs_call(system, prompt_b)})
         graph_retrieved = graph_search_fn(q["question"], q["date"], 5)
         prompt_c = build_prompt(q["question"], graph_retrieved) if graph_retrieved else None
         jobs.append({**q, "condition": "C", "system": system, "prompt": prompt_c,
                      "retrieved": graph_retrieved,
-                     "new_call": bool(prompt_c) and not is_cached(model, system, prompt_c, config)})
+                     "new_call": needs_call(system, prompt_c)})
     return jobs
 
 

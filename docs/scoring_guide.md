@@ -1,6 +1,6 @@
 # Scoring guide: LLM alone vs Hybrid vs Hybrid + graph (independent set)
 
-**Status (2026-12-12):** the 10 questions in `eval/independent/questions.csv` are frozen. The dry run planned 28 uncached calls (A=10, B=9, C=9) and made none. The actual run and blinded scoring are pending a rotated local Groq key; no answer has been scored.
+**Status (2026-12-12):** the 10 questions in `eval/independent/questions.csv` are frozen and the blinded scoring sheet is ready. The run logged 26 provider calls; two repeated prompts were served from cache within the batch. No answer has been scored.
 
 ## Who does what
 - **P4:** froze the set and recorded its SHA-256 in `eval/frozen_questions.sha256`. The script refuses `--run` if the file changes.

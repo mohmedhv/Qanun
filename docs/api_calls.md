@@ -14,6 +14,7 @@ The LLM wrapper (`src/rag/llm_cache.py`, Groq) records every uncached provider c
 | 2026-12-04 | Maram | — | Week 4: stale tests, docs, chain and comparison script built and tested with a fake LLM and `--dry-run` | 0 |
 | 2026-12-04 | Maram | openai/gpt-oss-120b | Multi-step chain demo (`python -m src.rag.chain --demo --run`): C1 dated, C2 amended since, C3 hierarchy; C4 (refusal) stops at the rules step with no call. Log 32 → 35 lines | 3 |
 | 2026-12-12 | Project lead | — | Dry run of 10 frozen independent questions for LLM alone, Hybrid, and Hybrid + graph; 28 uncached calls estimated, no provider call made | 0 |
-| **Total logged** | | | | **35** |
+| 2026-12-12 | Project lead | openai/gpt-oss-120b | LLM alone vs Hybrid vs Hybrid + graph on 10 frozen independent questions; two repeated prompts were served from cache during the batch | 26 |
+| **Total logged** | | | | **61** |
 
-**How to count:** `wc -l cache/llm/api_calls.jsonl` before and after each run. The difference is that run's number of calls. On 2026-12-04, after the chain demo, the file has 35 lines, which matches the total above. Cached answers and dry runs add no line. Every week 4 script defaults to a dry run that prints how many new calls a real run would make.
+**How to count:** `wc -l cache/llm/api_calls.jsonl` before and after each run. The difference is that run's number of calls. The historical 35 calls are from the earlier entries above; this run added 26, bringing the project total to 61. Its first dry run estimated 28 because the planner counted two repeated prompts twice. `eval.compare_conditions` now deduplicates prompts when estimating future calls. Cached answers and dry runs add no line.
