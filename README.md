@@ -1,6 +1,6 @@
 # Qanun
 
-Qanun is a student-built retrieval-augmented assistant for Algerian labor law, starting with Law 90-11. French is the primary data language. This repository contains the project scaffold; legal corpus ingestion and the end-to-end answer pipeline remain team tasks.
+Qanun is a student-built retrieval-augmented assistant for Algerian labor law, starting with Law 90-11. French is the primary data language. The repository contains the collected corpus, article and version data, graph and retrieval engines, P5 reasoning pipeline, and the Jurideazor local demonstration interface. See [final integration audit](docs/FINAL_INTEGRATION_AUDIT.md) and [evaluation status](docs/FINAL_EVALUATION_STATUS.md) for validation and limits.
 
 ## Folder map
 
@@ -11,6 +11,17 @@ Qanun is a student-built retrieval-augmented assistant for Algerian labor law, s
 - `src/versions/`, `src/graph/`, `src/search/`, `src/rag/`, `src/ui/`, `src/common/`: legal versioning, graph, retrieval, answer pipeline, interface, and shared utilities
 - `eval/`: retrieval and model evaluation templates
 - `docs/`: data contract and team logs
+
+## Jurideazor demonstration interface
+
+With the existing project environment and corpus, install the separate UI dependencies and launch:
+
+```powershell
+python -m pip install -r requirements-ui.txt
+python -m jurideazor_ui.server
+```
+
+Open http://127.0.0.1:8765. See [UI instructions](README_JURIDEAZOR_UI.md) for cache-only operation, explicit live provider permission, and recorded demonstration cases. The P4 evidence view and P5 chain are separate; neither implies independently verified legal advice.
 
 ## Setup
 
@@ -56,5 +67,5 @@ python -m eval.run_eval
 python -m eval.baseline_llm_alone
 ```
 
-Evaluation scripts contain TODOs until the retrieval and answer pipeline is connected. LLM responses are cached for replay without repeat calls (cache folder is git-ignored).
+The P4 retrieval and P5 answer-chain evaluation scripts are implemented; the blinded comparison still requires review and recovery of the original condition files. LLM responses are cached for replay without repeat calls (cache folder is git-ignored).
 
