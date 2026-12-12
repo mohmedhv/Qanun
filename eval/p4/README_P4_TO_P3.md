@@ -1,4 +1,4 @@
-> Current status (2026-12-11): Q008 now cites Article 2 of Ordinance 97-03 (OJ 3/1997, p. 7); its 1990 Article 22 reference remains in the historical audit as repealed. Five Codex-assisted checks are recorded separately from independent sign-off. Four original-text mappings were confirmed and Q008 required correction. These are not independent human signatures. All 20 human reviews remain PENDING. The second-review worksheet is `week3_completion/independent_review_30.csv`, rows Q001–Q020.
+> Integration update (2026-12-11): Q008 now cites Article 2 of Ordinance 97-03 (Official Journal No. 3/1997, printed p. 7). The original Article 22 reference and November 25 assisted review remain in the historical audit. Four original-text mappings were confirmed and Q008 was corrected on December 10. These documentary checks are not independent human signatures. All 20 independent human reviews remain PENDING. The second-reader worksheet is `week3_completion/independent_review_30.csv`. Historical evaluation results are preserved. The frozen independent benchmark remains unchanged.
 
 # P4 → P3 | Questions, références et sign-off (25 novembre 2026)
 

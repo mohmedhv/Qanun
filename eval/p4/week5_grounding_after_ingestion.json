@@ -1,0 +1,2413 @@
+{
+  "protocol": "week5_frozen_regression_v1",
+  "independent_new_evaluation": false,
+  "metric_scope": "citation ID matching and automatic handoff only; not answer correctness",
+  "run_date": "2026-12-12",
+  "undated_policy": "None for baseline; P5 date parser for routed policy; dates recorded per question",
+  "k": 5,
+  "threshold": 0.03278688524590164,
+  "dataset_sha256": "88e97d9f8664d3de0c20e772453af9812c62d01565466162c8272a250fa6d278",
+  "input_sha256": {
+    "eval\\independent\\questions.csv": "70f72e513df2b21d654e28ce64093673da48c151210967fbc3f0a2e2074bcf55",
+    "eval\\independent\\FROZEN.txt": "62406979152dd98c2dff0998d0e876633d1b606a4cfc368f577ecdbeaf2d6d0f",
+    "data\\db\\qanun.db": "5aef7ded2b7177d82da717c78a53e5954f6b5e86025cc5d1ca40592105774904",
+    "data\\graph\\nodes.csv": "bfb1878a811524d64780c05b6d8dc3a48395d404fed4b52eeb32f1d538773505",
+    "data\\graph\\edges.csv": "3120e9c3203f185bc169f4ed8dd7475f30a68044c6597cc4b947cdbd5528851a",
+    "data\\processed\\chunks.jsonl": "99655387b4645d535cd6aee4dbe356342c426a71ed5fa67da45a344f851194e1"
+  },
+  "protected_inputs_unchanged": true,
+  "llm_calls": 0,
+  "summary": {
+    "total": 10,
+    "answerable": 7,
+    "none": 3,
+    "answerable_any_hit_at_5": 5,
+    "answerable_full_hit_at_5": 5,
+    "answerable_any_source_backed": 3,
+    "answerable_all_source_backed": 3,
+    "week5_statuses": {
+      "ready_for_p5_review": 2,
+      "review_required": 4,
+      "out_of_scope": 1,
+      "abstain": 3
+    },
+    "v1": {
+      "outcomes": {
+        "all_expected_handed": 1,
+        "unexpected_reference_handoff": 1,
+        "answerable_no_handoff": 5,
+        "none_no_handoff": 3
+      },
+      "handoffs": 2,
+      "matching_answerable_handoffs": 1,
+      "unexpected_answerable_handoffs": 1,
+      "answerable_no_handoff": 5,
+      "none_no_handoff": 3,
+      "none_false_handoff": 0
+    },
+    "week5": {
+      "outcomes": {
+        "all_expected_handed": 1,
+        "unexpected_reference_handoff": 1,
+        "answerable_no_handoff": 5,
+        "none_no_handoff": 3
+      },
+      "handoffs": 2,
+      "matching_answerable_handoffs": 1,
+      "unexpected_answerable_handoffs": 1,
+      "answerable_no_handoff": 5,
+      "none_no_handoff": 3,
+      "none_false_handoff": 0
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "IQ01",
+      "question": "Que disait la loi, le 15 mars 1995, sur le nombre d'heures de travail par semaine ?",
+      "requested_date": "1995-03-15",
+      "baseline_as_of": "1995-03-15",
+      "routed_as_of": "1995-03-15",
+      "expected_cite_ids": [
+        "loi-90-11-art-22"
+      ],
+      "top5": [
+        "loi-90-11-art-22",
+        "loi-90-11-art-143",
+        "loi-90-11-art-26",
+        "loi-90-11-art-24",
+        "loi-90-11-art-142"
+      ],
+      "source_backed": [
+        "loi-90-11-art-22",
+        "loi-90-11-art-143",
+        "loi-90-11-art-26",
+        "loi-90-11-art-24",
+        "loi-90-11-art-142"
+      ],
+      "expected_in_top5": [
+        "loi-90-11-art-22"
+      ],
+      "expected_source_backed": [
+        "loi-90-11-art-22"
+      ],
+      "v1": {
+        "decision": {
+          "abstained": false,
+          "predicted_cite_id": "loi-90-11-art-22",
+          "top_score": 0.03278688524590164,
+          "reason": "citation_accepted"
+        },
+        "handoff_cite_ids": [
+          "loi-90-11-art-22"
+        ],
+        "outcome": "all_expected_handed"
+      },
+      "week5": {
+        "status": "ready_for_p5_review",
+        "reason": "top_source_backed_and_v1_gate_passed",
+        "handoff_cite_ids": [
+          "loi-90-11-art-22"
+        ],
+        "outcome": "all_expected_handed",
+        "routing": {
+          "article": null,
+          "question_date": "1995-03-15",
+          "since": null,
+          "route": "dated",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-22",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03278688524590164,
+            "bm25_rank": 1,
+            "bm25_score": 6.341709970677321,
+            "semantic_rank": 1,
+            "semantic_score": 0.8631951808929443
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-23",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-22",
+            "article_id": "loi-90-11-art-22",
+            "text_id": "loi-90-11",
+            "number": "22",
+            "version_id": 13,
+            "as_of": "1995-03-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "1997-03-11",
+            "repeal_date": "1997-03-12",
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 22",
+                "printed_page": "490",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-143",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03225806451612903,
+            "bm25_rank": 2,
+            "bm25_score": 3.499471127393156,
+            "semantic_rank": 2,
+            "semantic_score": 0.8560009002685547
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-143",
+            "article_id": "loi-90-11-art-143",
+            "text_id": "loi-90-11",
+            "number": "143",
+            "version_id": 31,
+            "as_of": "1995-03-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 143",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-26",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.031009615384615385,
+            "bm25_rank": 4,
+            "bm25_score": 3.1246920223835755,
+            "semantic_rank": 5,
+            "semantic_score": 0.844984233379364
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-31",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-26",
+            "article_id": "loi-90-11-art-26",
+            "text_id": "loi-90-11",
+            "number": "26",
+            "version_id": 17,
+            "as_of": "1995-03-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "1997-03-11",
+            "repeal_date": "1997-03-12",
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 26",
+                "printed_page": "490",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-24",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.030309988518943745,
+            "bm25_rank": 5,
+            "bm25_score": 2.875437321445392,
+            "semantic_rank": 7,
+            "semantic_score": 0.8397153615951538
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-24",
+            "article_id": "loi-90-11-art-24",
+            "text_id": "loi-90-11",
+            "number": "24",
+            "version_id": 15,
+            "as_of": "1995-03-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "1997-03-11",
+            "repeal_date": "1997-03-12",
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 24",
+                "printed_page": "490",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-142",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.029631255487269532,
+            "bm25_rank": 7,
+            "bm25_score": 1.6199236822835281,
+            "semantic_rank": 8,
+            "semantic_score": 0.8396329283714294
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-17",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-142",
+            "article_id": "loi-90-11-art-142",
+            "text_id": "loi-90-11",
+            "number": "142",
+            "version_id": 29,
+            "as_of": "1995-03-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 142",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ02",
+      "question": "Que disait la loi, le 15 juin 1998, sur le nombre d'heures de travail par semaine ?",
+      "requested_date": "1998-06-15",
+      "baseline_as_of": "1998-06-15",
+      "routed_as_of": "1998-06-15",
+      "expected_cite_ids": [
+        "ordonnance-97-03-art-2"
+      ],
+      "top5": [
+        "loi-90-11-art-143",
+        "loi-90-11-art-143-bis",
+        "loi-90-11-art-142",
+        "loi-90-11-art-141",
+        "loi-90-11-art-144"
+      ],
+      "source_backed": [
+        "loi-90-11-art-143",
+        "loi-90-11-art-143-bis",
+        "loi-90-11-art-142",
+        "loi-90-11-art-141",
+        "loi-90-11-art-144"
+      ],
+      "expected_in_top5": [],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": false,
+          "predicted_cite_id": "loi-90-11-art-143",
+          "top_score": 0.03278688524590164,
+          "reason": "citation_accepted"
+        },
+        "handoff_cite_ids": [
+          "loi-90-11-art-143"
+        ],
+        "outcome": "unexpected_reference_handoff"
+      },
+      "week5": {
+        "status": "ready_for_p5_review",
+        "reason": "top_source_backed_and_v1_gate_passed",
+        "handoff_cite_ids": [
+          "loi-90-11-art-143"
+        ],
+        "outcome": "unexpected_reference_handoff",
+        "routing": {
+          "article": null,
+          "question_date": "1998-06-15",
+          "since": null,
+          "route": "dated",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-143",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03278688524590164,
+            "bm25_rank": 1,
+            "bm25_score": 4.09992494886677,
+            "semantic_rank": 1,
+            "semantic_score": 0.8601158261299133
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-143",
+            "article_id": "loi-90-11-art-143",
+            "text_id": "loi-90-11",
+            "number": "143",
+            "version_id": 31,
+            "as_of": "1998-06-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 143",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-143-bis",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03200204813108039,
+            "bm25_rank": 3,
+            "bm25_score": 3.2498128120747136,
+            "semantic_rank": 2,
+            "semantic_score": 0.8408946990966797
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:ordonnance-96-21",
+              "relation": "adds",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=8",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-143-bis",
+            "article_id": "loi-90-11-art-143-bis",
+            "text_id": "loi-90-11",
+            "number": "143 bis",
+            "version_id": 33,
+            "as_of": "1998-06-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1996-07-12",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "ordonnance-96-21",
+                "provision": "Art. 143 bis",
+                "printed_page": "8",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=8"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-142",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.029857397504456328,
+            "bm25_rank": 6,
+            "bm25_score": 1.6689898039586724,
+            "semantic_rank": 8,
+            "semantic_score": 0.834913432598114
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-17",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-142",
+            "article_id": "loi-90-11-art-142",
+            "text_id": "loi-90-11",
+            "number": "142",
+            "version_id": 29,
+            "as_of": "1998-06-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 142",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-141",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.029571646010002173,
+            "bm25_rank": 13,
+            "bm25_score": 0.7942754188845069,
+            "semantic_rank": 3,
+            "semantic_score": 0.8399920463562012
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-141",
+            "article_id": "loi-90-11-art-141",
+            "text_id": "loi-90-11",
+            "number": "141",
+            "version_id": 27,
+            "as_of": "1998-06-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 141",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-144",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.029513888888888888,
+            "bm25_rank": 12,
+            "bm25_score": 0.8140180530017742,
+            "semantic_rank": 4,
+            "semantic_score": 0.8360015153884888
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-144",
+            "article_id": "loi-90-11-art-144",
+            "text_id": "loi-90-11",
+            "number": "144",
+            "version_id": 35,
+            "as_of": "1998-06-15",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 144",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ03",
+      "question": "Que disait la loi, le 10 septembre 1995, sur ce que contient le salaire minimum garanti ?",
+      "requested_date": "1995-09-10",
+      "baseline_as_of": "1995-09-10",
+      "routed_as_of": "1995-09-10",
+      "expected_cite_ids": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87",
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-148",
+        "loi-90-11-art-22",
+        "loi-90-11-art-142"
+      ],
+      "source_backed": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-148",
+        "loi-90-11-art-22",
+        "loi-90-11-art-142"
+      ],
+      "expected_in_top5": [
+        "loi-90-11-art-87-bis"
+      ],
+      "expected_source_backed": [
+        "loi-90-11-art-87-bis"
+      ],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.03252247488101534,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff"
+      },
+      "week5": {
+        "status": "review_required",
+        "reason": "top_candidate_not_source_backed_no_promotion",
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": "1995-09-10",
+          "since": null,
+          "route": "dated",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-87",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03252247488101534,
+            "bm25_rank": 1,
+            "bm25_score": 9.178855682297923,
+            "semantic_rank": 2,
+            "semantic_score": 0.8707671761512756
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:decret-legislatif-94-03",
+              "relation": "applies",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_copie_publiee",
+              "source_url": "https://www.joradp.dz/FTP/jo-francais/1994/F1994020.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-87",
+            "article_id": "loi-90-11-art-87",
+            "text_id": "loi-90-11",
+            "number": "87",
+            "version_id": 4,
+            "as_of": "1995-09-10",
+            "status": "insufficient",
+            "reason": "official_documentary_evidence_not_established",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2015-01-01",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 87",
+                "printed_page": "495",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=9"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-87-bis",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03252247488101534,
+            "bm25_rank": 2,
+            "bm25_score": 8.92112833079982,
+            "semantic_rank": 1,
+            "semantic_score": 0.8893249034881592
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:decret-legislatif-94-03",
+              "relation": "adds",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-87-bis",
+            "article_id": "loi-90-11-art-87-bis",
+            "text_id": "loi-90-11",
+            "number": "87 bis",
+            "version_id": 6,
+            "as_of": "1995-09-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1994-04-15",
+            "valid_to": "2015-01-01",
+            "repeal_date": "2015-01-02",
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "decret-legislatif-94-03",
+                "provision": "Art. 1er",
+                "printed_page": "5",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-148",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03125763125763126,
+            "bm25_rank": 5,
+            "bm25_score": 2.3570120582022915,
+            "semantic_rank": 3,
+            "semantic_score": 0.8424556255340576
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-148",
+            "article_id": "loi-90-11-art-148",
+            "text_id": "loi-90-11",
+            "number": "148",
+            "version_id": 45,
+            "as_of": "1995-09-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 148",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-22",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03125,
+            "bm25_rank": 4,
+            "bm25_score": 2.449630164267671,
+            "semantic_rank": 4,
+            "semantic_score": 0.8343329429626465
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-23",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-22",
+            "article_id": "loi-90-11-art-22",
+            "text_id": "loi-90-11",
+            "number": "22",
+            "version_id": 13,
+            "as_of": "1995-09-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "1997-03-11",
+            "repeal_date": "1997-03-12",
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 22",
+                "printed_page": "490",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=4"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-142",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.031024531024531024,
+            "bm25_rank": 3,
+            "bm25_score": 3.760570009408364,
+            "semantic_rank": 6,
+            "semantic_score": 0.825318455696106
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-17",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-142",
+            "article_id": "loi-90-11-art-142",
+            "text_id": "loi-90-11",
+            "number": "142",
+            "version_id": 29,
+            "as_of": "1995-09-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 142",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ04",
+      "question": "Que disait la loi, le 10 mars 1999, sur ce que contient le salaire minimum garanti ?",
+      "requested_date": "1999-03-10",
+      "baseline_as_of": "1999-03-10",
+      "routed_as_of": "1999-03-10",
+      "expected_cite_ids": [
+        "loi-90-11-art-87-bis"
+      ],
+      "top5": [
+        "loi-90-11-art-87",
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-148",
+        "loi-90-11-art-142",
+        "loi-90-11-art-144"
+      ],
+      "source_backed": [
+        "loi-90-11-art-87-bis",
+        "loi-90-11-art-148",
+        "loi-90-11-art-142",
+        "loi-90-11-art-144"
+      ],
+      "expected_in_top5": [
+        "loi-90-11-art-87-bis"
+      ],
+      "expected_source_backed": [
+        "loi-90-11-art-87-bis"
+      ],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.03252247488101534,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff"
+      },
+      "week5": {
+        "status": "review_required",
+        "reason": "top_candidate_not_source_backed_no_promotion",
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": "1999-03-10",
+          "since": null,
+          "route": "dated",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-87",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03252247488101534,
+            "bm25_rank": 1,
+            "bm25_score": 9.396870831451706,
+            "semantic_rank": 2,
+            "semantic_score": 0.8743001222610474
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:decret-legislatif-94-03",
+              "relation": "applies",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_copie_publiee",
+              "source_url": "https://www.joradp.dz/FTP/jo-francais/1994/F1994020.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-87",
+            "article_id": "loi-90-11-art-87",
+            "text_id": "loi-90-11",
+            "number": "87",
+            "version_id": 4,
+            "as_of": "1999-03-10",
+            "status": "insufficient",
+            "reason": "official_documentary_evidence_not_established",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2015-01-01",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 87",
+                "printed_page": "495",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=9"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-87-bis",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03252247488101534,
+            "bm25_rank": 2,
+            "bm25_score": 8.949405771398485,
+            "semantic_rank": 1,
+            "semantic_score": 0.8878791332244873
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:decret-legislatif-94-03",
+              "relation": "adds",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-87-bis",
+            "article_id": "loi-90-11-art-87-bis",
+            "text_id": "loi-90-11",
+            "number": "87 bis",
+            "version_id": 6,
+            "as_of": "1999-03-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1994-04-15",
+            "valid_to": "2015-01-01",
+            "repeal_date": "2015-01-02",
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "decret-legislatif-94-03",
+                "provision": "Art. 1er",
+                "printed_page": "5",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1994/F1994020.pdf#page=5"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-148",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03149801587301587,
+            "bm25_rank": 4,
+            "bm25_score": 2.0840446701773576,
+            "semantic_rank": 3,
+            "semantic_score": 0.8322924375534058
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-148",
+            "article_id": "loi-90-11-art-148",
+            "text_id": "loi-90-11",
+            "number": "148",
+            "version_id": 45,
+            "as_of": "1999-03-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 148",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-142",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.030158730158730156,
+            "bm25_rank": 3,
+            "bm25_score": 3.592970606770454,
+            "semantic_rank": 10,
+            "semantic_score": 0.8166590929031372
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-17",
+              "relation": "cites",
+              "temporal_status": "effective_date_unverified",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-142",
+            "article_id": "loi-90-11-art-142",
+            "text_id": "loi-90-11",
+            "number": "142",
+            "version_id": 29,
+            "as_of": "1999-03-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 142",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-144",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03007688828584351,
+            "bm25_rank": 7,
+            "bm25_score": 0.8140180530017742,
+            "semantic_rank": 6,
+            "semantic_score": 0.8207595348358154
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-144",
+            "article_id": "loi-90-11-art-144",
+            "text_id": "loi-90-11",
+            "number": "144",
+            "version_id": 35,
+            "as_of": "1999-03-10",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "historical",
+            "valid_from": "1990-04-27",
+            "valid_to": "2017-12-29",
+            "repeal_date": null,
+            "verification_status": null,
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 144",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ05",
+      "question": "Combien de semaines de congés payés un salarié a-t-il par an en France ?",
+      "requested_date": null,
+      "baseline_as_of": "2026-12-12",
+      "routed_as_of": "2026-12-12",
+      "expected_cite_ids": [],
+      "top5": [
+        "loi-90-11-art-43",
+        "loi-90-11-art-34",
+        "loi-90-11-art-44",
+        "loi-90-11-art-41",
+        "loi-90-11-art-39"
+      ],
+      "source_backed": [],
+      "expected_in_top5": [],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.03225806451612903,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "none_no_handoff"
+      },
+      "week5": {
+        "status": "out_of_scope",
+        "reason": "explicit_foreign_law_signal",
+        "handoff_cite_ids": [],
+        "outcome": "none_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": null,
+          "since": null,
+          "route": "refuse",
+          "lower_types": [],
+          "out_of_scope_reason": "droit étranger (« en France »)"
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": false,
+        "same_ranking_reused": false,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-43",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03225806451612903,
+            "bm25_rank": 2,
+            "bm25_score": 6.092480800337343,
+            "semantic_rank": 2,
+            "semantic_score": 0.856056272983551
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-43",
+            "article_id": "loi-90-11-art-43",
+            "text_id": "loi-90-11",
+            "number": "43",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-34",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.031099324975891997,
+            "bm25_rank": 1,
+            "bm25_score": 8.543077270267617,
+            "semantic_rank": 8,
+            "semantic_score": 0.8421324491500854
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-34",
+            "article_id": "loi-90-11-art-34",
+            "text_id": "loi-90-11",
+            "number": "34",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-44",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.030776515151515152,
+            "bm25_rank": 6,
+            "bm25_score": 2.1658869500932987,
+            "semantic_rank": 4,
+            "semantic_score": 0.847133457660675
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:ordonnance-96-21",
+              "relation": "modifies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-44",
+            "article_id": "loi-90-11-art-44",
+            "text_id": "loi-90-11",
+            "number": "44",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-41",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03009207275993712,
+            "bm25_rank": 13,
+            "bm25_score": 1.9906369302700813,
+            "semantic_rank": 1,
+            "semantic_score": 0.8602852821350098
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-41",
+            "article_id": "loi-90-11-art-41",
+            "text_id": "loi-90-11",
+            "number": "41",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-39",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.030090497737556562,
+            "bm25_rank": 8,
+            "bm25_score": 2.1345667513667324,
+            "semantic_rank": 5,
+            "semantic_score": 0.8469617366790771
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-39",
+            "article_id": "loi-90-11-art-39",
+            "text_id": "loi-90-11",
+            "number": "39",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ06",
+      "question": "Quelle allocation chômage touche un salarié après son licenciement, et pendant combien de temps ?",
+      "requested_date": null,
+      "baseline_as_of": "2026-12-12",
+      "routed_as_of": "2026-12-12",
+      "expected_cite_ids": [],
+      "top5": [
+        "loi-90-11-art-70",
+        "loi-90-11-art-69",
+        "loi-90-11-art-73-4",
+        "loi-90-11-art-66",
+        "loi-90-11-art-73"
+      ],
+      "source_backed": [
+        "loi-90-11-art-73-4",
+        "loi-90-11-art-73"
+      ],
+      "expected_in_top5": [],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.032266458495966696,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "none_no_handoff"
+      },
+      "week5": {
+        "status": "review_required",
+        "reason": "top_candidate_not_source_backed_no_promotion",
+        "handoff_cite_ids": [],
+        "outcome": "none_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": null,
+          "since": null,
+          "route": "plain",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-70",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.032266458495966696,
+            "bm25_rank": 1,
+            "bm25_score": 4.985046696959839,
+            "semantic_rank": 3,
+            "semantic_score": 0.8479851484298706
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-70",
+            "article_id": "loi-90-11-art-70",
+            "text_id": "loi-90-11",
+            "number": "70",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-69",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.031754032258064516,
+            "bm25_rank": 2,
+            "bm25_score": 4.911813065530049,
+            "semantic_rank": 4,
+            "semantic_score": 0.8470437526702881
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-69",
+            "article_id": "loi-90-11-art-69",
+            "text_id": "loi-90-11",
+            "number": "69",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-73-4",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.031544957774465976,
+            "bm25_rank": 6,
+            "bm25_score": 3.759974623297975,
+            "semantic_rank": 1,
+            "semantic_score": 0.8545159101486206
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:loi-91-29",
+              "relation": "adds",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=4",
+              "role": "context_only"
+            },
+            {
+              "graph_node_id": "text:ordonnance-96-21",
+              "relation": "modifies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-73-4",
+            "article_id": "loi-90-11-art-73-4",
+            "text_id": "loi-90-11",
+            "number": "73-4",
+            "version_id": 12,
+            "as_of": "2026-12-12",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "current",
+            "valid_from": "1996-07-12",
+            "valid_to": null,
+            "repeal_date": null,
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "ordonnance-96-21",
+                "provision": "Art. 9",
+                "printed_page": "7",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1996/F1996043.pdf#page=7"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-66",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.031009615384615385,
+            "bm25_rank": 4,
+            "bm25_score": 4.276476839009677,
+            "semantic_rank": 5,
+            "semantic_score": 0.8463593125343323
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-66",
+            "article_id": "loi-90-11-art-66",
+            "text_id": "loi-90-11",
+            "number": "66",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-73",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.028083267871170464,
+            "bm25_rank": 16,
+            "bm25_score": 2.5910961479151546,
+            "semantic_rank": 7,
+            "semantic_score": 0.8451237082481384
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:loi-91-29",
+              "relation": "modifies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=3",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-73",
+            "article_id": "loi-90-11-art-73",
+            "text_id": "loi-90-11",
+            "number": "73",
+            "version_id": 2,
+            "as_of": "2026-12-12",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "current",
+            "valid_from": "1991-12-27",
+            "valid_to": null,
+            "repeal_date": null,
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": null,
+            "citations": [
+              {
+                "text_id": "loi-91-29",
+                "provision": "Art. 2",
+                "printed_page": "2167",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1991/F1991068.pdf#page=4"
+              }
+            ]
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ07",
+      "question": "Le 1er juin 1988, quelle était la durée maximale de la période d'essai d'un nouvel employé ?",
+      "requested_date": "1988-06-01",
+      "baseline_as_of": "1988-06-01",
+      "routed_as_of": "1988-06-01",
+      "expected_cite_ids": [],
+      "top5": [],
+      "source_backed": [],
+      "expected_in_top5": [],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": null,
+          "reason": "no_article_candidate"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "none_no_handoff"
+      },
+      "week5": {
+        "status": "abstain",
+        "reason": "no_article_candidate",
+        "handoff_cite_ids": [],
+        "outcome": "none_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": "1988-06-01",
+          "since": null,
+          "route": "dated",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ08",
+      "question": "Je veux quitter mon travail : dois-je prévenir mon employeur par écrit, et puis-je partir tout de suite ?",
+      "requested_date": null,
+      "baseline_as_of": "2026-12-12",
+      "routed_as_of": "2026-12-12",
+      "expected_cite_ids": [
+        "loi-90-11-art-68"
+      ],
+      "top5": [
+        "loi-90-11-art-68",
+        "loi-90-11-art-50",
+        "loi-90-11-art-7",
+        "loi-90-11-art-67",
+        "loi-90-11-art-74"
+      ],
+      "source_backed": [],
+      "expected_in_top5": [
+        "loi-90-11-art-68"
+      ],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.032018442622950824,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff"
+      },
+      "week5": {
+        "status": "abstain",
+        "reason": "no_source_backed_candidate",
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": null,
+          "since": null,
+          "route": "plain",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-68",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.032018442622950824,
+            "bm25_rank": 4,
+            "bm25_score": 4.70039323074527,
+            "semantic_rank": 1,
+            "semantic_score": 0.8766618967056274
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-68",
+            "article_id": "loi-90-11-art-68",
+            "text_id": "loi-90-11",
+            "number": "68",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-50",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.030834914611005692,
+            "bm25_rank": 2,
+            "bm25_score": 6.007277287049503,
+            "semantic_rank": 8,
+            "semantic_score": 0.8459128141403198
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-50",
+            "article_id": "loi-90-11-art-50",
+            "text_id": "loi-90-11",
+            "number": "50",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-7",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03057889822595705,
+            "bm25_rank": 8,
+            "bm25_score": 1.974441072486156,
+            "semantic_rank": 3,
+            "semantic_score": 0.8507256507873535
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-7",
+            "article_id": "loi-90-11-art-7",
+            "text_id": "loi-90-11",
+            "number": "7",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-67",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03007688828584351,
+            "bm25_rank": 6,
+            "bm25_score": 4.401988038778336,
+            "semantic_rank": 7,
+            "semantic_score": 0.8479406237602234
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-67",
+            "article_id": "loi-90-11-art-67",
+            "text_id": "loi-90-11",
+            "number": "67",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-74",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.029437229437229435,
+            "bm25_rank": 10,
+            "bm25_score": 1.768260962660821,
+            "semantic_rank": 6,
+            "semantic_score": 0.8481060862541199
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-74",
+            "article_id": "loi-90-11-art-74",
+            "text_id": "loi-90-11",
+            "number": "74",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ09",
+      "question": "À partir de quel âge peut-on m'embaucher, et faut-il l'accord de mes parents ?",
+      "requested_date": null,
+      "baseline_as_of": "2026-12-12",
+      "routed_as_of": "2026-12-12",
+      "expected_cite_ids": [
+        "loi-90-11-art-15"
+      ],
+      "top5": [
+        "loi-90-11-art-17",
+        "loi-90-11-art-15",
+        "loi-90-11-art-60",
+        "loi-90-11-art-140",
+        "loi-90-11-art-81"
+      ],
+      "source_backed": [],
+      "expected_in_top5": [
+        "loi-90-11-art-15"
+      ],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.032018442622950824,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff"
+      },
+      "week5": {
+        "status": "abstain",
+        "reason": "no_source_backed_candidate",
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": null,
+          "since": null,
+          "route": "plain",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-17",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.032018442622950824,
+            "bm25_rank": 1,
+            "bm25_score": 5.934074095738862,
+            "semantic_rank": 4,
+            "semantic_score": 0.8421881198883057
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-142",
+              "relation": "cites",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-17",
+            "article_id": "loi-90-11-art-17",
+            "text_id": "loi-90-11",
+            "number": "17",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-15",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.03177805800756621,
+            "bm25_rank": 5,
+            "bm25_score": 3.3687178457550084,
+            "semantic_rank": 1,
+            "semantic_score": 0.8490022420883179
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-15",
+            "article_id": "loi-90-11-art-15",
+            "text_id": "loi-90-11",
+            "number": "15",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-60",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.030090497737556562,
+            "bm25_rank": 8,
+            "bm25_score": 2.8611300766161913,
+            "semantic_rank": 5,
+            "semantic_score": 0.8420276641845703
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-60",
+            "article_id": "loi-90-11-art-60",
+            "text_id": "loi-90-11",
+            "number": "60",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-140",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.027820121951219513,
+            "bm25_rank": 4,
+            "bm25_score": 3.5198609969966155,
+            "semantic_rank": 22,
+            "semantic_score": 0.8272683620452881
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:ordonnance-15-01",
+              "relation": "modifies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/Jo-Francais/2015/F2015040.pdf#page=16",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-140",
+            "article_id": "loi-90-11-art-140",
+            "text_id": "loi-90-11",
+            "number": "140",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-81",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.02736726874657909,
+            "bm25_rank": 3,
+            "bm25_score": 3.626324542859538,
+            "semantic_rank": 27,
+            "semantic_score": 0.8258088827133179
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-81",
+            "article_id": "loi-90-11-art-81",
+            "text_id": "loi-90-11",
+            "number": "81",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        }
+      ],
+      "routed_trace": null
+    },
+    {
+      "question_id": "IQ10",
+      "question": "Mon employeur me licencie après vingt ans de travail : combien de mois d'indemnité puis-je toucher au maximum, et est-ce différent s'il me reproche une faute grave ?",
+      "requested_date": null,
+      "baseline_as_of": "2026-12-12",
+      "routed_as_of": "2026-12-12",
+      "expected_cite_ids": [
+        "loi-90-11-art-72",
+        "loi-90-11-art-73"
+      ],
+      "top5": [
+        "loi-90-11-art-30",
+        "loi-90-11-art-20",
+        "loi-90-11-art-52",
+        "loi-90-11-art-150",
+        "loi-90-11-art-94"
+      ],
+      "source_backed": [
+        "loi-90-11-art-150"
+      ],
+      "expected_in_top5": [],
+      "expected_source_backed": [],
+      "v1": {
+        "decision": {
+          "abstained": true,
+          "predicted_cite_id": null,
+          "top_score": 0.02871794871794872,
+          "reason": "below_threshold"
+        },
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff"
+      },
+      "week5": {
+        "status": "review_required",
+        "reason": "top_candidate_not_source_backed_no_promotion",
+        "handoff_cite_ids": [],
+        "outcome": "answerable_no_handoff",
+        "routing": {
+          "article": null,
+          "question_date": null,
+          "since": null,
+          "route": "plain",
+          "lower_types": [],
+          "out_of_scope_reason": null
+        },
+        "temporal_facts": null,
+        "retrieval_invoked": true,
+        "same_ranking_reused": true,
+        "answer_approved": false
+      },
+      "baseline_trace": [
+        {
+          "rank": 1,
+          "cite_id": "loi-90-11-art-30",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.02871794871794872,
+            "bm25_rank": 5,
+            "bm25_score": 5.334967687537091,
+            "semantic_rank": 15,
+            "semantic_score": 0.8604615330696106
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-30",
+            "article_id": "loi-90-11-art-30",
+            "text_id": "loi-90-11",
+            "number": "30",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 2,
+          "cite_id": "loi-90-11-art-20",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.02817460317460317,
+            "bm25_rank": 10,
+            "bm25_score": 4.501671145363983,
+            "semantic_rank": 12,
+            "semantic_score": 0.8608132600784302
+          },
+          "graph_evidence": [],
+          "verification": {
+            "cite_id": "loi-90-11-art-20",
+            "article_id": "loi-90-11-art-20",
+            "text_id": "loi-90-11",
+            "number": "20",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 3,
+          "cite_id": "loi-90-11-art-52",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.02813852813852814,
+            "bm25_rank": 17,
+            "bm25_score": 3.897792477191531,
+            "semantic_rank": 6,
+            "semantic_score": 0.8653824329376221
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-145",
+              "relation": "cites",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            },
+            {
+              "graph_node_id": "text:decret-executif-97-46",
+              "relation": "applies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_copie_publiee",
+              "source_url": "https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf",
+              "role": "context_only"
+            },
+            {
+              "graph_node_id": "text:decret-executif-97-48",
+              "relation": "applies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_copie_publiee",
+              "source_url": "https://www.joradp.dz/FTP/jo-francais/1997/F1997008.pdf",
+              "role": "context_only"
+            },
+            {
+              "graph_node_id": "text:decret-executif-98-212",
+              "relation": "applies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_copie_publiee",
+              "source_url": "https://www.joradp.dz/FTP/jo-francais/1998/F1998045.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-52",
+            "article_id": "loi-90-11-art-52",
+            "text_id": "loi-90-11",
+            "number": "52",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        },
+        {
+          "rank": 4,
+          "cite_id": "loi-90-11-art-150",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.02750455373406193,
+            "bm25_rank": 30,
+            "bm25_score": 3.1794990360142634,
+            "semantic_rank": 1,
+            "semantic_score": 0.8746886253356934
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "text:loi-17-11",
+              "relation": "modifies",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_jo_officiel",
+              "source_url": "https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-150",
+            "article_id": "loi-90-11-art-150",
+            "text_id": "loi-90-11",
+            "number": "150",
+            "version_id": 48,
+            "as_of": "2026-12-12",
+            "status": "source_backed",
+            "reason": "p3_applicable_wording_and_source_match",
+            "eligible_for_grounding": true,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "temporal_status": "current",
+            "valid_from": "2017-12-30",
+            "valid_to": null,
+            "repeal_date": null,
+            "verification_status": "verifie_jo_officiel",
+            "documentary_status": "VERIFIED",
+            "citations": [
+              {
+                "text_id": "loi-17-11",
+                "provision": "Art. 99",
+                "printed_page": "46",
+                "source_url": "https://www.joradp.dz/FTP/jo-francais/2017/F2017076.pdf#page=46"
+              },
+              {
+                "text_id": "loi-90-11",
+                "provision": "Art. 150",
+                "printed_page": "500",
+                "source_url": "https://www.joradp.dz/FTP/Jo-Francais/1990/F1990017.pdf#page=14"
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "cite_id": "loi-90-11-art-94",
+          "signals": {
+            "method": "hybrid",
+            "score": 0.02738245361196181,
+            "bm25_rank": 1,
+            "bm25_score": 7.301931791025919,
+            "semantic_rank": 31,
+            "semantic_score": 0.8556881546974182
+          },
+          "graph_evidence": [
+            {
+              "graph_node_id": "article:loi-90-11-art-96",
+              "relation": "cites",
+              "temporal_status": "not_date_filtered",
+              "relation_status": "verifie_texte_loi",
+              "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+              "role": "context_only"
+            }
+          ],
+          "verification": {
+            "cite_id": "loi-90-11-art-94",
+            "article_id": "loi-90-11-art-94",
+            "text_id": "loi-90-11",
+            "number": "94",
+            "version_id": null,
+            "as_of": "2026-12-12",
+            "status": "provisional",
+            "reason": "no_version_history",
+            "eligible_for_grounding": false,
+            "legal_evidence_verified": false,
+            "human_review": "not_established",
+            "relevance_verified": false,
+            "source_url": "https://joradp.dz/FTP/jo-francais/1990/F1990017.pdf",
+            "wording_matches": true
+          }
+        }
+      ],
+      "routed_trace": null
+    }
+  ]
+}
