@@ -19,7 +19,10 @@ VERDICTS = {"correct", "incorrect", "not_related", "unsure"}
 CITES_EVIDENCE = "sentence in `context` read in the source article: refers to this article of the same law"
 
 
-def main(xlsx: str) -> int:
+def main(xlsx: str, force: bool = False) -> int:
+    if OUT.exists() and not force and "reviewer2" in OUT.read_text(encoding="utf-8").splitlines()[0]:
+        print("The CSV already holds a second review (reviewer2). Refusing to overwrite it; use --force to override.")
+        return 1
     wb = load_workbook(xlsx, data_only=True)
     rows, problems = [], []
     for ws in wb.worksheets:
@@ -48,4 +51,4 @@ def main(xlsx: str) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], force="--force" in sys.argv[2:]))

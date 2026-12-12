@@ -114,7 +114,7 @@ def graph_facts(rules: dict) -> dict:
         target = article_node(article, TEXT_ID)
         wanted = set(rules.get("lower_types") or [])
         lower = [e for e in edges if e["target"] == target and e["relation"] in LOWER_RELATIONS
-                 and nodes.get(e["source"], {}).get("type", "") in wanted]
+                 and e["status"] != "rejete_revue" and nodes.get(e["source"], {}).get("type", "") in wanted]
         out["lower_texts"] = sorted(({"text_id": e["source"].removeprefix("text:"),
                                       "label": text_label(nodes.get(e["source"], {})),
                                       "date_signed": nodes.get(e["source"], {}).get("date_signed", ""),

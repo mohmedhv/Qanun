@@ -14,6 +14,7 @@ from pathlib import Path
 GRAPH_DIR = Path(__file__).resolve().parents[2] / "data" / "graph"
 LAW = "loi-90-11"
 CHANGE = ("modifies", "adds", "repeals")
+REJECTED = "rejete_revue"      # edges the hand review found wrong: kept in the CSV, never served
 
 
 @lru_cache(maxsize=1)
@@ -59,7 +60,7 @@ def decrees_applying(article: str) -> list[dict]:
     nodes, edges = load()
     target = article_id(article)
     return _by_date([_text_info(nodes, e["source"], e) for e in edges
-                     if e["target"] == target and e["relation"] == "applies"])
+                     if e["target"] == target and e["relation"] == "applies" and e["status"] != REJECTED])
 
 
 def versions_of(article: str) -> list[dict]:
@@ -118,3 +119,77 @@ def decrees_for_articles_changed_by(text_id: str) -> list[dict]:
         for d in decrees_applying(a["article_id"].split("-art-", 1)[1]):
             out.append({"changed_article": a["article_id"], **d})
     return out
+
+
+# ---- trace subgraph for the UI ----------------------------------------------------------------
+def _node(nodes: dict, node_id: str) -> dict:
+    n = nodes.get(node_id, {})
+    return {"id": node_id, "label": n.get("label") or node_id, "entity": n.get("entity", ""),
+            "status": n.get("status") or n.get("verification_status") or "", "source_url": n.get("source_url", "")}
+
+
+def trace_subgraph(articles, since: str | None = None) -> dict:
+    """Small subgraph around one or more articles, ready for the UI to draw.
+
+    Returns {"nodes": [{id, label, entity, status, source_url}], "edges": [{source, target, relation,
+    status, provision}], "missing": [article numbers not in the graph]}. Contains the article(s), the texts
+    that modified / added / repealed them (only those signed on or after `since`, 'YYYY-MM-DD'), the decrees
+    that apply them, their versions, the articles they cite or are cited by, and the concepts they mention.
+    Output is sorted, so the same input always gives the same drawing.
+    """
+    nodes, edges = load()
+    wanted = [articles] if isinstance(articles, str) else list(articles)
+    ids = {article_id(a): a for a in wanted}
+    missing = sorted(a for i, a in ids.items() if i not in nodes)
+    keep = {i for i in ids if i in nodes}
+    versions = {e["source"] for e in edges
+                if e["relation"] == "belongs_to" and e["target"] in keep and e["source"].startswith("version:")}
+    around = keep | versions
+    out_edges: dict[tuple, dict] = {}
+    for e in edges:
+        rel, s, t = e["relation"], e["source"], e["target"]
+        hit = None
+        if e["status"] == REJECTED:
+            continue
+        if rel in CHANGE + ("applies",) and t in keep and s.startswith("text:"):
+            date = nodes.get(s, {}).get("date_signed", "")
+            if since and (date or "") < since and rel in CHANGE:
+                continue
+            hit = (s, t)
+        elif rel == "belongs_to" and s in versions:
+            hit = (s, t)
+        elif rel == "cites" and (s in keep or t in keep):
+            hit = (s, t)
+        elif rel == "mentions" and s in around:
+            hit = (s, t)
+        if hit:
+            out_edges[(s, t, rel)] = {"source": s, "target": t, "relation": rel, "status": e["status"],
+                                      "provision": e.get("provision", "")}
+    used = keep | {x for k in out_edges for x in k[:2]}
+    return {"nodes": sorted((_node(nodes, i) for i in used), key=lambda n: n["id"]),
+            "edges": [out_edges[k] for k in sorted(out_edges)], "missing": missing}
+
+
+def trace_subgraph_from_chain(result: dict) -> dict:
+    """Subgraph for a chain result (src/rag/chain.py run_chain): uses its article and `since` date."""
+    rules = result.get("rules") or {}
+    if not rules.get("article"):
+        return {"nodes": [], "edges": [], "missing": []}
+    return trace_subgraph(rules["article"], since=rules.get("since"))
+
+
+def to_dot(sub: dict) -> str:
+    """Graphviz DOT text of a trace subgraph (Streamlit: st.graphviz_chart). Unverified links are dashed."""
+    def q(text: str) -> str:
+        return '"' + str(text).replace('"', "'") + '"'
+
+    ok = ("verifie", "structural")
+    lines = ["digraph trace {", "  rankdir=LR;", "  node [shape=box, fontsize=10];"]
+    for n in sub["nodes"]:
+        lines.append(f"  {q(n['id'])} [label={q(n['label'])}];")
+    for e in sub["edges"]:
+        style = "solid" if e["status"].startswith(ok) else "dashed"
+        lines.append(f"  {q(e['source'])} -> {q(e['target'])} [label={q(e['relation'] + ' (' + e['status'] + ')')}, "
+                     f"style={style}, fontsize=8];")
+    lines.append("}")
+    return "\n".join(lines)
